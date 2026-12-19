@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact IndEx Support & Admissions — Reach our textile engineering instructors for course enrollment, CAD training, or mill guidance.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236D28D2'/%3E%3Ctext x='16' y='22' font-family='Inter,sans-serif' font-size='18' font-weight='800' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+  <title>Contact Us | IndEx — Textile Engineering &amp; Technical Education</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-[#F7F9FA] text-[#1C1D1F] font-sans antialiased selection:bg-[#F3DAFF] selection:text-[#2F004D] min-h-screen flex flex-col">
+
+  <!-- Top Announcement Bar -->
+  <div id="announcement-bar" class="bg-[#E7DEFF] text-[#1F005F] w-full py-2.5 px-10 relative flex items-center justify-center text-center text-xs font-bold">
+    <p>New Industrial Weaving &amp; Textile Costing Cohorts Open — Practical, Industry-Aligned Technical Training</p>
+    <button id="close-announcement" type="button" aria-label="Close announcement" class="absolute right-4 top-1/2 -translate-y-1/2 text-[#1F005F] hover:opacity-70 p-1">
+      <span class="material-symbols-outlined text-[18px]">close</span>
+    </button>
+  </div>
+
+  <!-- Unified Header -->
+  <header class="bg-white sticky top-0 z-50 w-full border-b border-[#D1D7DC]">
+    <div class="flex items-center justify-between w-full px-4 sm:px-6 max-w-[1400px] mx-auto min-h-[72px] py-1 gap-4">
+      <div class="flex items-center gap-5 shrink-0">
+        <a href="index.html" class="flex flex-col leading-none">
+          <div class="font-extrabold text-[#1C1D1F] flex items-start gap-1 tracking-wider leading-none py-1 text-[38px] sm:text-[54px]">
+            <span class="text-[#6D28D2] leading-none font-black text-[24px] sm:text-[30px]">^</span>
+            <div class="flex flex-col leading-none w-fit">
+              <span class="leading-none">IND<span class="text-[#A435F0]">Ex</span></span>
+              <span class="text-[#6A6F73] font-medium mt-0.5 w-full flex gap-1.5 text-[11px] sm:text-[13px] leading-none tracking-[0.08em]">
+                <span>Textile</span><span>Courses</span><span>By</span><span>Industrial</span><span>Experts</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <form class="global-search-form flex-1 hidden sm:block max-w-sm mx-auto" role="search">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-[#6A6F73] text-[20px] pointer-events-none">search</span>
+          <input type="search" placeholder="Search textile courses, weaving, CAD, costing..." class="w-full pl-11 pr-4 bg-[#F7F9FA] border border-[#1C1D1F] rounded-full text-sm text-[#1C1D1F] placeholder:text-[#6A6F73] focus:outline-none focus:bg-white focus:border-[#6D28D2] transition-colors h-10">
+        </div>
+      </form>
+
+      <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+        <nav class="hidden lg:flex items-center gap-1 nav-pill-track" aria-label="Primary navigation">
+          <span class="nav-pill-indicator" aria-hidden="true"></span>
+          <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">Home</a>
+          <div class="relative group">
+            <button id="courses-dropdown-btn" type="button" data-nav-key="courses" aria-expanded="false" aria-controls="courses-dropdown-menu" class="nav-pill-item flex items-center gap-1 px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">
+              <span>Courses</span>
+              <span class="material-symbols-outlined text-[18px]">expand_more</span>
+            </button>
+            <div id="courses-dropdown-menu" class="absolute left-0 top-full mt-1 w-64 bg-white border border-[#D1D7DC] rounded-[4px] shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 py-2 z-50">
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html#catalog">All Courses</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=cad#catalog">Fabric Designing &amp; CAD</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=weaving#catalog">Weaving Technology</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=fibres#catalog">Fibres &amp; Yarn</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=costing#catalog">Analysis &amp; Costing</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=planning#catalog">Production Planning</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=quality#catalog">Processing &amp; Quality</a>
+            </div>
+          </div>
+          <a href="about.html" data-nav-key="about" class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">About Us</a>
+          <a href="contact.html" data-nav-key="contact" aria-current="page" class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">Contact</a>
+        </nav>
+
+        <button type="button" data-open-cart aria-label="Open Shopping Cart" class="text-[#1C1D1F] hover:text-[#6D28D2] transition-colors p-1.5 relative">
+          <span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+          <span id="cart-count-badge" class="hidden absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#6D28D2] text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <div class="hidden sm:flex items-center gap-2">
+          <button type="button" data-open-auth="login" class="px-4 h-10 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px] hover:bg-[#6D28D2]/5 transition-all">Log in</button>
+          <button type="button" data-open-auth="signup" class="px-4 h-10 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px] hover:bg-[#5B21B6] transition-all">Sign up</button>
+        </div>
+
+        <div class="relative hidden sm:block">
+          <button id="lang-btn" type="button" aria-label="Select language" aria-expanded="false" class="h-10 flex items-center gap-1.5 border border-[#6D28D2] rounded-[4px] text-[#6D28D2] hover:bg-[#6D28D2]/5 transition-colors px-3 font-bold text-sm">
+            <span class="material-symbols-outlined text-[18px]">language</span>
+            <span id="lang-label">English</span>
+          </button>
+          <div id="lang-menu" class="absolute right-0 top-full mt-1 w-36 bg-white border border-[#D1D7DC] rounded-[4px] shadow-lg py-1 z-50 hidden">
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="English">English</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="Español">Español</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="Français">Français</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="Deutsch">Deutsch</button>
+          </div>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2 text-[#1C1D1F] hover:text-[#6D28D2] rounded-[4px] border border-[#D1D7DC]">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#D1D7DC] bg-white px-4 py-4 space-y-4">
+      <form class="global-search-form sm:hidden" role="search">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-[#6A6F73] text-[20px] pointer-events-none">search</span>
+          <input type="search" placeholder="Search courses..." class="w-full pl-11 pr-4 bg-[#F7F9FA] border border-[#1C1D1F] rounded-full text-sm text-[#1C1D1F] h-10">
+        </div>
+      </form>
+      <nav class="flex flex-col gap-1 nav-pill-track" aria-label="Mobile navigation">
+        <span class="nav-pill-indicator" aria-hidden="true"></span>
+        <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Home</a>
+        <a href="index.html#catalog" data-nav-key="courses" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Courses</a>
+        <a href="about.html" data-nav-key="about" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">About Us</a>
+        <a href="contact.html" data-nav-key="contact" aria-current="page" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Contact</a>
+      </nav>
+      <div class="flex sm:hidden items-center gap-2 pt-2 border-t border-[#D1D7DC]">
+        <button type="button" data-open-auth="login" class="flex-1 h-10 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px]">Log in</button>
+        <button type="button" data-open-auth="signup" class="flex-1 h-10 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px]">Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 pb-16">
+    <!-- 1. PAGE HEADER -->
+    <section class="w-full pt-12 pb-8 px-6 text-center">
+      <div class="max-w-2xl mx-auto">
+        <h1 class="text-3xl md:text-[40px] md:leading-[48px] font-bold tracking-tight text-[#1C1D1F] mb-3">
+          Contact IndEx Support &amp; Admissions
+        </h1>
+        <p class="text-[16px] leading-[24px] text-[#4E4354]">
+          Get in touch with our textile experts. Whether you are a student, working professional, or textile entrepreneur, we are here to help.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2. MAIN SPLIT-SCREEN CONTACT CARD -->
+    <section class="px-4 sm:px-6">
+      <div class="max-w-5xl mx-auto rounded-[16px] shadow-[0_8px_30px_rgb(0,0,0,0.06)] border border-[#D1D7DC] overflow-hidden bg-white flex flex-col lg:flex-row">
+        <!-- LEFT PANEL — Direct Connections -->
+        <div class="lg:w-[38%] bg-[#1C1D1F] text-white p-7 sm:p-8 flex flex-col justify-between gap-8">
+          <div>
+            <div class="flex items-center gap-2.5 mb-6">
+              <span class="material-symbols-outlined text-[#A435F0] text-[24px]">texture</span>
+              <h2 class="text-[20px] font-bold tracking-tight text-white">Direct Connections</h2>
+            </div>
+
+            <a class="w-full flex items-center gap-3.5 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-xl px-4 py-3.5 transition-colors duration-150 shadow-sm mb-7" href="https://wa.me/919876543210" rel="noopener noreferrer" target="_blank">
+              <div class="w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5 fill-current text-white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M12.031 2C6.504 2 2.008 6.496 2.008 12.023c0 1.766.462 3.49 1.339 5.012L2 22l5.093-1.336a9.985 9.985 0 0 0 4.938 1.304h.004c5.526 0 10.023-4.497 10.023-10.023C22.058 6.496 17.561 2 12.031 2zm5.834 14.23c-.248.698-1.44 1.336-1.995 1.418-.506.075-1.15.107-1.854-.118-.428-.136-.978-.318-1.678-.62-2.952-1.275-4.88-4.247-5.027-4.443-.147-.196-1.201-1.598-1.201-3.048 0-1.45.76-2.163 1.03-2.457.27-.294.588-.368.784-.368.196 0 .392.002.563.01.18.009.422-.068.661.506.245.588.833 2.032.906 2.18.074.147.123.318.025.514-.098.196-.147.318-.294.49-.147.171-.309.383-.441.514-.147.147-.3.307-.129.601.171.294.761 1.255 1.634 2.033 1.123 1.001 2.07 1.311 2.364 1.458.294.147.466.122.637-.074.172-.196.735-.857.931-1.151.196-.294.392-.245.661-.147.27.098 1.715.808 2.009.955.294.147.49.22.563.343.074.123.074.71-.174 1.408z"></path>
+                </svg>
+              </div>
+              <div class="text-left">
+                <div class="text-[15px] font-bold leading-tight">Chat on WhatsApp</div>
+                <div class="text-[12px] text-white/90 font-medium mt-0.5">+91 98765 43210 • Immediate Support</div>
+              </div>
+            </a>
+
+            <div class="space-y-5">
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-[#9DA3AE] text-[20px] mt-0.5">mail</span>
+                <div class="flex-1 min-w-0">
+                  <p class="text-[12px] font-medium text-[#9DA3AE] uppercase tracking-wider">Email</p>
+                  <div class="flex items-center gap-2 mt-0.5">
+                    <a class="text-[14px] text-white hover:text-[#E2B6FF] transition-colors truncate" href="mailto:support@indextextile.com" id="supportEmail">
+                      support@indextextile.com
+                    </a>
+                    <button aria-label="Copy email address" class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-white/10 hover:bg-white/20 text-[#D1D7DC] hover:text-white text-[11px] transition-colors shrink-0" id="copyEmailBtn" title="Copy email" type="button">
+                      <span class="material-symbols-outlined text-[14px]" id="copyEmailIcon">content_copy</span>
+                      <span id="copyEmailText">Copy</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-[#9DA3AE] text-[20px] mt-0.5">call</span>
+                <div>
+                  <p class="text-[12px] font-medium text-[#9DA3AE] uppercase tracking-wider">Call / Inquiries</p>
+                  <a class="text-[14px] text-white hover:text-[#E2B6FF] transition-colors mt-0.5 inline-block" href="tel:+919876543210">
+                    +91 98765 43210
+                  </a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <span class="material-symbols-outlined text-[#9DA3AE] text-[20px] mt-0.5">schedule</span>
+                <div>
+                  <p class="text-[12px] font-medium text-[#9DA3AE] uppercase tracking-wider">Operating Hours</p>
+                  <p class="text-[14px] text-[#E3E2E4] mt-0.5">Mon - Sat: 9:00 AM - 6:00 PM IST</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-7">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-[12px] font-medium text-[#E3E2E4]">
+                ✓ Typical response time: Under 15 mins
+              </span>
+            </div>
+          </div>
+
+          <div class="pt-6 border-t border-white/10 flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-lg bg-[#6D28D2]/20 border border-[#6D28D2]/40 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6 text-[#A435F0]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 6h16M4 10h16M4 14h16M4 18h16" stroke-linecap="round"></path>
+                <path d="M7 4v16M12 4v16M17 4v16" stroke-linecap="round" stroke-opacity="0.7"></path>
+              </svg>
+            </div>
+            <p class="text-[13px] text-[#D1D7DC] leading-snug">Industrial Textile Training Center, India</p>
+          </div>
+        </div>
+
+        <!-- RIGHT PANEL — Role-Based Smart Form -->
+        <div class="lg:w-[62%] bg-white p-7 sm:p-8">
+          <div id="formSuccessBanner" class="hidden mb-6 p-4 rounded-lg bg-[#F5F0FF] border border-[#6D28D2]/30 text-[#1C1D1F] space-y-3" role="status" aria-live="polite">
+            <div class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-[#6D28D2] shrink-0">check_circle</span>
+              <div>
+                <p class="text-[14px] font-bold">Inquiry ready — thank you for contacting IndEx</p>
+                <p id="formSuccessSummary" class="text-[13px] text-[#4E4354] mt-0.5"></p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2 pl-9">
+              <a id="mailtoFallbackLink" href="mailto:support@indextextile.com" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[4px] bg-[#6D28D2] text-white text-xs font-bold hover:bg-[#5B21B6]">
+                <span class="material-symbols-outlined text-[15px]">mail</span>
+                <span>Send via Email App</span>
+              </a>
+              <a id="waFallbackLink" href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[4px] bg-[#25D366] text-white text-xs font-bold hover:bg-[#20bd5a]">
+                <span>Send via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div id="formErrorBanner" class="hidden mb-6 p-3.5 rounded-lg bg-[#FFDAD6] border border-[#BA1A1A]/30 text-[#93000A] text-sm font-medium" role="alert"></div>
+
+          <form class="space-y-6" id="contactForm" novalidate>
+            <!-- Step 1: Role -->
+            <div>
+              <span class="block text-[13px] font-bold text-[#1C1D1F] mb-2.5">1. Tell us about yourself</span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="roleSelectorGroup">
+                <button class="role-card text-left p-3.5 rounded-[8px] border-2 border-[#6D28D2] bg-[#F5F0FF] transition-all duration-150" data-role="Student" type="button">
+                  <span class="material-symbols-outlined text-[#6D28D2] text-[22px] mb-1.5 block">school</span>
+                  <div class="text-[14px] font-bold text-[#1C1D1F] leading-tight">Student</div>
+                  <div class="text-[12px] text-[#4E4354] mt-0.5">Ready to start career</div>
+                </button>
+                <button class="role-card text-left p-3.5 rounded-[8px] border border-[#D1D7DC] bg-white hover:border-[#807386] transition-all duration-150" data-role="Working Professional" type="button">
+                  <span class="material-symbols-outlined text-[#4E4354] text-[22px] mb-1.5 block">engineering</span>
+                  <div class="text-[14px] font-bold text-[#1C1D1F] leading-tight">Working Professional</div>
+                  <div class="text-[12px] text-[#4E4354] mt-0.5">Upgrading skills</div>
+                </button>
+                <button class="role-card text-left p-3.5 rounded-[8px] border border-[#D1D7DC] bg-white hover:border-[#807386] transition-all duration-150" data-role="Business Owner" type="button">
+                  <span class="material-symbols-outlined text-[#4E4354] text-[22px] mb-1.5 block">factory</span>
+                  <div class="text-[14px] font-bold text-[#1C1D1F] leading-tight">Business Owner</div>
+                  <div class="text-[12px] text-[#4E4354] mt-0.5">Mill owner / Entrepreneur</div>
+                </button>
+              </div>
+              <input id="selectedRole" name="role" type="hidden" value="Student">
+            </div>
+
+            <!-- Step 2: Topic -->
+            <div>
+              <span class="block text-[13px] font-bold text-[#1C1D1F] mb-2.5">2. Select your learning domain</span>
+              <div class="flex flex-wrap gap-2" id="topicPillsGroup">
+                <button class="topic-pill px-3.5 py-1.5 rounded-full border border-[#D1D7DC] text-[13px] font-medium text-[#1C1D1F] bg-white hover:border-[#807386] transition-colors" data-topic="Fabric Designing &amp; CAD" type="button">Fabric Designing &amp; CAD</button>
+                <button class="topic-pill px-3.5 py-1.5 rounded-full border border-[#D1D7DC] text-[13px] font-medium text-[#1C1D1F] bg-white hover:border-[#807386] transition-colors" data-topic="Weaving Technology" type="button">Weaving Technology</button>
+                <button class="topic-pill px-3.5 py-1.5 rounded-full border border-[#D1D7DC] text-[13px] font-medium text-[#1C1D1F] bg-white hover:border-[#807386] transition-colors" data-topic="Textile Fibres &amp; Yarn" type="button">Textile Fibres &amp; Yarn</button>
+                <button class="topic-pill px-3.5 py-1.5 rounded-full border border-[#D1D7DC] text-[13px] font-medium text-[#1C1D1F] bg-white hover:border-[#807386] transition-colors" data-topic="Costing &amp; Analysis" type="button">Costing &amp; Analysis</button>
+                <button class="topic-pill px-3.5 py-1.5 rounded-full border border-[#6D28D2] text-[13px] font-semibold text-[#6D28D2] bg-[#F5F0FF] transition-colors" data-topic="Course Enrollment" type="button">Course Enrollment</button>
+                <button class="topic-pill px-3.5 py-1.5 rounded-full border border-[#D1D7DC] text-[13px] font-medium text-[#1C1D1F] bg-white hover:border-[#807386] transition-colors" data-topic="General Inquiry" type="button">General Inquiry</button>
+              </div>
+              <input id="selectedTopic" name="topic" type="hidden" value="Course Enrollment">
+            </div>
+
+            <!-- Step 3: Form Inputs -->
+            <div class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-[13px] font-bold text-[#1C1D1F] mb-1.5" for="fullName">
+                    Full Name <span class="text-[#BA1A1A]">*</span>
+                  </label>
+                  <input class="w-full h-11 px-3.5 rounded-lg bg-white border border-[#D1D7DC] text-[14px] text-[#1C1D1F] placeholder:text-[#807386] focus:outline-none focus:border-[#6D28D2] focus:ring-1 focus:ring-[#6D28D2] transition-colors" id="fullName" name="fullName" placeholder="e.g., Arjun Mehta" required minlength="2" type="text">
+                </div>
+                <div>
+                  <label class="block text-[13px] font-bold text-[#1C1D1F] mb-1.5" for="email">
+                    Email Address <span class="text-[#BA1A1A]">*</span>
+                  </label>
+                  <input class="w-full h-11 px-3.5 rounded-lg bg-white border border-[#D1D7DC] text-[14px] text-[#1C1D1F] placeholder:text-[#807386] focus:outline-none focus:border-[#6D28D2] focus:ring-1 focus:ring-[#6D28D2] transition-colors" id="email" name="email" placeholder="name@company.com" required type="email">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-[13px] font-bold text-[#1C1D1F] mb-1.5" for="phone">
+                  Mobile / WhatsApp Number <span class="text-[#BA1A1A]">*</span>
+                </label>
+                <div class="flex">
+                  <select aria-label="Country Code" class="h-11 px-3 rounded-l-lg bg-[#F7F9FA] border border-r-0 border-[#D1D7DC] text-[14px] font-medium text-[#1C1D1F] focus:outline-none focus:border-[#6D28D2] focus:ring-1 focus:ring-[#6D28D2]" id="countryCode" name="countryCode">
+                    <option value="+91">+91 (IN)</option>
+                    <option value="+1">+1 (US)</option>
+                    <option value="+44">+44 (UK)</option>
+                    <option value="+971">+971 (UAE)</option>
+                    <option value="+880">+880 (BD)</option>
+                  </select>
+                  <input class="flex-1 h-11 px-3.5 rounded-r-lg bg-white border border-[#D1D7DC] text-[14px] text-[#1C1D1F] placeholder:text-[#807386] focus:outline-none focus:border-[#6D28D2] focus:ring-1 focus:ring-[#6D28D2] transition-colors" id="phone" name="phone" placeholder="98765 43210" required pattern="[0-9\s\-]{7,15}" inputmode="tel" type="tel">
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-[13px] font-bold text-[#1C1D1F] mb-1.5" for="message">
+                  How can our textile instructors help you? <span class="text-[#BA1A1A]">*</span>
+                </label>
+                <textarea class="w-full p-3.5 rounded-lg bg-white border border-[#D1D7DC] text-[14px] text-[#1C1D1F] placeholder:text-[#807386] focus:outline-none focus:border-[#6D28D2] focus:ring-1 focus:ring-[#6D28D2] transition-colors resize-y" id="message" name="message" placeholder="Tell us about your technical learning goals or questions..." required minlength="10" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4 pt-1">
+              <button class="inline-flex items-center justify-center px-7 py-3 rounded-lg bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-[15px] transition-colors duration-150 active:scale-[0.99]" type="submit">
+                Send Inquiry →
+              </button>
+              <p class="text-[13px] text-[#4E4354]">We typically respond within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="bg-[#1C1D1F] text-white w-full border-t border-[#3E4143]" id="footer">
+    <div class="w-full max-w-[1340px] mx-auto px-6 py-10">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-8 pb-10 border-b border-[#3E4143]">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 flex-1">
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">IndEx</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="about.html">About Us</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html#catalog">Courses</a></li>
+              <li><a class="text-[#E2B6FF] font-bold hover:underline" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">Learning Domains</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="index.html?category=cad#catalog">Fabric Designing &amp; CAD</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html?category=weaving#catalog">Weaving Technology</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html?category=costing#catalog">Analysis &amp; Costing</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">Support &amp; Legal</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="help">Help and Support</a></li>
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="terms">Terms</a></li>
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="privacy">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative shrink-0">
+          <button id="footer-lang-btn" type="button" aria-expanded="false" class="flex items-center gap-2 px-4 py-2 border border-white rounded-[4px] text-sm font-bold text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-[18px]">language</span>
+            <span id="footer-lang-label">English</span>
+          </button>
+          <div id="footer-lang-menu" class="hidden absolute right-0 bottom-12 w-36 bg-[#1C1D1F] border border-[#3E4143] rounded-[4px] shadow-lg py-1 z-50">
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="English">English</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="Español">Español</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="Français">Français</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="Deutsch">Deutsch</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between pt-8 gap-4">
+        <a class="text-[22px] font-extrabold text-white tracking-tight flex items-center gap-0.5" href="index.html">
+          <span class="text-[#A435F0] text-[24px] leading-none font-black">^</span>
+          <span>IndEx</span>
+        </a>
+        <p class="text-xs text-white/80">© 2026 IndEx. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div id="cart-backdrop" class="fixed inset-0 bg-black/50"></div>
+    <div class="relative bg-white w-full max-w-md h-full flex flex-col shadow-2xl z-10">
+      <div class="p-5 border-b border-[#D1D7DC] flex items-center justify-between">
+        <h3 class="text-lg font-bold text-[#1C1D1F]">Your Learning Cart</h3>
+        <button id="cart-close-btn" type="button" aria-label="Close cart" class="text-[#6A6F73] hover:text-[#1C1D1F]"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <div class="flex-1 overflow-y-auto p-5">
+        <div id="cart-empty" class="text-center py-12">
+          <span class="material-symbols-outlined text-[42px] text-[#D1D7DC] mb-2">shopping_cart</span>
+          <p class="text-sm font-bold text-[#1C1D1F]">Your cart is empty</p>
+          <p class="text-xs text-[#6A6F73] mt-1">Explore courses to add textile programs here.</p>
+        </div>
+        <div id="cart-items" class="space-y-3"></div>
+      </div>
+      <div id="cart-drawer-footer" class="hidden p-5 border-t border-[#D1D7DC] bg-[#F7F9FA] space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm font-medium text-[#6A6F73]">Estimated Total</span>
+          <span id="cart-subtotal" class="text-lg font-bold text-[#1C1D1F]">₹0</span>
+        </div>
+        <a href="contact.html?topic=Course%20Enrollment" class="block w-full text-center py-3 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px]">Proceed to Enrollment Inquiry →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-[#D1D7DC] shadow-xl relative">
+      <button id="auth-close-btn" type="button" aria-label="Close authentication modal" class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]"><span class="material-symbols-outlined">close</span></button>
+      <h3 id="auth-modal-title" class="text-xl font-bold text-[#1C1D1F] mb-4">Log in to IndEx</h3>
+      <form id="auth-form" class="space-y-4">
+        <div id="auth-name-group" class="hidden">
+          <label for="auth-name" class="block text-xs font-bold text-[#1C1D1F] mb-1">Full Name</label>
+          <input id="auth-name" type="text" placeholder="e.g., Arjun Mehta" class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        </div>
+        <div>
+          <label for="auth-email" class="block text-xs font-bold text-[#1C1D1F] mb-1">Email</label>
+          <input id="auth-email" type="email" required placeholder="name@company.com" class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        </div>
+        <div>
+          <label for="auth-password" class="block text-xs font-bold text-[#1C1D1F] mb-1">Password</label>
+          <input id="auth-password" type="password" required minlength="6" placeholder="Minimum 6 characters" class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        </div>
+        <p id="auth-feedback" class="hidden text-xs text-[#6D28D2] bg-[#F3DAFF]/40 p-2.5 rounded-[4px]"></p>
+        <button id="auth-submit-btn" type="submit" class="w-full h-10 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px]">Log in</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal / Help Modal -->
+  <div id="info-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-[#D1D7DC] shadow-xl relative">
+      <button id="info-close-btn" type="button" aria-label="Close modal" class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]"><span class="material-symbols-outlined">close</span></button>
+      <h3 id="info-modal-title" class="text-lg font-bold text-[#1C1D1F] mb-2"></h3>
+      <p id="info-modal-body" class="text-sm text-[#4E4354] leading-relaxed"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script>
+    (function () {
+      const roleCards = document.querySelectorAll(".role-card");
+      const selectedRoleInput = document.getElementById("selectedRole");
+      const topicPills = document.querySelectorAll(".topic-pill");
+      const selectedTopicInput = document.getElementById("selectedTopic");
+
+      function selectRole(roleValue) {
+        selectedRoleInput.value = roleValue;
+        roleCards.forEach((c) => {
+          const active = c.dataset.role === roleValue;
+          c.classList.toggle("border-2", active);
+          c.classList.toggle("border-[#6D28D2]", active);
+          c.classList.toggle("bg-[#F5F0FF]", active);
+          c.classList.toggle("border", !active);
+          c.classList.toggle("border-[#D1D7DC]", !active);
+          c.classList.toggle("bg-white", !active);
+          const icon = c.querySelector(".material-symbols-outlined");
+          if (icon) {
+            icon.classList.toggle("text-[#6D28D2]", active);
+            icon.classList.toggle("text-[#4E4354]", !active);
+          }
+        });
+      }
+
+      function selectTopic(topicValue) {
+        selectedTopicInput.value = topicValue;
+        topicPills.forEach((p) => {
+          const active = p.dataset.topic === topicValue;
+          p.classList.toggle("border-[#6D28D2]", active);
+          p.classList.toggle("text-[#6D28D2]", active);
+          p.classList.toggle("bg-[#F5F0FF]", active);
+          p.classList.toggle("font-semibold", active);
+          p.classList.toggle("border-[#D1D7DC]", !active);
+          p.classList.toggle("text-[#1C1D1F]", !active);
+          p.classList.toggle("bg-white", !active);
+          p.classList.toggle("font-medium", !active);
+        });
+      }
+
+      roleCards.forEach((card) => {
+        card.addEventListener("click", () => selectRole(card.dataset.role));
+      });
+
+      topicPills.forEach((pill) => {
+        pill.addEventListener("click", () => selectTopic(pill.dataset.topic));
+      });
+
+      // Prefill from URL (?course=... or ?topic=...)
+      const params = new URLSearchParams(window.location.search);
+      const courseParam = params.get("course");
+      const topicParam = params.get("topic");
+      const messageEl = document.getElementById("message");
+      if (topicParam) selectTopic(topicParam);
+      if (courseParam && messageEl && !messageEl.value) {
+        selectTopic("Course Enrollment");
+        messageEl.value = `Hi IndEx team, I would like to enroll / know more about "${courseParam}".`;
+      }
+
+      // 1-click Copy email with fallback for file:// or older browsers
+      const copyBtn = document.getElementById("copyEmailBtn");
+      const copyText = document.getElementById("copyEmailText");
+      const copyIcon = document.getElementById("copyEmailIcon");
+
+      function showCopiedState() {
+        copyText.textContent = "Copied";
+        copyIcon.textContent = "check";
+        setTimeout(() => {
+          copyText.textContent = "Copy";
+          copyIcon.textContent = "content_copy";
+        }, 2000);
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+          const emailAddress = "support@indextextile.com";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(emailAddress).then(showCopiedState).catch(() => {
+              fallbackCopy(emailAddress);
+            });
+          } else {
+            fallbackCopy(emailAddress);
+          }
+        });
+      }
+
+      function fallbackCopy(text) {
+        const temp = document.createElement("textarea");
+        temp.value = text;
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand("copy");
+          showCopiedState();
+        } finally {
+          document.body.removeChild(temp);
+        }
+      }
+
+      // Form validation, submission, and synchronized reset
+      const contactForm = document.getElementById("contactForm");
+      const errorBanner = document.getElementById("formErrorBanner");
+      const successBanner = document.getElementById("formSuccessBanner");
+      const successSummary = document.getElementById("formSuccessSummary");
+      const mailtoFallback = document.getElementById("mailtoFallbackLink");
+      const waFallback = document.getElementById("waFallbackLink");
+
+      contactForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        errorBanner.classList.add("hidden");
+
+        const fullName = document.getElementById("fullName").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const countryCode = document.getElementById("countryCode").value;
+        const phone = document.getElementById("phone").value.trim();
+        const message = document.getElementById("message").value.trim();
+        const role = selectedRoleInput.value;
+        const topic = selectedTopicInput.value;
+
+        const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        const phoneDigits = phone.replace(/[\s\-]/g, "");
+        const phoneValid = /^[0-9]{7,15}$/.test(phoneDigits);
+
+        if (fullName.length < 2) {
+          return showError("Please enter your full name (at least 2 characters).");
+        }
+        if (!emailValid) {
+          return showError("Please enter a valid email address.");
+        }
+        if (!phoneValid) {
+          return showError("Please enter a valid mobile/WhatsApp number (7 to 15 digits).");
+        }
+        if (message.length < 10) {
+          return showError("Please provide a short message (at least 10 characters) so our instructors can assist you.");
+        }
+
+        const fullBody = `Name: ${fullName}\nRole: ${role}\nTopic: ${topic}\nPhone: ${countryCode} ${phone}\nEmail: ${email}\n\nMessage:\n${message}`;
+        mailtoFallback.href = `mailto:support@indextextile.com?subject=${encodeURIComponent(`[IndEx Inquiry] ${topic} - ${fullName}`)}&body=${encodeURIComponent(fullBody)}`;
+        waFallback.href = `https://wa.me/919876543210?text=${encodeURIComponent(fullBody)}`;
+
+        successSummary.textContent = `Prepared for ${fullName} (${role} • ${topic}). Choose Email or WhatsApp below to send it directly to our admissions desk.`;
+        successBanner.classList.remove("hidden");
+
+        this.reset();
+        selectRole("Student");
+        selectTopic("Course Enrollment");
+        successBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      });
+
+      function showError(msg) {
+        errorBanner.textContent = msg;
+        errorBanner.classList.remove("hidden");
+        errorBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About IndEx — Bridging academic textile education and real industrial mill experience through practical learning.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236D28D2'/%3E%3Ctext x='16' y='22' font-family='Inter,sans-serif' font-size='18' font-weight='800' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+  <title>About Us | IndEx — Technical Textile Education</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-[#FAF9FB] text-[#1C1D1F] font-sans antialiased selection:bg-[#F3DAFF] selection:text-[#2F004D] min-h-screen flex flex-col">
+
+  <!-- Top Announcement Bar -->
+  <div id="announcement-bar" class="bg-[#E7DEFF] text-[#1F005F] w-full py-2.5 px-10 relative flex items-center justify-center text-center text-xs font-bold">
+    <p>New Industrial Weaving &amp; Textile Costing Cohorts Open — Practical, Industry-Aligned Technical Training</p>
+    <button id="close-announcement" type="button" aria-label="Close announcement" class="absolute right-4 top-1/2 -translate-y-1/2 text-[#1F005F] hover:opacity-70 p-1">
+      <span class="material-symbols-outlined text-[18px]">close</span>
+    </button>
+  </div>
+
+  <!-- Unified Header -->
+  <header class="bg-white sticky top-0 z-50 w-full border-b border-[#D1D7DC]">
+    <div class="flex items-center justify-between w-full px-4 sm:px-6 max-w-[1400px] mx-auto min-h-[72px] py-1 gap-4">
+      <div class="flex items-center gap-5 shrink-0">
+        <a href="index.html" class="flex flex-col leading-none">
+          <div class="font-extrabold text-[#1C1D1F] flex items-start gap-1 tracking-wider leading-none py-1 text-[38px] sm:text-[54px]">
+            <span class="text-[#6D28D2] leading-none font-black text-[24px] sm:text-[30px]">^</span>
+            <div class="flex flex-col leading-none w-fit">
+              <span class="leading-none">IND<span class="text-[#A435F0]">Ex</span></span>
+              <span class="text-[#6A6F73] font-medium mt-0.5 w-full flex gap-1.5 text-[11px] sm:text-[13px] leading-none tracking-[0.08em]">
+                <span>Textile</span><span>Courses</span><span>By</span><span>Industrial</span><span>Experts</span>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <form class="global-search-form flex-1 hidden sm:block max-w-sm mx-auto" role="search">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-[#6A6F73] text-[20px] pointer-events-none">search</span>
+          <input type="search" placeholder="Search textile courses, weaving, CAD, costing..." class="w-full pl-11 pr-4 bg-[#F7F9FA] border border-[#1C1D1F] rounded-full text-sm text-[#1C1D1F] placeholder:text-[#6A6F73] focus:outline-none focus:bg-white focus:border-[#6D28D2] transition-colors h-10">
+        </div>
+      </form>
+
+      <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+        <nav class="hidden lg:flex items-center gap-1 nav-pill-track" aria-label="Primary navigation">
+          <span class="nav-pill-indicator" aria-hidden="true"></span>
+          <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">Home</a>
+          <div class="relative group">
+            <button id="courses-dropdown-btn" type="button" data-nav-key="courses" aria-expanded="false" aria-controls="courses-dropdown-menu" class="nav-pill-item flex items-center gap-1 px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">
+              <span>Courses</span>
+              <span class="material-symbols-outlined text-[18px]">expand_more</span>
+            </button>
+            <div id="courses-dropdown-menu" class="absolute left-0 top-full mt-1 w-64 bg-white border border-[#D1D7DC] rounded-[4px] shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 py-2 z-50">
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html#catalog">All Courses</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=cad#catalog">Fabric Designing &amp; CAD</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=weaving#catalog">Weaving Technology</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=fibres#catalog">Fibres &amp; Yarn</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=costing#catalog">Analysis &amp; Costing</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=planning#catalog">Production Planning</a>
+              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="index.html?category=quality#catalog">Processing &amp; Quality</a>
+            </div>
+          </div>
+          <a href="about.html" data-nav-key="about" aria-current="page" class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">About Us</a>
+          <a href="contact.html" data-nav-key="contact" class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">Contact</a>
+        </nav>
+
+        <button type="button" data-open-cart aria-label="Open Shopping Cart" class="text-[#1C1D1F] hover:text-[#6D28D2] transition-colors p-1.5 relative">
+          <span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+          <span id="cart-count-badge" class="hidden absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#6D28D2] text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <div class="hidden sm:flex items-center gap-2">
+          <button type="button" data-open-auth="login" class="px-4 h-10 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px] hover:bg-[#6D28D2]/5 transition-all">Log in</button>
+          <button type="button" data-open-auth="signup" class="px-4 h-10 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px] hover:bg-[#5B21B6] transition-all">Sign up</button>
+        </div>
+
+        <div class="relative hidden sm:block">
+          <button id="lang-btn" type="button" aria-label="Select language" aria-expanded="false" class="h-10 flex items-center gap-1.5 border border-[#6D28D2] rounded-[4px] text-[#6D28D2] hover:bg-[#6D28D2]/5 transition-colors px-3 font-bold text-sm">
+            <span class="material-symbols-outlined text-[18px]">language</span>
+            <span id="lang-label">English</span>
+          </button>
+          <div id="lang-menu" class="absolute right-0 top-full mt-1 w-36 bg-white border border-[#D1D7DC] rounded-[4px] shadow-lg py-1 z-50 hidden">
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="English">English</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="Español">Español</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="Français">Français</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]" data-lang="Deutsch">Deutsch</button>
+          </div>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2 text-[#1C1D1F] hover:text-[#6D28D2] rounded-[4px] border border-[#D1D7DC]">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#D1D7DC] bg-white px-4 py-4 space-y-4">
+      <form class="global-search-form sm:hidden" role="search">
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3.5 text-[#6A6F73] text-[20px] pointer-events-none">search</span>
+          <input type="search" placeholder="Search courses..." class="w-full pl-11 pr-4 bg-[#F7F9FA] border border-[#1C1D1F] rounded-full text-sm text-[#1C1D1F] h-10">
+        </div>
+      </form>
+      <nav class="flex flex-col gap-1 nav-pill-track" aria-label="Mobile navigation">
+        <span class="nav-pill-indicator" aria-hidden="true"></span>
+        <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Home</a>
+        <a href="index.html#catalog" data-nav-key="courses" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Courses</a>
+        <a href="about.html" data-nav-key="about" aria-current="page" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">About Us</a>
+        <a href="contact.html" data-nav-key="contact" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Contact</a>
+      </nav>
+      <div class="flex sm:hidden items-center gap-2 pt-2 border-t border-[#D1D7DC]">
+        <button type="button" data-open-auth="login" class="flex-1 h-10 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px]">Log in</button>
+        <button type="button" data-open-auth="signup" class="flex-1 h-10 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px]">Sign up</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 1. ABOUT HERO / STORY SECTION -->
+    <section class="bg-[#F5F3F5] py-16 lg:py-20">
+      <div class="max-w-[1340px] mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7 space-y-6">
+            <span class="inline-block text-[11px] font-bold text-[#6D28D2] tracking-wider uppercase">ABOUT US</span>
+            <h1 class="text-[28px] md:text-[40px] md:leading-[48px] font-bold tracking-tight text-[#1C1D1F]">
+              IndEx – Industrial Experts
+            </h1>
+            <div class="space-y-4 max-w-2xl">
+              <p class="text-[17px] leading-[26px] font-medium italic text-[#6D28D2]">
+                Where Textile Education Meets Industrial Experience.
+              </p>
+              <p class="text-[16px] leading-[24px] text-[#4E4354]">
+                IndEx was founded by <span class="font-semibold text-[#1C1D1F]">Kedar Potdar</span> and <span class="font-semibold text-[#1C1D1F]">Harshal Hogade</span> with a shared vision of making practical industrial knowledge accessible to everyone in the textile industry.
+              </p>
+              <p class="text-[16px] leading-[24px] text-[#4E4354]">
+                We believe that education should go beyond textbooks and theoretical concepts. Real industry knowledge comes from understanding processes, solving practical challenges and learning from actual industrial experiences.
+              </p>
+              <p class="text-[16px] leading-[24px] text-[#4E4354]">
+                Through IndEx, we aim to bridge the gap between academic education and industrial requirements by providing practical courses, technical knowledge, industry insights and expert guidance.
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative">
+            <div class="relative rounded-xl overflow-hidden border-2 border-[#A435F0]/30 bg-white shadow-md aspect-[16/10]">
+              <img class="w-full h-full object-cover" alt="Two textile engineers inspecting woven fabric on a high-speed industrial air-jet weaving loom inside a modern textile manufacturing mill" src="images/about-engineers.jpg">
+            </div>
+            <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-white border border-[#D1D7DC] rounded-xl px-4 py-3 shadow-md flex items-center gap-3">
+              <div class="w-10 h-10 rounded-lg bg-[#F3DAFF] flex items-center justify-center text-[#6D28D2] shrink-0">
+                <span class="material-symbols-outlined text-[22px]">precision_manufacturing</span>
+              </div>
+              <div>
+                <p class="text-sm font-bold text-[#1C1D1F]">Practical Industrial Learning</p>
+                <p class="text-xs text-[#4E4354]">Real mill workflows &amp; technical rigor</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. OUR LEARNING METHODOLOGY -->
+    <section class="bg-white py-16 lg:py-20">
+      <div class="max-w-[1340px] mx-auto px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <h2 class="text-[24px] md:text-[32px] font-bold tracking-tight text-[#1C1D1F]">Our Learning Methodology</h2>
+          <p class="text-[16px] text-[#4E4354]">A practical 4-stage approach designed for real-world textile mastery.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-sm font-bold text-[#6D28D2] bg-[#F3DAFF] px-2.5 py-1 rounded-lg">01</span>
+              <span class="material-symbols-outlined text-[#6D28D2] text-[26px]">menu_book</span>
+            </div>
+            <h3 class="text-[19px] font-bold text-[#1C1D1F] mb-2">Learn</h3>
+            <p class="text-sm text-[#4E4354]">Understand fundamental concepts &amp; technical principles.</p>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-sm font-bold text-[#6D28D2] bg-[#F3DAFF] px-2.5 py-1 rounded-lg">02</span>
+              <span class="material-symbols-outlined text-[#6D28D2] text-[26px]">precision_manufacturing</span>
+            </div>
+            <h3 class="text-[19px] font-bold text-[#1C1D1F] mb-2">Explore</h3>
+            <p class="text-sm text-[#4E4354]">Discover machines, technologies &amp; manufacturing processes.</p>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-sm font-bold text-[#6D28D2] bg-[#F3DAFF] px-2.5 py-1 rounded-lg">03</span>
+              <span class="material-symbols-outlined text-[#6D28D2] text-[26px]">factory</span>
+            </div>
+            <h3 class="text-[19px] font-bold text-[#1C1D1F] mb-2">Experience</h3>
+            <p class="text-sm text-[#4E4354]">Participate in practical demonstrations &amp; industrial visits.</p>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="flex items-center justify-between mb-5">
+              <span class="text-sm font-bold text-[#6D28D2] bg-[#F3DAFF] px-2.5 py-1 rounded-lg">04</span>
+              <span class="material-symbols-outlined text-[#6D28D2] text-[26px]">engineering</span>
+            </div>
+            <h3 class="text-[19px] font-bold text-[#1C1D1F] mb-2">Apply</h3>
+            <p class="text-sm text-[#4E4354]">Use technical knowledge to understand &amp; solve real problems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. OUR PLATFORM IS DESIGNED FOR -->
+    <section class="bg-[#F5F3F5] py-16 lg:py-20">
+      <div class="max-w-[1340px] mx-auto px-6">
+        <div class="mb-10">
+          <h2 class="text-[24px] md:text-[32px] font-bold tracking-tight text-[#1C1D1F]">Our Platform Is Designed For:</h2>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="w-10 h-10 rounded-lg bg-[#F3DAFF] flex items-center justify-center text-[#6D28D2] mb-4">
+              <span class="material-symbols-outlined text-[22px]">work</span>
+            </div>
+            <h3 class="text-[18px] font-bold text-[#1C1D1F]">Textile Professionals</h3>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="w-10 h-10 rounded-lg bg-[#F3DAFF] flex items-center justify-center text-[#6D28D2] mb-4">
+              <span class="material-symbols-outlined text-[22px]">business_center</span>
+            </div>
+            <h3 class="text-[18px] font-bold text-[#1C1D1F]">Entrepreneurs and Business Owners</h3>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="w-10 h-10 rounded-lg bg-[#F3DAFF] flex items-center justify-center text-[#6D28D2] mb-4">
+              <span class="material-symbols-outlined text-[22px]">engineering</span>
+            </div>
+            <h3 class="text-[18px] font-bold text-[#1C1D1F]">Industry Workers</h3>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors">
+            <div class="w-10 h-10 rounded-lg bg-[#F3DAFF] flex items-center justify-center text-[#6D28D2] mb-4">
+              <span class="material-symbols-outlined text-[22px]">trending_up</span>
+            </div>
+            <h3 class="text-[18px] font-bold text-[#1C1D1F]">Anyone interested in learning about the textile industry</h3>
+          </div>
+
+          <div class="bg-white border border-[#D1D7DC] rounded-xl p-6 hover:border-[#6D28D2] transition-colors sm:col-span-2 lg:col-span-1">
+            <div class="w-10 h-10 rounded-lg bg-[#F3DAFF] flex items-center justify-center text-[#6D28D2] mb-4">
+              <span class="material-symbols-outlined text-[22px]">school</span>
+            </div>
+            <h3 class="text-[18px] font-bold text-[#1C1D1F]">Textile Students</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OUR MISSION -->
+    <section class="bg-white py-16 lg:py-20">
+      <div class="max-w-[1340px] mx-auto px-6">
+        <div class="bg-[#1C1D1F] text-[#F2F0F3] rounded-2xl p-8 md:p-12 lg:p-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-7 space-y-4">
+              <span class="inline-block bg-[#F3DAFF] text-[#2F004D] text-[11px] font-bold px-3 py-1 rounded-lg tracking-wider">OUR MISSION</span>
+              <h2 class="text-[24px] md:text-[32px] font-bold text-[#F2F0F3] leading-snug">
+                Our mission is simple: to make industry-oriented education easy to understand, practical to apply and valuable for professional growth.
+              </h2>
+            </div>
+
+            <div class="lg:col-span-5 lg:border-l lg:border-white/15 lg:pl-10 space-y-3">
+              <span class="inline-block text-[11px] font-bold text-[#E2B6FF] tracking-wider uppercase">INDEx</span>
+              <p class="text-[20px] md:text-[24px] font-bold text-white leading-snug">
+                IndEx – Learn Better. Understand Deeper. Grow Professionally.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BOTTOM CALL-TO-ACTION STRIP -->
+    <section class="bg-white pb-16 lg:pb-20">
+      <div class="max-w-[1340px] mx-auto px-6 text-center space-y-6">
+        <h2 class="text-[24px] md:text-[32px] font-bold text-[#1C1D1F]">
+          Ready to upgrade your practical textile skills?
+        </h2>
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a class="inline-flex items-center justify-center px-6 py-3 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px] hover:bg-[#5B21B6] transition-colors active:scale-95" href="index.html#catalog">
+            Explore Courses
+          </a>
+          <a class="inline-flex items-center justify-center px-6 py-3 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px] hover:bg-[#F3DAFF]/30 transition-colors active:scale-95" href="contact.html">
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="bg-[#1C1D1F] text-white w-full border-t border-[#3E4143]" id="footer">
+    <div class="w-full max-w-[1340px] mx-auto px-6 py-10">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-8 pb-10 border-b border-[#3E4143]">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 flex-1">
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">IndEx</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-[#E2B6FF] font-bold hover:underline" href="about.html">About Us</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html#catalog">Courses</a></li>
+              <li><a class="text-white/90 hover:underline" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">Learning Domains</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="index.html?category=cad#catalog">Fabric Designing &amp; CAD</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html?category=weaving#catalog">Weaving Technology</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html?category=costing#catalog">Analysis &amp; Costing</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">Support &amp; Legal</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="help">Help and Support</a></li>
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="terms">Terms</a></li>
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="privacy">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="relative shrink-0">
+          <button id="footer-lang-btn" type="button" aria-expanded="false" class="flex items-center gap-2 px-4 py-2 border border-white rounded-[4px] text-sm font-bold text-white hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-[18px]">language</span>
+            <span id="footer-lang-label">English</span>
+          </button>
+          <div id="footer-lang-menu" class="hidden absolute right-0 bottom-12 w-36 bg-[#1C1D1F] border border-[#3E4143] rounded-[4px] shadow-lg py-1 z-50">
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="English">English</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="Español">Español</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="Français">Français</button>
+            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10" data-lang="Deutsch">Deutsch</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between pt-8 gap-4">
+        <a class="text-[22px] font-extrabold text-white tracking-tight flex items-center gap-0.5" href="index.html">
+          <span class="text-[#A435F0] text-[24px] leading-none font-black">^</span>
+          <span>IndEx</span>
+        </a>
+        <p class="text-xs text-white/80">© 2026 IndEx. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div id="cart-backdrop" class="fixed inset-0 bg-black/50"></div>
+    <div class="relative bg-white w-full max-w-md h-full flex flex-col shadow-2xl z-10">
+      <div class="p-5 border-b border-[#D1D7DC] flex items-center justify-between">
+        <h3 class="text-lg font-bold text-[#1C1D1F]">Your Learning Cart</h3>
+        <button id="cart-close-btn" type="button" aria-label="Close cart" class="text-[#6A6F73] hover:text-[#1C1D1F]"><span class="material-symbols-outlined">close</span></button>
+      </div>
+      <div class="flex-1 overflow-y-auto p-5">
+        <div id="cart-empty" class="text-center py-12">
+          <span class="material-symbols-outlined text-[42px] text-[#D1D7DC] mb-2">shopping_cart</span>
+          <p class="text-sm font-bold text-[#1C1D1F]">Your cart is empty</p>
+          <p class="text-xs text-[#6A6F73] mt-1">Explore courses to add textile programs here.</p>
+        </div>
+        <div id="cart-items" class="space-y-3"></div>
+      </div>
+      <div id="cart-drawer-footer" class="hidden p-5 border-t border-[#D1D7DC] bg-[#F7F9FA] space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm font-medium text-[#6A6F73]">Estimated Total</span>
+          <span id="cart-subtotal" class="text-lg font-bold text-[#1C1D1F]">₹0</span>
+        </div>
+        <a href="contact.html?topic=Course%20Enrollment" class="block w-full text-center py-3 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px]">Proceed to Enrollment Inquiry →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-[#D1D7DC] shadow-xl relative">
+      <button id="auth-close-btn" type="button" aria-label="Close authentication modal" class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]"><span class="material-symbols-outlined">close</span></button>
+      <h3 id="auth-modal-title" class="text-xl font-bold text-[#1C1D1F] mb-4">Log in to IndEx</h3>
+      <form id="auth-form" class="space-y-4">
+        <div id="auth-name-group" class="hidden">
+          <label for="auth-name" class="block text-xs font-bold text-[#1C1D1F] mb-1">Full Name</label>
+          <input id="auth-name" type="text" placeholder="e.g., Arjun Mehta" class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        </div>
+        <div>
+          <label for="auth-email" class="block text-xs font-bold text-[#1C1D1F] mb-1">Email</label>
+          <input id="auth-email" type="email" required placeholder="name@company.com" class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        </div>
+        <div>
+          <label for="auth-password" class="block text-xs font-bold text-[#1C1D1F] mb-1">Password</label>
+          <input id="auth-password" type="password" required minlength="6" placeholder="Minimum 6 characters" class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        </div>
+        <p id="auth-feedback" class="hidden text-xs text-[#6D28D2] bg-[#F3DAFF]/40 p-2.5 rounded-[4px]"></p>
+        <button id="auth-submit-btn" type="submit" class="w-full h-10 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px]">Log in</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal / Help Modal -->
+  <div id="info-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-[#D1D7DC] shadow-xl relative">
+      <button id="info-close-btn" type="button" aria-label="Close modal" class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]"><span class="material-symbols-outlined">close</span></button>
+      <h3 id="info-modal-title" class="text-lg font-bold text-[#1C1D1F] mb-2"></h3>
+      <p id="info-modal-body" class="text-sm text-[#4E4354] leading-relaxed"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
