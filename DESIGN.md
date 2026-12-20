@@ -116,7 +116,7 @@ This design system establishes a modern, clean, light-mode visual language tailo
 
 The emotional response is one of **competence, clarity, and momentum**—instilling confidence in the technical rigor of the coursework while making discovery and enrollment effortless.
 
-The brand mark pairs a geometric `28px × 28px` interlocking warp-and-weft woven-grid SVG emblem (`#6D28D2`, `rx="6"`) with the standardized **`IndEx`** wordmark (`Ind` in `#1C1D1F` on light / `#FFFFFF` on dark, `Ex` in `#6D28D2` on light / `#D8B4FE` on dark) and the subtitle **Industrial Textile Experts**.
+The brand mark pairs a geometric `28px × 28px` interlocking warp-and-weft woven-grid SVG emblem (`#6D28D2`, `rx="6"`) with the standardized **`IndEx`** wordmark (`Ind` in `#1C1D1F` on light / `#FFFFFF` on dark, `Ex` in `#6D28D2` on light / `#D8B4FE` on dark) and the subtitle **Textile Courses By Industrial Experts**.
 
 The aesthetic follows a **Corporate / Modern** style modeled after leading e-learning marketplaces:
 - **Crisp, high-contrast surfaces:** Pure white canvases (`#FFFFFF`) paired with subtle light-gray section bands (`#F7F9FA`) to organize dense course catalogs without visual fatigue.
