@@ -1,8 +1,15 @@
 // Shared application logic for all IndEx pages
 (function () {
   const CART_KEY = "index_cart_v1";
-  const LANG_KEY = "index_lang_v1";
   const BANNER_KEY = "index_banner_closed_v1";
+  const SITE_CONFIG = window.INDEX_CONFIG || {
+    brandName: "IndEx",
+    domain: "https://indextextile.com",
+    supportEmail: "support@indextextile.com",
+    phoneDisplay: "+91 98765 43210",
+    whatsappNumber: "919876543210",
+    operatingHours: "Mon - Sat: 9:00 AM - 6:00 PM IST"
+  };
 
   // 1. Announcement Bar Dismissal
   const announcementBar = document.getElementById("announcement-bar");
@@ -19,20 +26,34 @@
     }
   }
 
-  // 2. Accessible Courses Dropdown (Desktop Click + Keyboard + Outside Click)
+  // 2. Accessible Courses Dropdown (JS-Controlled Hover w/ 120ms Close Delay + Click + Keyboard)
   const coursesDropdownBtn = document.getElementById("courses-dropdown-btn");
   const coursesDropdownMenu = document.getElementById("courses-dropdown-menu");
   if (coursesDropdownBtn && coursesDropdownMenu) {
+    const dropdownWrap = coursesDropdownBtn.parentElement;
+    let dropdownCloseTimer = null;
+
     const closeDropdown = () => {
+      clearTimeout(dropdownCloseTimer);
       coursesDropdownMenu.classList.add("opacity-0", "invisible");
       coursesDropdownMenu.classList.remove("opacity-100", "visible");
       coursesDropdownBtn.setAttribute("aria-expanded", "false");
     };
     const openDropdown = () => {
+      clearTimeout(dropdownCloseTimer);
       coursesDropdownMenu.classList.remove("opacity-0", "invisible");
       coursesDropdownMenu.classList.add("opacity-100", "visible");
       coursesDropdownBtn.setAttribute("aria-expanded", "true");
     };
+    const scheduleCloseDropdown = () => {
+      clearTimeout(dropdownCloseTimer);
+      dropdownCloseTimer = setTimeout(closeDropdown, 120);
+    };
+
+    if (dropdownWrap) {
+      dropdownWrap.addEventListener("mouseenter", openDropdown);
+      dropdownWrap.addEventListener("mouseleave", scheduleCloseDropdown);
+    }
 
     coursesDropdownBtn.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -42,7 +63,7 @@
     });
 
     document.addEventListener("click", (e) => {
-      if (!coursesDropdownMenu.contains(e.target) && e.target !== coursesDropdownBtn) {
+      if (!coursesDropdownMenu.contains(e.target) && !coursesDropdownBtn.contains(e.target)) {
         closeDropdown();
       }
     });
@@ -71,16 +92,29 @@
     });
   }
 
+  // 3a. Expandable Mobile Courses Sub-Menu
+  const mobileCoursesBtn = document.getElementById("mobile-courses-btn");
+  const mobileCoursesList = document.getElementById("mobile-courses-list");
+  if (mobileCoursesBtn && mobileCoursesList) {
+    mobileCoursesBtn.addEventListener("click", () => {
+      const isHidden = mobileCoursesList.classList.toggle("hidden");
+      mobileCoursesBtn.setAttribute("aria-expanded", String(!isHidden));
+      const icon = mobileCoursesBtn.querySelector(".material-symbols-outlined");
+      if (icon) icon.classList.toggle("rotate-180", !isHidden);
+      syncNavPills(false);
+    });
+  }
+
   // 3b. Tab Pill Glide Navigation (Primary Desktop & Mobile Nav only)
   const NAV_PREV_KEY = "index_nav_prev_key";
   const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   function getActiveNavKey() {
     const path = (window.location.pathname.split("/").pop() || "index.html").toLowerCase();
+    if (path === "tools.html") return "tools";
     if (path === "about.html") return "about";
     if (path === "contact.html") return "contact";
     if (path.startsWith("course-")) return "courses";
-    if (window.location.hash === "#catalog") return "courses";
     return "home";
   }
 
@@ -89,10 +123,12 @@
     const target = track.querySelector(`[data-nav-key="${key}"]`);
     if (!indicator || !target || track.offsetParent === null) return false;
 
-    const x = target.offsetLeft;
-    const y = target.offsetTop;
-    const w = target.offsetWidth;
-    const h = target.offsetHeight;
+    const trackRect = track.getBoundingClientRect();
+    const targetRect = target.getBoundingClientRect();
+    const x = targetRect.left - trackRect.left;
+    const y = targetRect.top - trackRect.top;
+    const w = targetRect.width;
+    const h = targetRect.height;
     const shouldAnimate = animate && !reducedMotionQuery.matches;
 
     if (!shouldAnimate) {
@@ -158,7 +194,7 @@
   }
 
   // Record current active key before navigating to another page, and glide on in-page clicks
-  document.querySelectorAll('.nav-pill-track a[data-nav-key], #courses-dropdown-menu a').forEach((link) => {
+  document.querySelectorAll('.nav-pill-track a[data-nav-key], #courses-dropdown-menu a, #mobile-courses-list a').forEach((link) => {
     link.addEventListener("click", () => {
       const currentKey = getActiveNavKey();
       sessionStorage.setItem(NAV_PREV_KEY, currentKey);
@@ -192,69 +228,139 @@
     navResizeTimer = setTimeout(() => syncNavPills(false), 60);
   });
 
-  // 4. Synchronized Language Switchers (Header + Footer)
-  const langBtn = document.getElementById("lang-btn");
-  const langMenu = document.getElementById("lang-menu");
-  const footerLangBtn = document.getElementById("footer-lang-btn");
-  const footerLangMenu = document.getElementById("footer-lang-menu");
-  const footerLangLabel = document.getElementById("footer-lang-label");
-  const langLabel = document.getElementById("lang-label");
-
-  const LANG_CODES = {
-    English: "en",
-    "Español": "es",
-    "Français": "fr",
-    Deutsch: "de"
-  };
-
-  function applyLanguage(lang) {
-    if (!lang) return;
-    localStorage.setItem(LANG_KEY, lang);
-    document.documentElement.lang = LANG_CODES[lang] || "en";
-    if (langLabel) langLabel.textContent = lang;
-    if (footerLangLabel) footerLangLabel.textContent = lang;
-    document.querySelectorAll(".lang-option").forEach((opt) => {
-      const isActive = opt.dataset.lang === lang;
-      opt.classList.toggle("font-bold", isActive);
-      opt.classList.toggle("text-[#6D28D2]", isActive);
-    });
-  }
-
-  const savedLang = localStorage.getItem(LANG_KEY);
-  if (savedLang) applyLanguage(savedLang);
-
-  function bindLangDropdown(btn, menu) {
-    if (!btn || !menu) return;
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const willShow = menu.classList.contains("hidden");
-      if (langMenu) langMenu.classList.add("hidden");
-      if (footerLangMenu) footerLangMenu.classList.add("hidden");
-      if (willShow) {
-        menu.classList.remove("hidden");
-        btn.setAttribute("aria-expanded", "true");
-      } else {
-        btn.setAttribute("aria-expanded", "false");
-      }
-    });
-  }
-
-  bindLangDropdown(langBtn, langMenu);
-  bindLangDropdown(footerLangBtn, footerLangMenu);
-
-  document.querySelectorAll(".lang-option").forEach((opt) => {
-    opt.addEventListener("click", () => {
-      applyLanguage(opt.dataset.lang);
-      if (langMenu) langMenu.classList.add("hidden");
-      if (footerLangMenu) footerLangMenu.classList.add("hidden");
-      if (langBtn) langBtn.setAttribute("aria-expanded", "false");
-      if (footerLangBtn) footerLangBtn.setAttribute("aria-expanded", "false");
-    });
+  // 4. Hydrate Centralized Site Contact Config (window.INDEX_CONFIG)
+  document.querySelectorAll("[data-site-email]").forEach((el) => {
+    if (el.tagName === "A") el.href = `mailto:${SITE_CONFIG.supportEmail}`;
+    if (el.dataset.siteEmail !== "href-only") el.textContent = SITE_CONFIG.supportEmail;
   });
 
-  document.addEventListener("click", () => {
-    if (langMenu) langMenu.classList.add("hidden");
-    if (footerLangMenu) footerLangMenu.classList.add("hidden");
+  document.querySelectorAll("[data-site-phone]").forEach((el) => {
+    const telHref = "tel:" + SITE_CONFIG.phoneDisplay.replace(/\s+/g, "");
+    if (el.tagName === "A") el.href = telHref;
+    el.textContent = SITE_CONFIG.phoneDisplay;
+  });
+
+  document.querySelectorAll("[data-site-whatsapp]").forEach((el) => {
+    if (el.tagName === "A") el.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}`;
+  });
+
+  document.querySelectorAll("[data-site-phone-inline]").forEach((el) => {
+    el.textContent = `${SITE_CONFIG.phoneDisplay} • Immediate Support`;
+  });
+
+  document.querySelectorAll("[data-site-hours]").forEach((el) => {
+    el.textContent = SITE_CONFIG.operatingHours;
+  });
+
+  // 4b. Screen-Reader Live Region Announcer
+  let srAnnouncer = document.getElementById("sr-announcer");
+  if (!srAnnouncer) {
+    srAnnouncer = document.createElement("div");
+    srAnnouncer.id = "sr-announcer";
+    srAnnouncer.className = "sr-only";
+    srAnnouncer.setAttribute("aria-live", "polite");
+    srAnnouncer.setAttribute("aria-atomic", "true");
+    document.body.appendChild(srAnnouncer);
+  }
+
+  let srTimer = null;
+  window.announceSR = function (message) {
+    if (!srAnnouncer || !message) return;
+    srAnnouncer.textContent = "";
+    clearTimeout(srTimer);
+    srTimer = setTimeout(() => {
+      srAnnouncer.textContent = String(message);
+    }, 30);
+  };
+
+  // 4c. Reusable Accessible Dialog Controller (Focus Trap, Scroll Lock, Focus Restore)
+  const FOCUSABLE_SELECTOR = [
+    "a[href]",
+    "button:not([disabled])",
+    "input:not([disabled]):not([type='hidden'])",
+    "select:not([disabled])",
+    "textarea:not([disabled])",
+    "[tabindex]:not([tabindex='-1'])"
+  ].join(", ");
+
+  const dialogStack = [];
+  const dialogTriggers = new WeakMap();
+
+  function getFocusableElements(container) {
+    return Array.from(container.querySelectorAll(FOCUSABLE_SELECTOR)).filter(
+      (el) => el.offsetParent !== null && getComputedStyle(el).visibility !== "hidden"
+    );
+  }
+
+  window.openDialog = function (dialogEl, triggerEl) {
+    if (!dialogEl) return;
+    const isAlreadyOpen = dialogStack.includes(dialogEl);
+    if (!isAlreadyOpen) {
+      dialogTriggers.set(dialogEl, triggerEl || document.activeElement);
+      dialogStack.push(dialogEl);
+    }
+    dialogEl.classList.remove("hidden");
+    document.body.classList.add("overflow-hidden");
+
+    requestAnimationFrame(() => {
+      const focusables = getFocusableElements(dialogEl);
+      if (focusables.length > 0) {
+        focusables[0].focus();
+      } else {
+        if (!dialogEl.hasAttribute("tabindex")) dialogEl.setAttribute("tabindex", "-1");
+        dialogEl.focus();
+      }
+    });
+  };
+
+  window.closeDialog = function (dialogEl) {
+    if (!dialogEl || dialogEl.classList.contains("hidden")) return;
+    dialogEl.classList.add("hidden");
+
+    const idx = dialogStack.indexOf(dialogEl);
+    if (idx !== -1) dialogStack.splice(idx, 1);
+
+    if (dialogStack.length === 0) {
+      document.body.classList.remove("overflow-hidden");
+    }
+
+    const trigger = dialogTriggers.get(dialogEl);
+    dialogTriggers.delete(dialogEl);
+    if (trigger && typeof trigger.focus === "function" && document.contains(trigger)) {
+      trigger.focus();
+    }
+  };
+
+  document.addEventListener("keydown", (e) => {
+    if (dialogStack.length === 0) return;
+    const activeDialog = dialogStack[dialogStack.length - 1];
+
+    if (e.key === "Escape") {
+      e.preventDefault();
+      window.closeDialog(activeDialog);
+      return;
+    }
+
+    if (e.key === "Tab") {
+      const focusables = getFocusableElements(activeDialog);
+      if (focusables.length === 0) {
+        e.preventDefault();
+        return;
+      }
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey) {
+        if (document.activeElement === first || !activeDialog.contains(document.activeElement)) {
+          e.preventDefault();
+          last.focus();
+        }
+      } else {
+        if (document.activeElement === last || !activeDialog.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    }
   });
 
   // 5. Shopping Cart Drawer (Persisted in localStorage)
@@ -264,6 +370,22 @@
     } catch {
       return [];
     }
+  }
+  window.INDEX_GET_CART = getCart;
+
+  function syncAddCartButtons(cart) {
+    const idsInCart = new Set(cart.map((item) => item.id));
+    document.querySelectorAll("[data-add-cart]").forEach((btn) => {
+      const labelSpan = btn.querySelector("span:not(.material-symbols-outlined)");
+      if (!btn.dataset.originalLabel) {
+        btn.dataset.originalLabel = (labelSpan ? labelSpan.textContent : btn.textContent).trim();
+      }
+      const inCart = idsInCart.has(btn.dataset.courseId);
+      const nextText = inCart ? "In Cart ✓" : btn.dataset.originalLabel;
+      if (labelSpan) labelSpan.textContent = nextText;
+      else btn.textContent = nextText;
+      btn.setAttribute("aria-pressed", String(inCart));
+    });
   }
 
   function saveCart(cart) {
@@ -277,6 +399,7 @@
 
   function renderCartUI() {
     const cart = getCart();
+    syncAddCartButtons(cart);
     const badge = document.getElementById("cart-count-badge");
     const itemsEl = document.getElementById("cart-items");
     const emptyEl = document.getElementById("cart-empty");
@@ -305,13 +428,13 @@
       .map((item) => {
         total += Number(item.price) || 0;
         return `
-          <div class="flex items-start justify-between gap-3 p-3 border border-[#D1D7DC] rounded-lg bg-[#F7F9FA]">
+          <div class="flex items-start justify-between gap-3 p-3 border border-border rounded-lg bg-surface-subtle">
             <div class="min-w-0">
-              <p class="text-sm font-bold text-[#1C1D1F] leading-snug">${escapeHtml(item.title)}</p>
-              <p class="text-xs text-[#6A6F73] mt-0.5">${escapeHtml(item.instructor || "IndEx Faculty")}</p>
-              <p class="text-sm font-bold text-[#6D28D2] mt-1">${formatINR(item.price)}</p>
+              <p class="text-sm font-bold text-on-surface leading-snug">${escapeHtml(item.title)}</p>
+              <p class="text-xs text-muted mt-0.5">${escapeHtml(item.instructor || "IndEx Faculty")}</p>
+              <p class="text-sm font-bold text-primary mt-1">${formatINR(item.price)}</p>
             </div>
-            <button type="button" class="remove-cart-item text-xs text-[#6A6F73] hover:text-[#BA1A1A] font-medium shrink-0 px-2 py-1" data-id="${escapeHtml(item.id)}" aria-label="Remove ${escapeHtml(item.title)}">
+            <button type="button" class="remove-cart-item text-xs text-muted hover:text-error font-medium shrink-0 px-2 py-1" data-id="${escapeHtml(item.id)}" aria-label="Remove ${escapeHtml(item.title)}">
               Remove
             </button>
           </div>
@@ -323,8 +446,15 @@
 
     itemsEl.querySelectorAll(".remove-cart-item").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const nextCart = getCart().filter((c) => c.id !== btn.dataset.id);
+        const currentCart = getCart();
+        const removed = currentCart.find((c) => c.id === btn.dataset.id);
+        const nextCart = currentCart.filter((c) => c.id !== btn.dataset.id);
         saveCart(nextCart);
+        if (removed) {
+          window.announceSR(`Removed ${removed.title} from cart`);
+        }
+        const closeBtn = document.getElementById("cart-close-btn");
+        if (nextCart.length === 0 && closeBtn) closeBtn.focus();
       });
     });
   }
@@ -337,20 +467,20 @@
       .replace(/"/g, "&quot;");
   }
 
-  function openCartDrawer() {
-    const drawer = document.getElementById("cart-drawer");
-    if (!drawer) return;
-    drawer.classList.remove("hidden");
+  const cartDrawer = document.getElementById("cart-drawer");
+
+  function openCartDrawer(triggerEl) {
+    if (!cartDrawer) return;
     renderCartUI();
+    window.openDialog(cartDrawer, triggerEl);
   }
 
   function closeCartDrawer() {
-    const drawer = document.getElementById("cart-drawer");
-    if (drawer) drawer.classList.add("hidden");
+    if (cartDrawer) window.closeDialog(cartDrawer);
   }
 
   document.querySelectorAll("[data-open-cart]").forEach((btn) => {
-    btn.addEventListener("click", openCartDrawer);
+    btn.addEventListener("click", () => openCartDrawer(btn));
   });
 
   const cartCloseBtn = document.getElementById("cart-close-btn");
@@ -373,39 +503,36 @@
     if (!cart.some((item) => item.id === id)) {
       cart.push({ id, title, price, instructor });
       saveCart(cart);
+      window.announceSR(`Added ${title} to cart`);
+    } else {
+      window.announceSR(`${title} is already in your cart`);
     }
-    openCartDrawer();
+    openCartDrawer(addBtn);
   });
 
   renderCartUI();
 
-  // 6. Auth Modal (Log in / Sign up)
+  // 6. Student Portal Modal (Honest Early-Access Waitlist — No Password Collection)
   const authModal = document.getElementById("auth-modal");
   const authCloseBtn = document.getElementById("auth-close-btn");
-  const authTitle = document.getElementById("auth-modal-title");
-  const authSubmitBtn = document.getElementById("auth-submit-btn");
-  const authNameGroup = document.getElementById("auth-name-group");
-  const authNameInput = document.getElementById("auth-name");
   const authForm = document.getElementById("auth-form");
+  const portalEmailInput = document.getElementById("portal-notify-email");
   const authFeedback = document.getElementById("auth-feedback");
+  const portalMailtoLink = document.getElementById("portal-mailto-link");
 
-  function openAuthModal(mode) {
+  function openAuthModal(_mode, triggerEl) {
     if (!authModal) return;
-    const isSignup = mode === "signup";
-    if (authTitle) authTitle.textContent = isSignup ? "Create your IndEx account" : "Log in to IndEx";
-    if (authSubmitBtn) authSubmitBtn.textContent = isSignup ? "Sign up" : "Log in";
-    if (authNameGroup) authNameGroup.classList.toggle("hidden", !isSignup);
-    if (authNameInput) authNameInput.required = isSignup;
     if (authFeedback) authFeedback.classList.add("hidden");
-    authModal.classList.remove("hidden");
+    if (portalMailtoLink) portalMailtoLink.classList.add("hidden");
+    window.openDialog(authModal, triggerEl);
   }
 
   function closeAuthModal() {
-    if (authModal) authModal.classList.add("hidden");
+    if (authModal) window.closeDialog(authModal);
   }
 
   document.querySelectorAll("[data-open-auth]").forEach((btn) => {
-    btn.addEventListener("click", () => openAuthModal(btn.dataset.openAuth));
+    btn.addEventListener("click", () => openAuthModal(btn.dataset.openAuth, btn));
   });
 
   if (authCloseBtn) authCloseBtn.addEventListener("click", closeAuthModal);
@@ -418,10 +545,26 @@
   if (authForm) {
     authForm.addEventListener("submit", (e) => {
       e.preventDefault();
+      const email = portalEmailInput ? portalEmailInput.value.trim() : "";
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        if (authFeedback) {
+          authFeedback.classList.remove("hidden");
+          authFeedback.textContent = "Please enter a valid email address to request cohort portal access.";
+        }
+        return;
+      }
+
       if (authFeedback) {
         authFeedback.classList.remove("hidden");
-        authFeedback.textContent = "Account portal demo: authentication backend is not connected yet. Use the Contact page to request course enrollment.";
+        authFeedback.textContent = `Request prepared for ${email}. Click "Send Access Request" below or contact admissions directly.`;
       }
+      if (portalMailtoLink) {
+        const subject = `[${SITE_CONFIG.brandName} Student Portal] Cohort Access Request`;
+        const body = `Hi ${SITE_CONFIG.brandName} team,\n\nPlease notify me when live cohort LMS portal access opens.\nEmail: ${email}`;
+        portalMailtoLink.href = `mailto:${SITE_CONFIG.supportEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        portalMailtoLink.classList.remove("hidden");
+      }
+      window.announceSR("Student portal access request prepared.");
     });
   }
 
@@ -434,7 +577,7 @@
   const INFO_COPY = {
     help: {
       title: "Help & Support",
-      body: "Need help choosing a textile course or accessing study sheets? Reach our instructors Monday–Saturday, 9:00 AM–6:00 PM IST at support@indextextile.com or visit the Contact page."
+      body: `Need help choosing a textile course or accessing study sheets? Reach our instructors ${SITE_CONFIG.operatingHours} at ${SITE_CONFIG.supportEmail} or visit the Contact page.`
     },
     terms: {
       title: "Terms of Service",
@@ -454,43 +597,101 @@
       if (!content || !infoModal) return;
       if (infoTitle) infoTitle.textContent = content.title;
       if (infoBody) infoBody.textContent = content.body;
-      infoModal.classList.remove("hidden");
+      window.openDialog(infoModal, link);
     });
   });
 
   if (infoCloseBtn) {
-    infoCloseBtn.addEventListener("click", () => infoModal.classList.add("hidden"));
+    infoCloseBtn.addEventListener("click", () => window.closeDialog(infoModal));
   }
   if (infoModal) {
     infoModal.addEventListener("click", (e) => {
-      if (e.target === infoModal) infoModal.classList.add("hidden");
+      if (e.target === infoModal) window.closeDialog(infoModal);
     });
   }
 
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
-      closeCartDrawer();
-      closeAuthModal();
-      if (infoModal) infoModal.classList.add("hidden");
-    }
-  });
+  // 8. Global Search Bar Handler (Routes directly to best-matching course page or learning areas)
+  const COURSE_SEARCH_INDEX = [
+    { url: "course-cad.html", keywords: "cad design dobby jacquard weave draft peg plan loom" },
+    { url: "course-weaving.html", keywords: "weaving airjet rapier shuttle loom weft stops efficiency nozzle" },
+    { url: "course-fibres.html", keywords: "fibres fiber yarn count ne nm tex denier spinning uster twist cotton polyester" },
+    { url: "course-costing.html", keywords: "costing gsm analysis fabric teardown reed denting epi ppi export quotation" },
+    { url: "course-planning.html", keywords: "production planning warping sizing beam scheduling allocation mill" },
+    { url: "course-quality.html", keywords: "processing wet dyeing defects quality qa 4-point inspection iso aql" }
+  ];
 
-  // 8. Global Search Bar Handler (Filters on index.html or navigates to index.html?q=...#catalog)
   document.querySelectorAll(".global-search-form").forEach((form) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
+      if (mobileMenu && !mobileMenu.classList.contains("hidden") && mobileMenuBtn) {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+        const icon = mobileMenuBtn.querySelector(".material-symbols-outlined");
+        if (icon) icon.textContent = "menu";
+      }
       const input = form.querySelector("input");
-      const query = input ? input.value.trim() : "";
-      if (typeof window.applyCatalogFilter === "function") {
-        window.applyCatalogFilter("all", query);
-        const catalogEl = document.getElementById("catalog");
-        if (catalogEl) catalogEl.scrollIntoView({ behavior: "smooth" });
+      const query = input ? input.value.trim().toLowerCase() : "";
+
+      if (query) {
+        if (query.includes("calculator") || query.includes("converter") || query.includes("tool")) {
+          window.location.href = "tools.html";
+          return;
+        }
+        const terms = query.split(/\s+/).filter(Boolean);
+        let bestMatch = null;
+        let bestScore = 0;
+        COURSE_SEARCH_INDEX.forEach((entry) => {
+          const score = terms.reduce((acc, term) => acc + (entry.keywords.includes(term) ? 1 : 0), 0);
+          if (score > bestScore) {
+            bestScore = score;
+            bestMatch = entry;
+          }
+        });
+        if (bestMatch) {
+          sessionStorage.setItem(NAV_PREV_KEY, getActiveNavKey());
+          window.location.href = bestMatch.url;
+          return;
+        }
+      }
+
+      const learningAreas = document.getElementById("learning-areas");
+      if (learningAreas) {
+        learningAreas.scrollIntoView({ behavior: "smooth" });
+        window.announceSR("Showing all six IndEx course domains.");
       } else {
-        const target = query
-          ? `index.html?q=${encodeURIComponent(query)}#catalog`
-          : "index.html#catalog";
-        window.location.href = target;
+        window.location.href = "index.html#learning-areas";
       }
     });
   });
+  // 9. Smooth Image Reveal (zero-flicker cached check + decode() + error fallback)
+  function revealImage(img) {
+    img.classList.add("is-loaded");
+    const frame = img.closest(".img-frame");
+    if (frame) frame.classList.add("is-loaded");
+  }
+
+  function decodeAndReveal(img) {
+    if (typeof img.decode === "function") {
+      img.decode().catch(() => {}).then(() => revealImage(img));
+    } else {
+      revealImage(img);
+    }
+  }
+
+  function initSmoothImages() {
+    document.querySelectorAll("img.img-smooth").forEach((img) => {
+      if (img.complete && img.naturalWidth > 0) {
+        revealImage(img);
+        return;
+      }
+      img.addEventListener("load", () => decodeAndReveal(img), { once: true });
+      img.addEventListener("error", () => revealImage(img), { once: true });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initSmoothImages);
+  } else {
+    initSmoothImages();
+  }
 })();

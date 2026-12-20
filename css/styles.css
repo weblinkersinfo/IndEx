@@ -76,9 +76,93 @@ textarea:focus-visible {
   color: #6D28D2;
 }
 
+/* Subtle geometric weave-grid surface utilities */
+.bg-weave-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(28, 29, 31, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(28, 29, 31, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bg-weave-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Smooth image placeholder shimmer & fade-in reveal */
+.img-frame {
+  background-color: #EEF1F4;
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.55) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: img-shimmer 1.4s ease-in-out infinite;
+}
+
+.img-frame.is-loaded {
+  background-image: none;
+  animation: none;
+}
+
+@keyframes img-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Use :where() so Tailwind hover:scale-105 / group-hover:scale-105 always win on hover */
+:where(.img-smooth) {
+  opacity: 0;
+  transform: scale(1.015);
+}
+
+.img-smooth {
+  transition:
+    opacity 350ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:where(.img-smooth.is-loaded) {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Smooth carousel slide fade-in */
+@keyframes slideFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-fade-in {
+  animation: slideFadeIn 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .nav-pill-indicator,
-  .nav-pill-item {
+  .nav-pill-item,
+  .img-smooth {
     transition: none !important;
+  }
+  .img-frame,
+  .slide-fade-in {
+    animation: none !important;
+  }
+  .img-smooth {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }

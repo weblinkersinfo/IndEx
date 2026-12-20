@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free industrial textile engineering calculators from IndEx: Woven Fabric GSM & Grey Costing Calculator and Bidirectional Yarn Count Converter (Ne, Nm, Tex, Denier).">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%236D28D2'/%3E%3Cg fill='%23FFFFFF'%3E%3Crect x='4.5' y='7.75' width='11' height='3.5' rx='1'/%3E%3Crect x='21.5' y='7.75' width='2' height='3.5' rx='0.75'/%3E%3Crect x='12.5' y='16.75' width='11' height='3.5' rx='1'/%3E%3Crect x='4.5' y='16.75' width='2' height='3.5' rx='0.75'/%3E%3Crect x='16.75' y='4.5' width='3.5' height='11' rx='1'/%3E%3Crect x='16.75' y='21.5' width='3.5' height='2' rx='0.75'/%3E%3Crect x='7.75' y='12.5' width='3.5' height='11' rx='1'/%3E%3Crect x='7.75' y='4.5' width='3.5' height='2' rx='0.75'/%3E%3C/g%3E%3C/svg%3E">
+  <title>Free Textile GSM, Costing &amp; Yarn Count Calculators | IndEx</title>
+  <!-- Update canonical and OG base URL to final production domain before launch -->
+  <link rel="canonical" href="https://indextextile.com/tools.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IndEx">
+  <meta property="og:title" content="Free Textile GSM, Costing &amp; Yarn Count Calculators | IndEx">
+  <meta property="og:description" content="Calculate woven fabric GSM, linear weight, grey fabric cost per meter, and convert Ne, Nm, Tex, and Denier counts instantly.">
+  <meta property="og:url" content="https://indextextile.com/tools.html">
+  <meta property="og:image" content="https://indextextile.com/images/fabric-costing.webp">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Free Textile GSM, Costing &amp; Yarn Count Calculators | IndEx">
+  <meta name="twitter:description" content="Free woven fabric GSM, grey costing, and bidirectional yarn count conversion tools built by textile professionals.">
+  <meta name="twitter:image" content="https://indextextile.com/images/fabric-costing.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "IndEx Free Industrial Textile Calculators",
+    "url": "https://indextextile.com/tools.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "All",
+    "browserRequirements": "Requires JavaScript",
+    "description": "Real-time Woven Fabric GSM & Grey Costing Calculator and Bidirectional Yarn Count Converter (Ne, Nm, Tex, Denier) for textile engineers and weaving mills.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "provider": {
+      "@type": "EducationalOrganization",
+      "name": "IndEx — Industrial Experts",
+      "url": "https://indextextile.com/"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@24,400,0..1&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-surface text-on-surface font-sans antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:font-bold focus:text-sm focus:rounded">
+    Skip to main content
+  </a>
+
+  <!-- Top Announcement Bar -->
+  <div id="announcement-bar" class="bg-secondary-fixed text-on-secondary-fixed w-full py-2.5 px-10 relative flex items-center justify-center text-center text-xs font-bold">
+    <p>New Industrial Weaving &amp; Textile Costing Cohorts Open — Practical, Industry-Aligned Technical Training</p>
+    <button id="close-announcement" type="button" aria-label="Close announcement" class="absolute right-4 top-1/2 -translate-y-1/2 text-on-secondary-fixed hover:opacity-70 p-1 transition-opacity">
+      <span aria-hidden="true" class="material-symbols-outlined text-[18px]">close</span>
+    </button>
+  </div>
+
+  <!-- Unified Header -->
+  <header class="bg-white sticky top-0 z-50 w-full border-b border-border">
+    <div class="flex items-center justify-between w-full px-4 sm:px-6 max-w-[1340px] mx-auto h-[72px] gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="28" height="28" rx="6" fill="#6D28D2"/>
+          <g fill="#FFFFFF">
+            <rect x="4.5" y="7.75" width="11" height="3.5" rx="1"/>
+            <rect x="21.5" y="7.75" width="2" height="3.5" rx="0.75"/>
+            <rect x="12.5" y="16.75" width="11" height="3.5" rx="1"/>
+            <rect x="4.5" y="16.75" width="2" height="3.5" rx="0.75"/>
+            <rect x="16.75" y="4.5" width="3.5" height="11" rx="1"/>
+            <rect x="16.75" y="21.5" width="3.5" height="2" rx="0.75"/>
+            <rect x="7.75" y="12.5" width="3.5" height="11" rx="1"/>
+            <rect x="7.75" y="4.5" width="3.5" height="2" rx="0.75"/>
+          </g>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="text-[22px] sm:text-[24px] font-extrabold tracking-tight leading-none text-on-surface">Ind<span class="text-primary">Ex</span></span>
+          <span class="text-[10px] font-semibold uppercase tracking-[0.08em] text-muted mt-0.5 leading-none whitespace-nowrap">Industrial Textile Experts</span>
+        </div>
+      </a>
+
+      <form class="global-search-form flex-1 hidden sm:block max-w-sm mx-auto" role="search">
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-muted text-[20px] pointer-events-none">search</span>
+          <input type="search" placeholder="Search textile courses, weaving, CAD, costing..." class="w-full pl-11 pr-4 bg-surface-subtle border border-on-surface rounded-full text-sm text-on-surface placeholder:text-muted focus:outline-none focus:bg-white focus:border-primary transition-colors h-10">
+        </div>
+      </form>
+
+      <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+        <nav class="hidden lg:flex items-center gap-1 nav-pill-track" aria-label="Primary navigation">
+          <span class="nav-pill-indicator" aria-hidden="true"></span>
+          <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">Home</a>
+          <div class="relative group">
+            <button id="courses-dropdown-btn" type="button" data-nav-key="courses" aria-expanded="false" aria-controls="courses-dropdown-menu" class="nav-pill-item flex items-center gap-1 px-3.5 py-2 text-sm text-on-surface font-bold">
+              <span>Courses</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px]">expand_more</span>
+            </button>
+            <div id="courses-dropdown-menu" class="absolute left-0 top-full mt-1 w-72 bg-white border border-border rounded-[4px] shadow-lg opacity-0 invisible transition-all duration-150 py-2 z-50">
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-cad.html">01. Fabric Designing &amp; CAD</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-weaving.html">02. Weaving Technology</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-fibres.html">03. Textile Fibres &amp; Yarn</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-costing.html">04. Fabric Analysis &amp; Costing</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-planning.html">05. Production Planning</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-quality.html">06. Processing &amp; Quality</a>
+            </div>
+          </div>
+          <a href="tools.html" data-nav-key="tools" aria-current="page" class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">Tools</a>
+          <a href="about.html" data-nav-key="about" class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">About Us</a>
+          <a href="contact.html" data-nav-key="contact" class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">Contact</a>
+        </nav>
+
+        <button type="button" data-open-cart aria-label="Open Shopping Cart" class="text-on-surface hover:text-primary transition-colors p-1.5 relative">
+          <span aria-hidden="true" class="material-symbols-outlined text-[22px]">shopping_cart</span>
+          <span id="cart-count-badge" class="hidden absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-primary text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+
+        <div class="hidden sm:flex items-center gap-2">
+          <button type="button" data-open-auth="portal"
+            class="px-3.5 h-10 border border-primary text-primary font-bold text-sm rounded-[4px] hover:bg-primary/5 active:scale-[0.98] transition-all whitespace-nowrap">Student Portal</button>
+          <a href="contact.html?topic=Course%20Enrollment"
+            class="inline-flex items-center justify-center px-4 h-10 bg-primary text-white font-bold text-sm rounded-[4px] hover:bg-primary-hover active:scale-[0.98] transition-all whitespace-nowrap">Enroll Now</a>
+        </div>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden p-2 text-on-surface hover:text-primary rounded-[4px] border border-border">
+          <span aria-hidden="true" class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-border bg-white px-4 py-4 space-y-4">
+      <form class="global-search-form sm:hidden" role="search">
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-3.5 text-muted text-[20px] pointer-events-none">search</span>
+          <input type="search" placeholder="Search courses..." class="w-full pl-11 pr-4 bg-surface-subtle border border-on-surface rounded-full text-sm text-on-surface h-10">
+        </div>
+      </form>
+      <nav class="flex flex-col gap-1 nav-pill-track" aria-label="Mobile navigation">
+        <span class="nav-pill-indicator" aria-hidden="true"></span>
+        <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">Home</a>
+        <button id="mobile-courses-btn" type="button" data-nav-key="courses" aria-expanded="false" aria-controls="mobile-courses-list" class="nav-pill-item w-full flex items-center justify-between px-3.5 py-2 text-sm font-bold text-on-surface text-left">
+          <span>Courses</span>
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] transition-transform duration-150">expand_more</span>
+        </button>
+        <div id="mobile-courses-list" class="hidden pl-4 space-y-0.5">
+          <a href="course-cad.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">01. Fabric Designing &amp; CAD</a>
+          <a href="course-weaving.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">02. Weaving Technology</a>
+          <a href="course-fibres.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">03. Textile Fibres &amp; Yarn</a>
+          <a href="course-costing.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">04. Fabric Analysis &amp; Costing</a>
+          <a href="course-planning.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">05. Production Planning</a>
+          <a href="course-quality.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">06. Processing &amp; Quality</a>
+        </div>
+        <a href="tools.html" data-nav-key="tools" aria-current="page" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">Tools</a>
+        <a href="about.html" data-nav-key="about" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">About Us</a>
+        <a href="contact.html" data-nav-key="contact" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">Contact</a>
+      </nav>
+      <div class="flex sm:hidden items-center gap-2 pt-2 border-t border-border">
+        <button type="button" data-open-auth="portal"
+          class="flex-1 h-10 border border-primary text-primary font-bold text-sm rounded-[4px]">Student Portal</button>
+        <a href="contact.html?topic=Course%20Enrollment"
+          class="flex-1 inline-flex items-center justify-center h-10 bg-primary text-white font-bold text-sm rounded-[4px]">Enroll Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="flex-1">
+    <!-- Compact Hero Band -->
+    <section class="bg-surface-subtle bg-weave-grid-light border-b border-border py-10 lg:py-12">
+      <div class="max-w-[1340px] mx-auto px-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] bg-primary-fixed text-on-primary-fixed text-[11px] font-bold tracking-wider uppercase mb-3">
+              <span aria-hidden="true" class="material-symbols-outlined text-[14px]">calculate</span>
+              <span>Free Mill Utilities</span>
+            </span>
+            <h1 class="text-[28px] md:text-[36px] leading-[1.15] font-bold tracking-tight text-on-surface mb-2">
+              Industrial Textile Calculators
+            </h1>
+            <p class="text-[15px] leading-[1.55] text-on-surface-variant">
+              Instant mill-ready calculations for woven fabric GSM, linear weight, grey fabric costing, and bidirectional yarn count conversion — built directly from shop-floor formulas.
+            </p>
+          </div>
+          <div class="flex items-center gap-2 text-xs text-muted shrink-0">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary">bolt</span>
+            <span>Runs locally in your browser • Instant recalculation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Workspace -->
+    <section class="py-10 lg:py-12 bg-surface">
+      <div class="max-w-[1340px] mx-auto px-6">
+        <!-- Accessible Two-Tab Switcher -->
+        <div class="flex items-center gap-2 border-b border-border mb-8 overflow-x-auto" role="tablist" aria-label="Textile calculator tools">
+          <button
+            id="tab-gsm"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-gsm"
+            tabindex="0"
+            class="calc-tab inline-flex items-center gap-2 px-4 py-3 text-sm font-bold whitespace-nowrap border-b-2 border-primary text-primary transition-colors">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px]">grid_on</span>
+            <span>Woven Fabric GSM &amp; Grey Costing</span>
+          </button>
+          <button
+            id="tab-yarn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-yarn"
+            tabindex="-1"
+            class="calc-tab inline-flex items-center gap-2 px-4 py-3 text-sm font-bold whitespace-nowrap border-b-2 border-transparent text-muted hover:text-on-surface transition-colors">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px]">swap_horiz</span>
+            <span>Yarn Count Converter</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: Woven Fabric GSM & Grey Costing Calculator -->
+        <div id="panel-gsm" role="tabpanel" aria-labelledby="tab-gsm" class="space-y-8">
+          <!-- Quick Fabric Presets Bar -->
+          <div class="bg-surface-subtle border border-border rounded-lg p-4 flex flex-col lg:flex-row lg:items-center gap-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-muted shrink-0">Quick Presets:</span>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" data-preset="poplin"
+                class="preset-btn px-3.5 py-2 rounded-full border border-primary bg-primary-soft text-primary text-xs font-bold transition-colors hover:bg-primary hover:text-white">
+                40s × 40s Poplin (120×72, 63&quot;)
+              </button>
+              <button type="button" data-preset="sheeting"
+                class="preset-btn px-3.5 py-2 rounded-full border border-border bg-white text-on-surface text-xs font-bold transition-colors hover:border-primary hover:text-primary">
+                20s × 20s Sheeting (60×60, 63&quot;)
+              </button>
+              <button type="button" data-preset="twill"
+                class="preset-btn px-3.5 py-2 rounded-full border border-border bg-white text-on-surface text-xs font-bold transition-colors hover:border-primary hover:text-primary">
+                30s × 30s Twill (100×80, 58&quot;)
+              </button>
+            </div>
+          </div>
+
+          <!-- 7 / 5 Split Engineering Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <!-- Left Panel: Inputs -->
+            <div class="lg:col-span-7 bg-surface border border-border rounded-lg p-6 space-y-6">
+              <!-- Group 1: Construction -->
+              <div>
+                <h2 class="text-sm font-bold uppercase tracking-wider text-on-surface pb-2 border-b border-border mb-4 flex items-center gap-2">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary">straighten</span>
+                  <span>1. Fabric Construction</span>
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  <div>
+                    <label for="calc-epi" class="block text-xs font-bold text-on-surface mb-1.5">EPI (Ends / inch)</label>
+                    <input id="calc-epi" type="number" min="0" step="1" inputmode="decimal" value="120"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-ppi" class="block text-xs font-bold text-on-surface mb-1.5">PPI (Picks / inch)</label>
+                    <input id="calc-ppi" type="number" min="0" step="1" inputmode="decimal" value="72"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-width" class="block text-xs font-bold text-on-surface mb-1.5">Fabric Width (inches)</label>
+                    <input id="calc-width" type="number" min="0" step="0.5" inputmode="decimal" value="63"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-warp-ne" class="block text-xs font-bold text-on-surface mb-1.5">Warp Count (Ne)</label>
+                    <input id="calc-warp-ne" type="number" min="0.1" step="0.5" inputmode="decimal" value="40"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-weft-ne" class="block text-xs font-bold text-on-surface mb-1.5">Weft Count (Ne)</label>
+                    <input id="calc-weft-ne" type="number" min="0.1" step="0.5" inputmode="decimal" value="40"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Group 2: Crimp & Allowances -->
+              <div>
+                <h2 class="text-sm font-bold uppercase tracking-wider text-on-surface pb-2 border-b border-border mb-4 flex items-center gap-2">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary">waves</span>
+                  <span>2. Crimp &amp; Allowances</span>
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label for="calc-warp-crimp" class="block text-xs font-bold text-on-surface mb-1.5">Warp Crimp (%)</label>
+                    <input id="calc-warp-crimp" type="number" min="0" step="0.5" inputmode="decimal" value="6"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-weft-crimp" class="block text-xs font-bold text-on-surface mb-1.5">Weft Crimp (%)</label>
+                    <input id="calc-weft-crimp" type="number" min="0" step="0.5" inputmode="decimal" value="6"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-wastage" class="block text-xs font-bold text-on-surface mb-1.5">Yarn Wastage (%)</label>
+                    <input id="calc-wastage" type="number" min="0" step="0.5" inputmode="decimal" value="3"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Group 3: Costing Rates -->
+              <div>
+                <h2 class="text-sm font-bold uppercase tracking-wider text-on-surface pb-2 border-b border-border mb-4 flex items-center gap-2">
+                  <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary">currency_rupee</span>
+                  <span>3. Costing Rates <span class="text-muted font-medium normal-case">(Optional)</span></span>
+                </h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <div>
+                    <label for="calc-warp-rate" class="block text-xs font-bold text-on-surface mb-1.5">Warp Yarn Rate (₹/kg)</label>
+                    <input id="calc-warp-rate" type="number" min="0" step="1" inputmode="decimal" value="320"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-weft-rate" class="block text-xs font-bold text-on-surface mb-1.5">Weft Yarn Rate (₹/kg)</label>
+                    <input id="calc-weft-rate" type="number" min="0" step="1" inputmode="decimal" value="310"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                  <div>
+                    <label for="calc-weaving-cost" class="block text-xs font-bold text-on-surface mb-1.5">Weaving Cost (₹/meter)</label>
+                    <input id="calc-weaving-cost" type="number" min="0" step="0.5" inputmode="decimal" value="18"
+                      class="gsm-input w-full h-11 px-3 rounded-[4px] border border-border bg-white text-sm font-medium text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  </div>
+                </div>
+                <p id="calc-validation-note" class="hidden mt-3 text-xs text-error font-medium" role="status">
+                  Enter positive values for Warp Count (Ne) and Weft Count (Ne) to compute GSM.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Panel: Sticky Summary Card -->
+            <aside class="lg:col-span-5 bg-inverse-surface text-white rounded-xl p-6 bg-weave-grid-dark border border-inverse-border lg:sticky lg:top-[88px] space-y-6" aria-label="Calculated fabric results">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-wider text-inverse-primary mb-1">Total Fabric GSM</p>
+                <div class="flex items-baseline gap-2">
+                  <span id="out-total-gsm" class="text-[40px] leading-none font-extrabold tracking-tight tabular-nums">118.30</span>
+                  <span class="text-sm font-medium text-inverse-on-surface/80">g/m²</span>
+                </div>
+
+                <!-- Warp vs Weft Stacked Proportion Bar -->
+                <div class="mt-4">
+                  <div class="h-2.5 w-full rounded-full bg-white/10 overflow-hidden flex" aria-hidden="true">
+                    <div id="bar-warp" class="h-full bg-inverse-primary transition-all duration-200" style="width: 62.5%;"></div>
+                    <div id="bar-weft" class="h-full bg-badge-best-bg transition-all duration-200" style="width: 37.5%;"></div>
+                  </div>
+                  <div class="flex items-center justify-between text-xs mt-2.5 gap-3 tabular-nums">
+                    <span class="flex items-center gap-1.5 text-inverse-on-surface">
+                      <span class="w-2.5 h-2.5 rounded-full bg-inverse-primary inline-block" aria-hidden="true"></span>
+                      Warp: <strong id="out-warp-gsm">73.94</strong> (<span id="out-warp-pct">62.5%</span>)
+                    </span>
+                    <span class="flex items-center gap-1.5 text-inverse-on-surface">
+                      <span class="w-2.5 h-2.5 rounded-full bg-badge-best-bg inline-block" aria-hidden="true"></span>
+                      Weft: <strong id="out-weft-gsm">44.36</strong> (<span id="out-weft-pct">37.5%</span>)
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Linear Weight -->
+              <div class="pt-5 border-t border-inverse-border space-y-2.5">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-inverse-on-surface/70">Linear Fabric Weight</p>
+                <div class="flex items-baseline justify-between gap-2 tabular-nums">
+                  <span class="text-sm text-inverse-on-surface/80">Weight per meter</span>
+                  <span class="text-lg font-bold"><span id="out-g-per-m">189.3</span> <span class="text-xs font-medium text-inverse-on-surface/70">g/m</span></span>
+                </div>
+                <div class="flex items-baseline justify-between gap-2 tabular-nums">
+                  <span class="text-sm text-inverse-on-surface/80">Weight per 100 meters</span>
+                  <span class="text-base font-bold"><span id="out-kg-per-100m">18.93</span> <span class="text-xs font-medium text-inverse-on-surface/70">kg / 100m</span></span>
+                </div>
+                <div class="flex items-center justify-between text-xs text-inverse-on-surface/70 tabular-nums pt-1">
+                  <span>Warp: <strong id="out-warp-kg100" class="text-inverse-on-surface">11.83</strong> kg</span>
+                  <span>Weft: <strong id="out-weft-kg100" class="text-inverse-on-surface">7.10</strong> kg</span>
+                </div>
+              </div>
+
+              <!-- Grey Costing -->
+              <div class="pt-5 border-t border-inverse-border space-y-2.5">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-inverse-on-surface/70">Estimated Grey Fabric Cost</p>
+                <div class="flex items-baseline justify-between gap-2 tabular-nums">
+                  <span class="text-sm text-inverse-on-surface/80">Total Grey Cost</span>
+                  <span class="text-2xl font-extrabold text-white"><span id="out-total-cost">₹79.66</span><span class="text-xs font-medium text-inverse-on-surface/70">/m</span></span>
+                </div>
+                <div class="space-y-1.5 text-xs text-inverse-on-surface/80 tabular-nums pt-1">
+                  <div class="flex justify-between">
+                    <span>Warp yarn (incl. wastage)</span>
+                    <span id="out-warp-cost" class="font-semibold text-white">₹39.00/m</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>Weft yarn (incl. wastage)</span>
+                    <span id="out-weft-cost" class="font-semibold text-white">₹22.67/m</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span>Weaving / conversion</span>
+                    <span id="out-weaving-cost" class="font-semibold text-white">₹18.00/m</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="pt-4 border-t border-inverse-border flex flex-wrap gap-3">
+                <button id="copy-costing-btn" type="button"
+                  class="flex-1 min-w-[160px] inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-primary hover:bg-primary-hover text-white text-sm font-bold rounded-[4px] transition-colors">
+                  <span aria-hidden="true" id="copy-costing-icon" class="material-symbols-outlined text-[18px]">content_copy</span>
+                  <span id="copy-costing-label">Copy Costing Sheet</span>
+                </button>
+                <button id="reset-gsm-btn" type="button"
+                  class="px-4 py-2.5 border border-white/30 hover:bg-white/10 text-white text-sm font-bold rounded-[4px] transition-colors">
+                  Reset Defaults
+                </button>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Collapsible Formula Reference -->
+          <details class="bg-surface-subtle border border-border rounded-lg group">
+            <summary class="px-5 py-4 cursor-pointer text-sm font-bold text-on-surface flex items-center justify-between gap-3 list-none">
+              <span class="flex items-center gap-2">
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary">menu_book</span>
+                <span>Formula Reference: Why 23.25 in Woven Fabric GSM?</span>
+              </span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-muted transition-transform group-open:rotate-180">expand_more</span>
+            </summary>
+            <div class="px-5 pb-5 pt-1 text-sm text-on-surface-variant space-y-2 border-t border-border/60">
+              <p>
+                In the English cotton count system (<code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-border text-on-surface">Ne</code>), 1 hank = 840 yards and 1 lb = 453.59 grams. Converting EPI/PPI (threads per inch) into grams per square meter yields the constant <strong class="text-on-surface">23.25</strong> (<code class="font-mono text-xs bg-white px-1.5 py-0.5 rounded border border-border text-on-surface">39.37 × 453.59 ÷ 768.1 ≈ 23.25</code>).
+              </p>
+              <div class="font-mono text-xs bg-white border border-border rounded p-3 text-on-surface space-y-1 overflow-x-auto">
+                <div>Warp GSM = (EPI / Warp Ne) × 23.25 × (1 + Warp Crimp% / 100)</div>
+                <div>Weft GSM = (PPI / Weft Ne) × 23.25 × (1 + Weft Crimp% / 100)</div>
+                <div>Linear Weight (g/m) = Total GSM × (Width in inches × 0.0254)</div>
+                <div>Yarn Cost (₹/m) = (Grams per m / 1000) × (1 + Wastage% / 100) × Rate (₹/kg)</div>
+              </div>
+            </div>
+          </details>
+
+          <!-- Contextual Course CTA Banner -->
+          <div class="bg-primary-soft border border-primary/25 rounded-xl p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-primary mb-1">Recommended Course</p>
+              <h3 class="text-lg font-bold text-on-surface">Want to master reed/denting plans, shrinkage &amp; export costing sheets?</h3>
+              <p class="text-sm text-on-surface-variant mt-0.5">Go beyond basic formulas with real weaving mill teardown sheets and quotation templates.</p>
+            </div>
+            <a href="course-costing.html"
+              class="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary-hover text-white text-sm font-bold rounded-[4px] transition-colors">
+              <span>Explore Fabric Analysis, GSM &amp; Costing Mastery →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- TAB 2: Bidirectional Yarn Count Converter -->
+        <div id="panel-yarn" role="tabpanel" aria-labelledby="tab-yarn" class="hidden space-y-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-8 bg-surface border border-border rounded-lg p-6 space-y-6">
+              <div>
+                <h2 class="text-lg font-bold text-on-surface mb-1">Bidirectional Yarn Count Converter</h2>
+                <p class="text-sm text-on-surface-variant">Type a value in any of the four standard systems below to convert instantaneously.</p>
+              </div>
+
+              <!-- Quick Reference Buttons -->
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-muted mr-1">Common Counts:</span>
+                <button type="button" data-yarn-preset="ne:20" class="yarn-preset-btn px-3 py-1.5 rounded-full border border-border bg-white text-xs font-bold text-on-surface hover:border-primary hover:text-primary transition-colors">20s Ne</button>
+                <button type="button" data-yarn-preset="ne:30" class="yarn-preset-btn px-3 py-1.5 rounded-full border border-border bg-white text-xs font-bold text-on-surface hover:border-primary hover:text-primary transition-colors">30s Ne</button>
+                <button type="button" data-yarn-preset="ne:40" class="yarn-preset-btn px-3 py-1.5 rounded-full border border-primary bg-primary-soft text-xs font-bold text-primary hover:bg-primary hover:text-white transition-colors">40s Ne</button>
+                <button type="button" data-yarn-preset="ne:60" class="yarn-preset-btn px-3 py-1.5 rounded-full border border-border bg-white text-xs font-bold text-on-surface hover:border-primary hover:text-primary transition-colors">60s Ne</button>
+                <button type="button" data-yarn-preset="denier:150" class="yarn-preset-btn px-3 py-1.5 rounded-full border border-border bg-white text-xs font-bold text-on-surface hover:border-primary hover:text-primary transition-colors">150D Polyester</button>
+                <button type="button" data-yarn-preset="denier:300" class="yarn-preset-btn px-3 py-1.5 rounded-full border border-border bg-white text-xs font-bold text-on-surface hover:border-primary hover:text-primary transition-colors">300D Polyester</button>
+              </div>
+
+              <!-- 4 Bidirectional Inputs -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="p-4 rounded-lg border border-border bg-surface-subtle">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <label for="yarn-ne" class="text-sm font-bold text-on-surface">Ne (English Cotton Count)</label>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed">Indirect</span>
+                  </div>
+                  <input id="yarn-ne" type="number" min="0.01" step="any" inputmode="decimal" value="40"
+                    class="yarn-input w-full h-12 px-3.5 rounded-[4px] border border-border bg-white text-lg font-bold text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  <p class="text-xs text-muted mt-1.5">Hanks of 840 yards per 1 lb</p>
+                </div>
+
+                <div class="p-4 rounded-lg border border-border bg-surface-subtle">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <label for="yarn-nm" class="text-sm font-bold text-on-surface">Nm (Metric Count)</label>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-primary-fixed text-on-primary-fixed">Indirect</span>
+                  </div>
+                  <input id="yarn-nm" type="number" min="0.01" step="any" inputmode="decimal" value="67.72"
+                    class="yarn-input w-full h-12 px-3.5 rounded-[4px] border border-border bg-white text-lg font-bold text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  <p class="text-xs text-muted mt-1.5">Nm = Ne × 1.693 (km per kg)</p>
+                </div>
+
+                <div class="p-4 rounded-lg border border-border bg-surface-subtle">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <label for="yarn-tex" class="text-sm font-bold text-on-surface">Tex</label>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-badge-best-bg text-badge-best-text">Direct</span>
+                  </div>
+                  <input id="yarn-tex" type="number" min="0.01" step="any" inputmode="decimal" value="14.76"
+                    class="yarn-input w-full h-12 px-3.5 rounded-[4px] border border-border bg-white text-lg font-bold text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  <p class="text-xs text-muted mt-1.5">Tex = 590.5 ÷ Ne (g per 1,000 m)</p>
+                </div>
+
+                <div class="p-4 rounded-lg border border-border bg-surface-subtle">
+                  <div class="flex items-center justify-between mb-1.5">
+                    <label for="yarn-denier" class="text-sm font-bold text-on-surface">Denier (D)</label>
+                    <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-badge-best-bg text-badge-best-text">Direct</span>
+                  </div>
+                  <input id="yarn-denier" type="number" min="0.01" step="any" inputmode="decimal" value="132.88"
+                    class="yarn-input w-full h-12 px-3.5 rounded-[4px] border border-border bg-white text-lg font-bold text-on-surface tabular-nums focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+                  <p class="text-xs text-muted mt-1.5">Denier = 5315 ÷ Ne (g per 9,000 m)</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direct vs Indirect Explainer -->
+            <aside class="lg:col-span-4 bg-inverse-surface text-white rounded-xl p-6 bg-weave-grid-dark border border-inverse-border space-y-5">
+              <h3 class="text-base font-bold text-white">Direct vs. Indirect Systems</h3>
+              <div class="space-y-2">
+                <p class="text-xs font-bold uppercase tracking-wider text-inverse-primary">Indirect System (Ne, Nm)</p>
+                <p class="text-sm text-inverse-on-surface/85 leading-relaxed">
+                  <strong>Fixed weight, variable length.</strong> Higher number means a <em>finer</em> yarn (e.g., 60s Ne is much finer than 20s Ne). Commonly used for spun cotton, viscose, and wool yarns.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-inverse-border space-y-2">
+                <p class="text-xs font-bold uppercase tracking-wider text-badge-best-bg">Direct System (Tex, Denier)</p>
+                <p class="text-sm text-inverse-on-surface/85 leading-relaxed">
+                  <strong>Fixed length, variable weight.</strong> Higher number means a <em>coarser / heavier</em> yarn (e.g., 300D is twice as thick as 150D). Standard for polyester, nylon, and filament yarns.
+                </p>
+              </div>
+              <div class="pt-4 border-t border-inverse-border text-xs text-inverse-on-surface/75 font-mono space-y-1">
+                <div>1 Tex = 9 Denier</div>
+                <div>Nm = Ne × 1.693</div>
+                <div>Tex = 590.5 / Ne</div>
+                <div>Denier = 5315 / Ne</div>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Contextual Course CTA Banner -->
+          <div class="bg-primary-soft border border-primary/25 rounded-xl p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-wider text-primary mb-1">Recommended Course</p>
+              <h3 class="text-lg font-bold text-on-surface">Master Uster reports, twist multipliers &amp; spinning fundamentals</h3>
+              <p class="text-sm text-on-surface-variant mt-0.5">Build rock-solid clarity across natural &amp; synthetic fibres, yarn testing, and quality parameters.</p>
+            </div>
+            <a href="course-fibres.html"
+              class="shrink-0 inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary-hover text-white text-sm font-bold rounded-[4px] transition-colors">
+              <span>Explore Fibres &amp; Yarn Course →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Footer -->
+  <footer class="bg-inverse-surface text-white w-full border-t border-inverse-border" id="footer">
+    <div class="w-full max-w-[1340px] mx-auto px-6 py-10">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-8 pb-10 border-b border-inverse-border">
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 flex-1">
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">IndEx</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="about.html">About Us</a></li>
+              <li><a class="text-white/90 hover:underline" href="index.html#learning-areas">Courses</a></li>
+              <li><a class="text-inverse-primary font-bold hover:underline" href="tools.html">Free Mill Calculators</a></li>
+              <li><a class="text-white/90 hover:underline" href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">Learning Domains</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="course-cad.html">Fabric Designing &amp; CAD</a></li>
+              <li><a class="text-white/90 hover:underline" href="course-weaving.html">Weaving Technology</a></li>
+              <li><a class="text-white/90 hover:underline" href="course-costing.html">Analysis &amp; Costing</a></li>
+            </ul>
+          </div>
+          <div class="space-y-2">
+            <h4 class="font-bold text-sm text-white mb-3">Support &amp; Legal</h4>
+            <ul class="space-y-2 text-sm">
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="help">Help and Support</a></li>
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="terms">Terms</a></li>
+              <li><a class="text-white/90 hover:underline" href="#" data-open-info="privacy">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="shrink-0">
+          <div class="inline-flex items-center gap-2 px-4 py-2 border border-white/30 rounded-[4px] text-sm font-medium text-white/90">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px]">language</span>
+            <span>India • English (₹ INR)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between pt-8 gap-4">
+        <a class="flex items-center gap-2 text-[20px] font-extrabold text-white tracking-tight" href="index.html">
+          <svg class="w-6 h-6 shrink-0" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#6D28D2"/>
+            <g fill="#FFFFFF">
+              <rect x="4.5" y="7.75" width="11" height="3.5" rx="1"/>
+              <rect x="21.5" y="7.75" width="2" height="3.5" rx="0.75"/>
+              <rect x="12.5" y="16.75" width="11" height="3.5" rx="1"/>
+              <rect x="4.5" y="16.75" width="2" height="3.5" rx="0.75"/>
+              <rect x="16.75" y="4.5" width="3.5" height="11" rx="1"/>
+              <rect x="16.75" y="21.5" width="3.5" height="2" rx="0.75"/>
+              <rect x="7.75" y="12.5" width="3.5" height="11" rx="1"/>
+              <rect x="7.75" y="4.5" width="3.5" height="2" rx="0.75"/>
+            </g>
+          </svg>
+          <span>Ind<span class="text-inverse-primary">Ex</span></span>
+        </a>
+        <p class="text-xs text-white/80">© 2026 IndEx. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div id="cart-backdrop" class="fixed inset-0 bg-black/50"></div>
+    <div class="relative bg-white w-full max-w-md h-full flex flex-col shadow-2xl z-10">
+      <div class="p-5 border-b border-border flex items-center justify-between">
+        <h3 class="text-lg font-bold text-on-surface">Your Learning Cart</h3>
+        <button id="cart-close-btn" type="button" aria-label="Close cart" class="text-muted hover:text-on-surface"><span aria-hidden="true" class="material-symbols-outlined">close</span></button>
+      </div>
+      <div class="flex-1 overflow-y-auto p-5">
+        <div id="cart-empty" class="text-center py-12">
+          <span aria-hidden="true" class="material-symbols-outlined text-[42px] text-border mb-2">shopping_cart</span>
+          <p class="text-sm font-bold text-on-surface">Your cart is empty</p>
+          <p class="text-xs text-muted mt-1">Explore courses to add textile programs here.</p>
+        </div>
+        <div id="cart-items" class="space-y-3"></div>
+      </div>
+      <div id="cart-drawer-footer" class="hidden p-5 border-t border-border bg-surface-subtle space-y-3">
+        <div class="flex items-center justify-between">
+          <span class="text-sm font-medium text-muted">Estimated Total</span>
+          <span id="cart-subtotal" class="text-lg font-bold text-on-surface">₹0</span>
+        </div>
+        <a href="contact.html?topic=Course%20Enrollment&amp;from=cart" class="block w-full text-center py-3 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px]">Proceed to Enrollment Inquiry →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Student Portal Modal (Honest Early-Access Waitlist — No Password Collection) -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-border shadow-xl relative">
+      <button id="auth-close-btn" type="button" aria-label="Close student portal modal" class="absolute top-4 right-4 text-muted hover:text-on-surface">
+        <span aria-hidden="true" class="material-symbols-outlined">close</span>
+      </button>
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] bg-primary-fixed text-on-primary-fixed text-[11px] font-bold tracking-wider uppercase mb-3">
+        <span aria-hidden="true" class="material-symbols-outlined text-[14px]">school</span>
+        <span>Cohort LMS</span>
+      </span>
+      <h3 id="auth-modal-title" class="text-xl font-bold text-on-surface mb-2">IndEx Student Portal</h3>
+      <p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+        Live cohort LMS login is launching soon for enrolled batches. Leave your email to get notified when portal access opens, or speak with admissions directly to join the next batch.
+      </p>
+      <form id="auth-form" class="space-y-3">
+        <div>
+          <label for="portal-notify-email" class="block text-xs font-bold text-on-surface mb-1">Cohort Access / Notify Me Email</label>
+          <input id="portal-notify-email" type="email" required placeholder="name@company.com" class="w-full h-10 px-3 rounded-[4px] border border-border text-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+        </div>
+        <p id="auth-feedback" class="hidden text-xs text-primary bg-primary-soft border border-primary/20 p-2.5 rounded-[4px]" role="status" aria-live="polite"></p>
+        <div class="flex flex-col gap-2 pt-1">
+          <button id="auth-submit-btn" type="submit" class="w-full h-10 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">Notify Me When Live</button>
+          <a id="portal-mailto-link" href="mailto:support@indextextile.com" class="hidden w-full h-10 inline-flex items-center justify-center border border-primary text-primary hover:bg-primary/5 font-bold text-sm rounded-[4px] transition-colors">Send Access Request via Email →</a>
+          <a href="contact.html?topic=Course%20Enrollment" class="w-full h-10 inline-flex items-center justify-center border border-border text-on-surface hover:bg-surface-subtle font-bold text-sm rounded-[4px] transition-colors">Talk to Admissions →</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Legal / Help Modal -->
+  <div id="info-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="info-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-border shadow-xl relative">
+      <button id="info-close-btn" type="button" aria-label="Close modal" class="absolute top-4 right-4 text-muted hover:text-on-surface"><span aria-hidden="true" class="material-symbols-outlined">close</span></button>
+      <h3 id="info-modal-title" class="text-lg font-bold text-on-surface mb-2"></h3>
+      <p id="info-modal-body" class="text-sm text-on-surface-variant leading-relaxed"></p>
+    </div>
+  </div>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    (function () {
+      // 1. Accessible Tab Switcher
+      const tabs = Array.from(document.querySelectorAll(".calc-tab"));
+      const panels = {
+        "tab-gsm": document.getElementById("panel-gsm"),
+        "tab-yarn": document.getElementById("panel-yarn"),
+      };
+
+      function activateTab(tab, moveFocus) {
+        tabs.forEach((t) => {
+          const isSelected = t === tab;
+          t.setAttribute("aria-selected", String(isSelected));
+          t.setAttribute("tabindex", isSelected ? "0" : "-1");
+          t.classList.toggle("border-primary", isSelected);
+          t.classList.toggle("text-primary", isSelected);
+          t.classList.toggle("border-transparent", !isSelected);
+          t.classList.toggle("text-muted", !isSelected);
+          const panel = panels[t.id];
+          if (panel) panel.classList.toggle("hidden", !isSelected);
+        });
+        if (moveFocus) tab.focus();
+      }
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener("click", () => activateTab(tab, false));
+        tab.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowRight") {
+            e.preventDefault();
+            activateTab(tabs[(idx + 1) % tabs.length], true);
+          } else if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            activateTab(tabs[(idx - 1 + tabs.length) % tabs.length], true);
+          } else if (e.key === "Home") {
+            e.preventDefault();
+            activateTab(tabs[0], true);
+          } else if (e.key === "End") {
+            e.preventDefault();
+            activateTab(tabs[tabs.length - 1], true);
+          }
+        });
+      });
+
+      // 2. Woven Fabric GSM & Grey Costing Calculator
+      const PRESETS = {
+        poplin: {
+          label: '40s × 40s Poplin (120×72, 63")',
+          epi: 120,
+          ppi: 72,
+          warpNe: 40,
+          weftNe: 40,
+          warpCrimp: 6,
+          weftCrimp: 6,
+          width: 63,
+          warpRate: 320,
+          weftRate: 310,
+          wastage: 3,
+          weavingCost: 18,
+        },
+        sheeting: {
+          label: '20s × 20s Sheeting (60×60, 63")',
+          epi: 60,
+          ppi: 60,
+          warpNe: 20,
+          weftNe: 20,
+          warpCrimp: 6,
+          weftCrimp: 6,
+          width: 63,
+          warpRate: 255,
+          weftRate: 250,
+          wastage: 3,
+          weavingCost: 14,
+        },
+        twill: {
+          label: '30s × 30s Twill (100×80, 58")',
+          epi: 100,
+          ppi: 80,
+          warpNe: 30,
+          weftNe: 30,
+          warpCrimp: 7,
+          weftCrimp: 6,
+          width: 58,
+          warpRate: 285,
+          weftRate: 280,
+          wastage: 3,
+          weavingCost: 16,
+        },
+      };
+
+      const el = {
+        epi: document.getElementById("calc-epi"),
+        ppi: document.getElementById("calc-ppi"),
+        warpNe: document.getElementById("calc-warp-ne"),
+        weftNe: document.getElementById("calc-weft-ne"),
+        warpCrimp: document.getElementById("calc-warp-crimp"),
+        weftCrimp: document.getElementById("calc-weft-crimp"),
+        width: document.getElementById("calc-width"),
+        wastage: document.getElementById("calc-wastage"),
+        warpRate: document.getElementById("calc-warp-rate"),
+        weftRate: document.getElementById("calc-weft-rate"),
+        weavingCost: document.getElementById("calc-weaving-cost"),
+        validationNote: document.getElementById("calc-validation-note"),
+      };
+
+      const out = {
+        totalGsm: document.getElementById("out-total-gsm"),
+        warpGsm: document.getElementById("out-warp-gsm"),
+        weftGsm: document.getElementById("out-weft-gsm"),
+        warpPct: document.getElementById("out-warp-pct"),
+        weftPct: document.getElementById("out-weft-pct"),
+        barWarp: document.getElementById("bar-warp"),
+        barWeft: document.getElementById("bar-weft"),
+        gPerM: document.getElementById("out-g-per-m"),
+        kgPer100m: document.getElementById("out-kg-per-100m"),
+        warpKg100: document.getElementById("out-warp-kg100"),
+        weftKg100: document.getElementById("out-weft-kg100"),
+        totalCost: document.getElementById("out-total-cost"),
+        warpCost: document.getElementById("out-warp-cost"),
+        weftCost: document.getElementById("out-weft-cost"),
+        weavingCost: document.getElementById("out-weaving-cost"),
+      };
+
+      function nonNeg(input) {
+        const val = parseFloat(input.value);
+        return Number.isFinite(val) && val >= 0 ? val : 0;
+      }
+
+      function posOrZero(input) {
+        const val = parseFloat(input.value);
+        return Number.isFinite(val) && val > 0 ? val : 0;
+      }
+
+      let lastSummaryText = "";
+
+      function recalculateGsm() {
+        const epi = nonNeg(el.epi);
+        const ppi = nonNeg(el.ppi);
+        const warpNe = posOrZero(el.warpNe);
+        const weftNe = posOrZero(el.weftNe);
+        const warpCrimp = nonNeg(el.warpCrimp);
+        const weftCrimp = nonNeg(el.weftCrimp);
+        const widthInches = nonNeg(el.width);
+        const wastage = nonNeg(el.wastage);
+        const warpRate = nonNeg(el.warpRate);
+        const weftRate = nonNeg(el.weftRate);
+        const weavingCost = nonNeg(el.weavingCost);
+
+        const hasValidCounts = warpNe > 0 && weftNe > 0;
+        if (el.validationNote) el.validationNote.classList.toggle("hidden", hasValidCounts);
+
+        const warpGSM = warpNe > 0 ? (epi / warpNe) * 23.25 * (1 + warpCrimp / 100) : 0;
+        const weftGSM = weftNe > 0 ? (ppi / weftNe) * 23.25 * (1 + weftCrimp / 100) : 0;
+        const totalGSM = warpGSM + weftGSM;
+
+        const widthMeters = widthInches * 0.0254;
+        const warpGramsPerM = warpGSM * widthMeters;
+        const weftGramsPerM = weftGSM * widthMeters;
+        const totalGramsPerM = totalGSM * widthMeters;
+        const kgPer100m = totalGramsPerM * 0.1;
+
+        const warpCostPerM = (warpGramsPerM / 1000) * (1 + wastage / 100) * warpRate;
+        const weftCostPerM = (weftGramsPerM / 1000) * (1 + wastage / 100) * weftRate;
+        const totalCostPerM = warpCostPerM + weftCostPerM + weavingCost;
+
+        const warpShare = totalGSM > 0 ? (warpGSM / totalGSM) * 100 : 50;
+        const weftShare = totalGSM > 0 ? 100 - warpShare : 50;
+
+        out.totalGsm.textContent = totalGSM.toFixed(2);
+        out.warpGsm.textContent = warpGSM.toFixed(2);
+        out.weftGsm.textContent = weftGSM.toFixed(2);
+        out.warpPct.textContent = totalGSM > 0 ? `${warpShare.toFixed(1)}%` : "0.0%";
+        out.weftPct.textContent = totalGSM > 0 ? `${weftShare.toFixed(1)}%` : "0.0%";
+        out.barWarp.style.width = `${totalGSM > 0 ? warpShare : 0}%`;
+        out.barWeft.style.width = `${totalGSM > 0 ? weftShare : 0}%`;
+
+        out.gPerM.textContent = totalGramsPerM.toFixed(1);
+        out.kgPer100m.textContent = kgPer100m.toFixed(2);
+        out.warpKg100.textContent = (warpGramsPerM * 0.1).toFixed(2);
+        out.weftKg100.textContent = (weftGramsPerM * 0.1).toFixed(2);
+
+        out.totalCost.textContent = `₹${totalCostPerM.toFixed(2)}`;
+        out.warpCost.textContent = `₹${warpCostPerM.toFixed(2)}/m`;
+        out.weftCost.textContent = `₹${weftCostPerM.toFixed(2)}/m`;
+        out.weavingCost.textContent = `₹${weavingCost.toFixed(2)}/m`;
+
+        lastSummaryText = [
+          "IndEx Woven Fabric GSM & Grey Costing Sheet",
+          "-------------------------------------------",
+          `Construction: ${epi} × ${ppi} | ${warpNe}s × ${weftNe}s Ne | Width: ${widthInches}"`,
+          `Crimp: Warp ${warpCrimp}%, Weft ${weftCrimp}% | Wastage: ${wastage}%`,
+          `Total GSM: ${totalGSM.toFixed(2)} g/m² (Warp: ${warpGSM.toFixed(2)}, Weft: ${weftGSM.toFixed(2)})`,
+          `Linear Weight: ${totalGramsPerM.toFixed(1)} g/m (${kgPer100m.toFixed(2)} kg / 100m)`,
+          `Grey Cost Breakdown:`,
+          `  Warp Yarn (₹${warpRate}/kg): ₹${warpCostPerM.toFixed(2)}/m`,
+          `  Weft Yarn (₹${weftRate}/kg): ₹${weftCostPerM.toFixed(2)}/m`,
+          `  Weaving Cost: ₹${weavingCost.toFixed(2)}/m`,
+          `Total Estimated Grey Cost: ₹${totalCostPerM.toFixed(2)}/m`,
+        ].join("\n");
+      }
+
+      const presetButtons = document.querySelectorAll(".preset-btn");
+
+      function setActivePresetButton(activeKey) {
+        presetButtons.forEach((btn) => {
+          const isMatch = btn.dataset.preset === activeKey;
+          btn.classList.toggle("border-primary", isMatch);
+          btn.classList.toggle("bg-primary-soft", isMatch);
+          btn.classList.toggle("text-primary", isMatch);
+          btn.classList.toggle("border-border", !isMatch);
+          btn.classList.toggle("bg-white", !isMatch);
+          btn.classList.toggle("text-on-surface", !isMatch);
+        });
+      }
+
+      function applyPreset(key) {
+        const p = PRESETS[key];
+        if (!p) return;
+        el.epi.value = p.epi;
+        el.ppi.value = p.ppi;
+        el.warpNe.value = p.warpNe;
+        el.weftNe.value = p.weftNe;
+        el.warpCrimp.value = p.warpCrimp;
+        el.weftCrimp.value = p.weftCrimp;
+        el.width.value = p.width;
+        el.warpRate.value = p.warpRate;
+        el.weftRate.value = p.weftRate;
+        el.wastage.value = p.wastage;
+        el.weavingCost.value = p.weavingCost;
+        setActivePresetButton(key);
+        recalculateGsm();
+        if (typeof window.announceSR === "function") {
+          window.announceSR(`Loaded preset ${p.label}. Total GSM ${out.totalGsm.textContent}.`);
+        }
+      }
+
+      presetButtons.forEach((btn) => {
+        btn.addEventListener("click", () => applyPreset(btn.dataset.preset));
+      });
+
+      document.querySelectorAll(".gsm-input").forEach((input) => {
+        input.addEventListener("input", () => {
+          setActivePresetButton(null);
+          recalculateGsm();
+        });
+      });
+
+      const resetBtn = document.getElementById("reset-gsm-btn");
+      if (resetBtn) {
+        resetBtn.addEventListener("click", () => applyPreset("poplin"));
+      }
+
+      const copyBtn = document.getElementById("copy-costing-btn");
+      const copyLabel = document.getElementById("copy-costing-label");
+      const copyIcon = document.getElementById("copy-costing-icon");
+
+      function showCopied() {
+        copyLabel.textContent = "Copied ✓";
+        copyIcon.textContent = "check";
+        if (typeof window.announceSR === "function") {
+          window.announceSR("Costing sheet copied to clipboard");
+        }
+        setTimeout(() => {
+          copyLabel.textContent = "Copy Costing Sheet";
+          copyIcon.textContent = "content_copy";
+        }, 2000);
+      }
+
+      function fallbackCopy(text) {
+        const temp = document.createElement("textarea");
+        temp.value = text;
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand("copy");
+          showCopied();
+        } finally {
+          document.body.removeChild(temp);
+        }
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", () => {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastSummaryText).then(showCopied).catch(() => fallbackCopy(lastSummaryText));
+          } else {
+            fallbackCopy(lastSummaryText);
+          }
+        });
+      }
+
+      recalculateGsm();
+
+      // 3. Bidirectional Yarn Count Converter
+      const yarnInputs = {
+        ne: document.getElementById("yarn-ne"),
+        nm: document.getElementById("yarn-nm"),
+        tex: document.getElementById("yarn-tex"),
+        denier: document.getElementById("yarn-denier"),
+      };
+
+      const yarnPresetBtns = document.querySelectorAll(".yarn-preset-btn");
+
+      function setActiveYarnPreset(presetId) {
+        yarnPresetBtns.forEach((btn) => {
+          const isMatch = btn.dataset.yarnPreset === presetId;
+          btn.classList.toggle("border-primary", isMatch);
+          btn.classList.toggle("bg-primary-soft", isMatch);
+          btn.classList.toggle("text-primary", isMatch);
+          btn.classList.toggle("border-border", !isMatch);
+          btn.classList.toggle("bg-white", !isMatch);
+          btn.classList.toggle("text-on-surface", !isMatch);
+        });
+      }
+
+      function convertFrom(source, rawValue) {
+        const val = parseFloat(rawValue);
+        if (!Number.isFinite(val) || val <= 0) {
+          Object.entries(yarnInputs).forEach(([key, input]) => {
+            if (key !== source) input.value = "";
+          });
+          return;
+        }
+
+        let ne = 0;
+        if (source === "ne") ne = val;
+        else if (source === "nm") ne = val / 1.693;
+        else if (source === "tex") ne = 590.5 / val;
+        else if (source === "denier") ne = 5315 / val;
+
+        if (!Number.isFinite(ne) || ne <= 0) return;
+
+        const computed = {
+          ne,
+          nm: ne * 1.693,
+          tex: 590.5 / ne,
+          denier: 5315 / ne,
+        };
+
+        Object.entries(yarnInputs).forEach(([key, input]) => {
+          if (key !== source) {
+            input.value = computed[key].toFixed(2);
+          }
+        });
+      }
+
+      Object.entries(yarnInputs).forEach(([key, input]) => {
+        input.addEventListener("input", () => {
+          setActiveYarnPreset(null);
+          convertFrom(key, input.value);
+        });
+      });
+
+      yarnPresetBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const [unit, value] = btn.dataset.yarnPreset.split(":");
+          if (!yarnInputs[unit]) return;
+          yarnInputs[unit].value = value;
+          setActiveYarnPreset(btn.dataset.yarnPreset);
+          convertFrom(unit, value);
+          if (typeof window.announceSR === "function") {
+            window.announceSR(`Converted ${btn.textContent.trim()}. Ne is ${yarnInputs.ne.value}, Tex is ${yarnInputs.tex.value}, Denier is ${yarnInputs.denier.value}.`);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,53 +1,31 @@
 ---
 name: IndEx
 colors:
-  surface: '#faf9fb'
-  surface-dim: '#dbd9dc'
-  surface-bright: '#faf9fb'
-  surface-container-lowest: '#ffffff'
-  surface-container-low: '#f5f3f5'
-  surface-container: '#efedf0'
-  surface-container-high: '#e9e8ea'
-  surface-container-highest: '#e3e2e4'
-  on-surface: '#1b1c1e'
-  on-surface-variant: '#4e4354'
-  inverse-surface: '#2f3032'
-  inverse-on-surface: '#f2f0f3'
-  outline: '#807386'
-  outline-variant: '#d1c1d7'
-  surface-tint: '#8e10db'
-  primary: '#8900d4'
-  on-primary: '#ffffff'
-  primary-container: '#a435f0'
-  on-primary-container: '#fff5fe'
-  inverse-primary: '#e2b6ff'
-  secondary: '#6337dd'
-  on-secondary: '#ffffff'
-  secondary-container: '#7d55f8'
-  on-secondary-container: '#fffbff'
-  tertiary: '#7f4f00'
-  on-tertiary: '#ffffff'
-  tertiary-container: '#a06500'
-  on-tertiary-container: '#fff7f1'
-  error: '#ba1a1a'
-  on-error: '#ffffff'
-  error-container: '#ffdad6'
-  on-error-container: '#93000a'
-  primary-fixed: '#f3daff'
-  primary-fixed-dim: '#e2b6ff'
-  on-primary-fixed: '#2f004d'
-  on-primary-fixed-variant: '#6d00ab'
-  secondary-fixed: '#e7deff'
-  secondary-fixed-dim: '#ccbdff'
-  on-secondary-fixed: '#1f005f'
-  on-secondary-fixed-variant: '#4d13c8'
-  tertiary-fixed: '#ffddb8'
-  tertiary-fixed-dim: '#ffb95f'
-  on-tertiary-fixed: '#2a1700'
-  on-tertiary-fixed-variant: '#653e00'
-  background: '#faf9fb'
-  on-background: '#1b1c1e'
-  surface-variant: '#e3e2e4'
+  primary: '#6D28D2'
+  primary-hover: '#5B21B6'
+  primary-soft: '#F5F0FF'
+  primary-fixed: '#F3DAFF'
+  on-primary-fixed: '#2F004D'
+  secondary-fixed: '#E7DEFF'
+  on-secondary-fixed: '#1F005F'
+  accent-warm: '#B4690E'
+  badge-hot-bg: '#FDEBD0'
+  badge-hot-text: '#7A4100'
+  badge-best-bg: '#E0F2F1'
+  badge-best-text: '#0F4C4C'
+  surface: '#FFFFFF'
+  surface-subtle: '#F7F9FA'
+  on-surface: '#1C1D1F'
+  on-surface-variant: '#4A4D52'
+  muted: '#6A6F73'
+  border: '#D1D7DC'
+  inverse-surface: '#1C1D1F'
+  inverse-border: '#3E4143'
+  inverse-on-surface: '#F2F0F3'
+  inverse-primary: '#D8B4FE'
+  error: '#BA1A1A'
+  error-container: '#FFDAD6'
+  on-error-container: '#93000A'
 typography:
   display-lg:
     fontFamily: Inter
@@ -138,23 +116,41 @@ This design system establishes a modern, clean, light-mode visual language tailo
 
 The emotional response is one of **competence, clarity, and momentum**—instilling confidence in the technical rigor of the coursework while making discovery and enrollment effortless.
 
+The brand mark pairs a geometric `28px × 28px` interlocking warp-and-weft woven-grid SVG emblem (`#6D28D2`, `rx="6"`) with the standardized **`IndEx`** wordmark (`Ind` in `#1C1D1F` on light / `#FFFFFF` on dark, `Ex` in `#6D28D2` on light / `#D8B4FE` on dark) and the subtitle **Industrial Textile Experts**.
+
 The aesthetic follows a **Corporate / Modern** style modeled after leading e-learning marketplaces:
 - **Crisp, high-contrast surfaces:** Pure white canvases (`#FFFFFF`) paired with subtle light-gray section bands (`#F7F9FA`) to organize dense course catalogs without visual fatigue.
 - **Structured geometry:** Sharp 1px borders (`#D1D7DC`) and minimal corner rounding create a disciplined, utilitarian grid.
-- **Purposeful color accents:** Vibrant purple (`#A435F0`) and deep indigo (`#5624D0`) are reserved strictly for primary actions, active navigation states, and key learning milestones.
+- **Purposeful color accents:** Royal violet (`#6D28D2`) and its deep hover shade (`#5B21B6`) are reserved strictly for primary actions, active navigation states, focus rings, and key learning milestones.
 
 ## Colors
 
-The palette is built for maximum legibility in bright, extended reading and video-learning environments.
+All semantic color tokens live in `js/tailwind-config.js` as the single runtime source of truth. Avoid hardcoded hex utility classes in HTML/JS templates.
 
-- **Primary (`#A435F0`):** Used for primary call-to-action buttons (e.g., "Enroll Now", "Add to Cart"), active progress indicators, and focus rings.
-- **Secondary (`#5624D0`):** Used for hover states on primary actions, inline text links, and secondary interactive highlights.
-- **Neutral (`#1C1D1F`):** Deep charcoal for primary headings, body copy, and high-contrast iconographic elements.
-- **Surface & Border Tokens:**
-  - **Primary Canvas:** `#FFFFFF` for main content areas, course cards, and modals.
-  - **Secondary Surface:** `#F7F9FA` for alternating page sections, sidebars, and footer backgrounds.
-  - **Muted Text:** `#6A6F73` for instructor names, metadata, timestamps, and helper text.
-  - **Hairline Borders:** `#D1D7DC` for card outlines, dividers, and form input borders.
+- **Brand / Interactive:**
+  - `primary` (`#6D28D2`): Primary call-to-action buttons, active nav states, icon accents, and focus rings.
+  - `primary-hover` (`#5B21B6`): Hover state for primary buttons.
+  - `primary-soft` (`#F5F0FF`): Subtle active card, role selector, pill, and banner tint.
+  - `primary-fixed` (`#F3DAFF`) / `on-primary-fixed` (`#2F004D`): Category tags, section kickers, and selection highlights.
+  - `secondary-fixed` (`#E7DEFF`) / `on-secondary-fixed` (`#1F005F`): Top announcement bar and secondary accent pills.
+- **Badges & Rating:**
+  - `accent-warm` (`#B4690E`): Muted technical rating star tone.
+  - `badge-hot-bg` (`#FDEBD0`) / `badge-hot-text` (`#7A4100`): "Hot & New" status badge.
+  - `badge-best-bg` (`#E0F2F1`) / `badge-best-text` (`#0F4C4C`): "Bestseller" status badge.
+- **Surfaces, Text & Outlines:**
+  - `surface` (`#FFFFFF`): Primary page canvas, cards, navbar, and modals.
+  - `surface-subtle` (`#F7F9FA`): Alternating light section bands, form wells, and search inputs.
+  - `on-surface` (`#1C1D1F`): Primary charcoal ink for headings, body copy, and high-contrast icons.
+  - `on-surface-variant` (`#4A4D52`): Neutral charcoal-slate secondary body copy.
+  - `muted` (`#6A6F73`): Instructor labels, metadata, timestamps, and helper captions.
+  - `border` (`#D1D7DC`): 1px hairline outlines for cards, dividers, and inputs.
+- **Inverse (Dark Banners & Footer):**
+  - `inverse-surface` (`#1C1D1F`): Footer and dark feature banners.
+  - `inverse-border` (`#3E4143`): Dividers inside dark sections.
+  - `inverse-on-surface` (`#F2F0F3`): Primary readable ink on dark sections.
+  - `inverse-primary` (`#D8B4FE`): Brand accent and active links on dark backgrounds.
+- **Feedback / Validation:**
+  - `error` (`#BA1A1A`), `error-container` (`#FFDAD6`), `on-error-container` (`#93000A`).
 
 ## Typography
 
@@ -166,36 +162,46 @@ The palette is built for maximum legibility in bright, extended reading and vide
 
 ## Layout & Spacing
 
-The layout uses a **Fixed grid** container centered within the viewport (maximum width `1340px`) to keep wide-screen course catalogs and video players comfortably framed, with full-bleed background bands (`#FFFFFF` and `#F7F9FA`) spanning edge-to-edge.
+The layout uses a **Fixed grid** container centered within the viewport (maximum width `1340px`) to keep wide-screen course catalogs and course pages comfortably framed, with full-bleed background bands (`surface` and `surface-subtle`) spanning edge-to-edge.
 
 Inside the container, a **12-column fluid grid** governs content placement with `1rem` (`16px`) gutters and `1.5rem` (`24px`) outer margins.
 
-- **Desktop (`>= 1024px`):** 12-column grid. Course catalogs display 4 cards per row (3 columns each); course detail pages use an 8-column main content area paired with a 4-column sticky enrollment sidebar.
-- **Tablet (`768px – 1023px`):** 8-column grid. Course catalogs display 2 to 3 cards per row; sidebars stack or collapse into drawers.
-- **Mobile (`< 768px`):** 4-column grid with `1rem` outer margins. Cards stack in a single column or horizontal scroll carousels.
+- **Header:** Sticky `h-[72px]` bar (`max-w-[1340px] mx-auto px-4 sm:px-6`) keeping the compact `IndEx` logo mark, search input, nav pill track, cart, auth actions, and language selector comfortably spaced from `1024px` upward.
+- **Desktop (`>= 1024px`):** 12-column grid. Course catalogs display 3 cards per row (`lg:grid-cols-3`); course detail pages use balanced horizontal hero and content panels.
+- **Tablet (`768px – 1023px`):** 2-column course cards and collapsible mobile navigation drawer.
+- **Mobile (`< 768px`):** Single-column stacked layout with `1rem` outer margins.
 
 ## Elevation & Depth
 
 Visual hierarchy relies primarily on **Low-contrast outlines** rather than heavy drop shadows, keeping the interface flat, fast, and uncluttered.
 
-- **Structural Separation:** Cards, input fields, and curriculum accordions are defined by crisp `1px solid #D1D7DC` borders against `#FFFFFF` or `#F7F9FA` backgrounds.
-- **Minimal Ambient Shadows:** Shadows are reserved exclusively for elevated, interactive overlays—such as dropdown menus, course preview popovers, and sticky navigation bars. When applied, use a subtle, diffused shadow (`0 2px 4px rgba(0, 0, 0, 0.08), 0 4px 12px rgba(0, 0, 0, 0.08)`) to lift the element without muddying the light-mode canvas.
+- **Structural Separation:** Cards, input fields, and panels are defined by crisp `1px solid #D1D7DC` (`border-border`) outlines against `surface` or `surface-subtle` backgrounds.
+- **Minimal Ambient Shadows:** Shadows are reserved exclusively for elevated, interactive overlays—such as dropdown menus, course preview popovers, and modal dialogs.
 
 ## Shapes
 
 The design system uses a **Soft** (`roundedness: 1`, `0.25rem` / `4px`) shape language. This restrained corner radius softens sharp 90-degree edges just enough to feel modern and approachable while preserving the structured, technical precision of an engineering education platform.
 
-- **Standard (`0.25rem`):** Applied to buttons, input fields, course cards, and badges.
-- **Large (`0.5rem`):** Applied to modal dialogs, promo banners, and video player containers.
+- **Standard (`0.25rem`):** Applied to buttons, input fields, dropdowns, and compact badges.
+- **Large (`0.5rem`–`0.75rem`):** Applied to course cards, modal dialogs, and media frames.
 
 ## Components
 
 - **Buttons:**
-  - *Primary:* Solid `#A435F0` fill, `#FFFFFF` bold `label-lg` text, `0.25rem` radius, `0.75rem 1.25rem` padding. Hover transitions to `#5624D0`.
-  - *Secondary / Outline:* Transparent fill, `1px solid #1C1D1F` border, `#1C1D1F` bold text. Hover adds a `#F7F9FA` background tint.
-- **Chips & Badges:** Compact rectangular tags (`0.25rem` radius, `space-xs` vertical padding, `space-sm` horizontal padding) using `label-sm` typography. Used for course classifications (e.g., "Bestseller", "Weaving", "ISO Standards") with subtle tinted backgrounds (`#ECEB98` for highlights, `#F7F9FA` for neutral tags).
-- **Lists & Curriculum Accordions:** Stacked rows separated by `1px solid #D1D7DC` dividers. Expandable module headers use `#F7F9FA` backgrounds with `#1C1D1F` `label-lg` titles and `#6A6F73` duration metadata aligned to the right.
-- **Checkboxes & Radio Buttons:** `16px × 16px` controls with `1px solid #1C1D1F` borders. Selected states fill with `#1C1D1F` or `#A435F0` and crisp white checkmarks, used extensively in catalog filter sidebars.
-- **Input Fields:** `44px` minimum height, `#FFFFFF` background, `1px solid #1C1D1F` or `#D1D7DC` border, `0.25rem` radius, and `14px` `#1C1D1F` text. Search bars in the header may use pill-shaped (`9999px`) borders for immediate visual distinction.
-- **Course Cards:** `#FFFFFF` surface with `1px solid #D1D7DC` border (or borderless on `#FFFFFF` grids with `16:9` thumbnail framing). Displays thumbnail, `headline-sm` title (clamped to 2 lines), `#6A6F73` instructor name, star rating, and bold `#1C1D1F` pricing.
-- **Course Progress Bar:** A `4px` tall horizontal track (`#D1D7DC`) with a `#A435F0` fill indicator, positioned at the top of enrolled course cards and inside the video player header.
+  - *Primary:* `bg-primary` (`#6D28D2`) fill, white bold `label-lg` text, `0.25rem` radius. Hover transitions to `bg-primary-hover` (`#5B21B6`).
+  - *Secondary / Outline:* Transparent fill, `border border-primary text-primary` (or `border-on-surface text-on-surface`), bold text. Hover adds a subtle tinted background.
+  - *Official WhatsApp CTA (Contact Page Only):* Preserves `bg-[#25D366]` / `hover:bg-[#20bd5a]` for platform recognition.
+- **Chips & Badges:** Compact rectangular tags (`0.25rem` radius) using `label-sm` typography:
+  - *Bestseller:* `bg-badge-best-bg text-badge-best-text` (`#E0F2F1` / `#0F4C4C`).
+  - *Hot & New:* `bg-badge-hot-bg text-badge-hot-text` (`#FDEBD0` / `#7A4100`).
+  - *Domain / Category:* `bg-primary-fixed text-on-primary-fixed` (`#F3DAFF` / `#2F004D`).
+- **Input Fields:** `40px`–`44px` height, `bg-surface` background, `border border-border` (or `border-on-surface` for pill search bar), `14px` `text-on-surface` text, focusing to `border-primary`.
+- **Course Cards:** `bg-surface border border-border rounded-[8px]` with `16:9` thumbnail framing, `line-clamp-2` bold title, `text-muted` instructor label, `text-accent-warm` star rating, and `text-on-surface` pricing.
+
+## Image & Media Rules
+
+- **WebP-Only Standard:** All website images must be stored in `images/` as optimized `.webp` files (`<= 1280px` wide, `16:9` landscape `1280×720`, quality `80`, target `< 120 KB`, EXIF stripped). Zero `.jpg` or `.png` leftovers may remain in `images/` or be referenced in HTML/JS.
+- **Zero Repetition:** Every image slot across the entire site must use its own unique `.webp` file—no file may be reused on the same page or across different pages.
+- **Performance & Smooth Reveal:** Every `<img>` must include `width="1280" height="720" decoding="async"` and class `img-smooth` inside an `.img-frame` container. Primary above-the-fold hero images use `fetchpriority="high"` with a matching `<link rel="preload" as="image" type="image/webp">` in `<head>`; all below-the-fold images use `loading="lazy"`.
+- **Adding Future Images:** Run `python scripts/to-webp.py` whenever new raster images (`.jpg`, `.jpeg`, `.png`) are dropped into `images/` to convert them to optimized `.webp` and remove source files automatically.
+

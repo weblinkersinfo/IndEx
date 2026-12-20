@@ -7,59 +7,136 @@
   <meta name="description"
     content="IndEx — Practical, industry-oriented technical textile courses in Fabric Designing & CAD, Weaving Technology, Fibres & Yarn, Costing, Production Planning, and Quality.">
   <link rel="icon" type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236D28D2'/%3E%3Ctext x='16' y='22' font-family='Inter,sans-serif' font-size='18' font-weight='800' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='6' fill='%236D28D2'/%3E%3Cg fill='%23FFFFFF'%3E%3Crect x='4.5' y='7.75' width='11' height='3.5' rx='1'/%3E%3Crect x='21.5' y='7.75' width='2' height='3.5' rx='0.75'/%3E%3Crect x='12.5' y='16.75' width='11' height='3.5' rx='1'/%3E%3Crect x='4.5' y='16.75' width='2' height='3.5' rx='0.75'/%3E%3Crect x='16.75' y='4.5' width='3.5' height='11' rx='1'/%3E%3Crect x='16.75' y='21.5' width='3.5' height='2' rx='0.75'/%3E%3Crect x='7.75' y='12.5' width='3.5' height='11' rx='1'/%3E%3Crect x='7.75' y='4.5' width='3.5' height='2' rx='0.75'/%3E%3C/g%3E%3C/svg%3E">
   <title>IndEx — Textile Education for Textile Professionals</title>
+  <!-- Update canonical and OG base URL to final production domain before launch -->
+  <link rel="canonical" href="https://indextextile.com/index.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IndEx">
+  <meta property="og:title" content="IndEx — Textile Education for Textile Professionals">
+  <meta property="og:description" content="Practical, industry-oriented technical textile courses in Fabric Designing &amp; CAD, Weaving Technology, Fibres &amp; Yarn, Costing, Production Planning, and Quality.">
+  <meta property="og:url" content="https://indextextile.com/index.html">
+  <link rel="preload" as="image" href="images/hero-mill-floor.jpg" type="image/jpeg" fetchpriority="high">
+  <meta property="og:image" content="https://indextextile.com/images/hero-mill-floor.jpg">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IndEx — Textile Education for Textile Professionals">
+  <meta name="twitter:description" content="Practical, industry-oriented technical textile courses built for textile students, mill professionals, and entrepreneurs.">
+  <meta name="twitter:image" content="https://indextextile.com/images/hero-mill-floor.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "IndEx — Industrial Experts",
+        "url": "https://indextextile.com/",
+        "email": "support@indextextile.com",
+        "areaServed": "India",
+        "description": "Practical, industry-oriented technical textile courses built for textile students, mill professionals, and entrepreneurs.",
+        "founders": [
+          { "@type": "Person", "name": "Kedar Potdar" },
+          { "@type": "Person", "name": "Harshal Hogade" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "name": "IndEx Textile Course Catalog",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Complete Fabric Designing & CAD: Dobby & Jacquard",
+            "url": "https://indextextile.com/course-cad.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Modern Weaving Technology: Airjet, Rapier & Shuttle Looms",
+            "url": "https://indextextile.com/course-weaving.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Fabric Analysis, GSM & Costing Mastery",
+            "url": "https://indextextile.com/course-costing.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Textile Fibres, Yarn Count & Spinning Fundamentals",
+            "url": "https://indextextile.com/course-fibres.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Weaving Mill Production Planning, Warping & Sizing",
+            "url": "https://indextextile.com/course-planning.html"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Wet Processing, Fabric Defects & 4-Point Quality Control",
+            "url": "https://indextextile.com/course-quality.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL@24,400,0..1&display=swap"
     rel="stylesheet">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script src="js/tailwind-config.js"></script>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body
-  class="bg-white text-[#1C1D1F] font-sans antialiased selection:bg-[#F3DAFF] selection:text-[#2F004D] min-h-screen flex flex-col">
+<body class="bg-surface text-on-surface font-sans antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:bg-primary focus:text-white focus:font-bold focus:text-sm focus:rounded">
+    Skip to main content
+  </a>
 
   <!-- 1. TOP ANNOUNCEMENT BAR -->
-  <div id="announcement-bar"
-    class="bg-[#C2E9EB] text-[#1C1D1F] w-full py-2.5 px-10 relative flex items-center justify-center text-center text-sm font-medium">
-    <p class="leading-snug">
-      <span class="font-bold">New Batch Open!</span> Master Practical Textile Engineering | Courses starting at <span
-        class="font-bold">₹1,499</span>
-    </p>
-    <button id="close-announcement" type="button" aria-label="Close announcement"
-      class="absolute right-4 top-1/2 -translate-y-1/2 text-[#1C1D1F] hover:opacity-70 p-1 transition-opacity">
-      <span class="material-symbols-outlined text-[18px]">close</span>
+  <div id="announcement-bar" class="bg-secondary-fixed text-on-secondary-fixed w-full py-2.5 px-10 relative flex items-center justify-center text-center text-xs font-bold">
+    <p>New Industrial Weaving &amp; Textile Costing Cohorts Open — Practical, Industry-Aligned Technical Training</p>
+    <button id="close-announcement" type="button" aria-label="Close announcement" class="absolute right-4 top-1/2 -translate-y-1/2 text-on-secondary-fixed hover:opacity-70 p-1 transition-opacity">
+      <span aria-hidden="true" class="material-symbols-outlined text-[18px]">close</span>
     </button>
   </div>
 
   <!-- 2. UNIFIED TOP NAVBAR -->
-  <header class="bg-white sticky top-0 z-50 w-full border-b border-[#D1D7DC]">
-    <div class="flex items-center justify-between w-full px-4 sm:px-6 max-w-[1400px] mx-auto min-h-[72px] py-1 gap-4">
-      <div class="flex items-center gap-5 shrink-0">
-        <a href="index.html" class="flex flex-col leading-none">
-          <div
-            class="font-extrabold text-[#1C1D1F] flex items-start gap-1 tracking-wider leading-none py-1 text-[38px] sm:text-[54px]">
-            <span class="text-[#6D28D2] leading-none font-black text-[24px] sm:text-[30px]">^</span>
-            <div class="flex flex-col leading-none w-fit">
-              <span class="leading-none">IND<span class="text-[#A435F0]">Ex</span></span>
-              <span
-                class="text-[#6A6F73] font-medium mt-0.5 w-full flex gap-1.5 text-[11px] sm:text-[13px] leading-none tracking-[0.08em]">
-                <span>Textile</span><span>Courses</span><span>By</span><span>Industrial</span><span>Experts</span>
-              </span>
-            </div>
-          </div>
-        </a>
-      </div>
+  <header class="bg-white sticky top-0 z-50 w-full border-b border-border">
+    <div class="flex items-center justify-between w-full px-4 sm:px-6 max-w-[1340px] mx-auto h-[72px] gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
+        <svg class="w-7 h-7 shrink-0" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="28" height="28" rx="6" fill="#6D28D2"/>
+          <g fill="#FFFFFF">
+            <rect x="4.5" y="7.75" width="11" height="3.5" rx="1"/>
+            <rect x="21.5" y="7.75" width="2" height="3.5" rx="0.75"/>
+            <rect x="12.5" y="16.75" width="11" height="3.5" rx="1"/>
+            <rect x="4.5" y="16.75" width="2" height="3.5" rx="0.75"/>
+            <rect x="16.75" y="4.5" width="3.5" height="11" rx="1"/>
+            <rect x="16.75" y="21.5" width="3.5" height="2" rx="0.75"/>
+            <rect x="7.75" y="12.5" width="3.5" height="11" rx="1"/>
+            <rect x="7.75" y="4.5" width="3.5" height="2" rx="0.75"/>
+          </g>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="text-[22px] sm:text-[24px] font-extrabold tracking-tight leading-none text-on-surface">Ind<span class="text-primary">Ex</span></span>
+          <span class="text-[10px] font-semibold uppercase tracking-[0.08em] text-muted mt-0.5 leading-none whitespace-nowrap">Industrial Textile Experts</span>
+        </div>
+      </a>
 
       <form class="global-search-form flex-1 hidden sm:block max-w-sm mx-auto" role="search">
         <div class="relative flex items-center">
-          <span
-            class="material-symbols-outlined absolute left-3.5 text-[#6A6F73] text-[20px] pointer-events-none">search</span>
+          <span aria-hidden="true"
+            class="material-symbols-outlined absolute left-3.5 text-muted text-[20px] pointer-events-none">search</span>
           <input id="desktop-search-input" type="search" placeholder="Search textile courses, weaving, CAD, costing..."
-            class="w-full pl-11 pr-4 bg-[#F7F9FA] border border-[#1C1D1F] rounded-full text-sm text-[#1C1D1F] placeholder:text-[#6A6F73] focus:outline-none focus:bg-white focus:border-[#6D28D2] transition-colors h-10">
+            class="w-full pl-11 pr-4 bg-surface-subtle border border-on-surface rounded-full text-sm text-on-surface placeholder:text-muted focus:outline-none focus:bg-white focus:border-primary transition-colors h-10">
         </div>
       </form>
 
@@ -67,163 +144,138 @@
         <nav class="hidden lg:flex items-center gap-1 nav-pill-track" aria-label="Primary navigation">
           <span class="nav-pill-indicator" aria-hidden="true"></span>
           <a href="index.html" data-nav-key="home"
-            class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">Home</a>
+            class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">Home</a>
           <div class="relative group">
             <button id="courses-dropdown-btn" type="button" data-nav-key="courses" aria-expanded="false"
               aria-controls="courses-dropdown-menu"
-              class="nav-pill-item flex items-center gap-1 px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">
+              class="nav-pill-item flex items-center gap-1 px-3.5 py-2 text-sm text-on-surface font-bold">
               <span>Courses</span>
-              <span class="material-symbols-outlined text-[18px]">expand_more</span>
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px]">expand_more</span>
             </button>
-            <div id="courses-dropdown-menu"
-              class="absolute left-0 top-full mt-1 w-64 bg-white border border-[#D1D7DC] rounded-[4px] shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 py-2 z-50">
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="all">All Courses</a>
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="cad">Fabric Designing &amp; CAD</a>
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="weaving">Weaving Technology</a>
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="fibres">Fibres &amp; Yarn</a>
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="costing">Analysis &amp; Costing</a>
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="planning">Production Planning</a>
-              <a class="block px-4 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA] hover:text-[#6D28D2]" href="#catalog"
-                data-nav-category="quality">Processing &amp; Quality</a>
+            <div id="courses-dropdown-menu" class="absolute left-0 top-full mt-1 w-72 bg-white border border-border rounded-[4px] shadow-lg opacity-0 invisible transition-all duration-150 py-2 z-50">
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-cad.html">01. Fabric Designing &amp; CAD</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-weaving.html">02. Weaving Technology</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-fibres.html">03. Textile Fibres &amp; Yarn</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-costing.html">04. Fabric Analysis &amp; Costing</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-planning.html">05. Production Planning</a>
+              <a class="block px-4 py-2 text-sm text-on-surface hover:bg-surface-subtle hover:text-primary" href="course-quality.html">06. Processing &amp; Quality</a>
             </div>
           </div>
+          <a href="tools.html" data-nav-key="tools"
+            class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">Tools</a>
           <a href="about.html" data-nav-key="about"
-            class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">About Us</a>
+            class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">About Us</a>
           <a href="contact.html" data-nav-key="contact"
-            class="nav-pill-item px-3.5 py-2 text-sm text-[#1C1D1F] font-bold">Contact</a>
+            class="nav-pill-item px-3.5 py-2 text-sm text-on-surface font-bold">Contact</a>
         </nav>
 
         <button type="button" data-open-cart aria-label="Open Shopping Cart"
-          class="text-[#1C1D1F] hover:text-[#6D28D2] transition-colors p-1.5 relative">
-          <span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+          class="text-on-surface hover:text-primary transition-colors p-1.5 relative">
+          <span aria-hidden="true" class="material-symbols-outlined text-[22px]">shopping_cart</span>
           <span id="cart-count-badge"
-            class="hidden absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#6D28D2] text-white text-[10px] font-bold flex items-center justify-center">0</span>
+            class="hidden absolute -top-0.5 -right-0.5 min-w-[18px] h-[18px] px-1 rounded-full bg-primary text-white text-[10px] font-bold flex items-center justify-center">0</span>
         </button>
 
         <div class="hidden sm:flex items-center gap-2">
-          <button type="button" data-open-auth="login"
-            class="px-4 h-10 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px] hover:bg-[#6D28D2]/5 active:scale-[0.98] transition-all">Log
-            in</button>
-          <button type="button" data-open-auth="signup"
-            class="px-4 h-10 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px] hover:bg-[#5B21B6] active:scale-[0.98] transition-all">Sign
-            up</button>
-        </div>
-
-        <div class="relative hidden sm:block">
-          <button id="lang-btn" type="button" aria-label="Select language" aria-expanded="false"
-            class="h-10 flex items-center gap-1.5 border border-[#6D28D2] rounded-[4px] text-[#6D28D2] hover:bg-[#6D28D2]/5 transition-colors px-3 font-bold text-sm">
-            <span class="material-symbols-outlined text-[18px]">language</span>
-            <span id="lang-label">English</span>
-          </button>
-          <div id="lang-menu"
-            class="absolute right-0 top-full mt-1 w-36 bg-white border border-[#D1D7DC] rounded-[4px] shadow-lg py-1 z-50 hidden">
-            <button type="button"
-              class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]"
-              data-lang="English">English</button>
-            <button type="button"
-              class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]"
-              data-lang="Español">Español</button>
-            <button type="button"
-              class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]"
-              data-lang="Français">Français</button>
-            <button type="button"
-              class="lang-option w-full text-left px-3 py-2 text-sm text-[#1C1D1F] hover:bg-[#F7F9FA]"
-              data-lang="Deutsch">Deutsch</button>
-          </div>
+          <button type="button" data-open-auth="portal"
+            class="px-3.5 h-10 border border-primary text-primary font-bold text-sm rounded-[4px] hover:bg-primary/5 active:scale-[0.98] transition-all whitespace-nowrap">Student Portal</button>
+          <a href="contact.html?topic=Course%20Enrollment"
+            class="inline-flex items-center justify-center px-4 h-10 bg-primary text-white font-bold text-sm rounded-[4px] hover:bg-primary-hover active:scale-[0.98] transition-all whitespace-nowrap">Enroll Now</a>
         </div>
 
         <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false"
           aria-controls="mobile-menu"
-          class="lg:hidden p-2 text-[#1C1D1F] hover:text-[#6D28D2] rounded-[4px] border border-[#D1D7DC]">
-          <span class="material-symbols-outlined text-[22px]">menu</span>
+          class="lg:hidden p-2 text-on-surface hover:text-primary rounded-[4px] border border-border">
+          <span aria-hidden="true" class="material-symbols-outlined text-[22px]">menu</span>
         </button>
       </div>
     </div>
 
     <!-- Mobile Menu Drawer -->
-    <div id="mobile-menu" class="hidden lg:hidden border-t border-[#D1D7DC] bg-white px-4 py-4 space-y-4">
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-border bg-white px-4 py-4 space-y-4">
       <form class="global-search-form sm:hidden" role="search">
         <div class="relative flex items-center">
-          <span
-            class="material-symbols-outlined absolute left-3.5 text-[#6A6F73] text-[20px] pointer-events-none">search</span>
+          <span aria-hidden="true"
+            class="material-symbols-outlined absolute left-3.5 text-muted text-[20px] pointer-events-none">search</span>
           <input type="search" placeholder="Search courses..."
-            class="w-full pl-11 pr-4 bg-[#F7F9FA] border border-[#1C1D1F] rounded-full text-sm text-[#1C1D1F] h-10">
+            class="w-full pl-11 pr-4 bg-surface-subtle border border-on-surface rounded-full text-sm text-on-surface h-10">
         </div>
       </form>
       <nav class="flex flex-col gap-1 nav-pill-track" aria-label="Mobile navigation">
         <span class="nav-pill-indicator" aria-hidden="true"></span>
-        <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Home</a>
-        <a href="#catalog" data-nav-key="courses" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Courses</a>
-        <a href="about.html" data-nav-key="about" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">About Us</a>
-        <a href="contact.html" data-nav-key="contact" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-[#1C1D1F]">Contact</a>
+        <a href="index.html" data-nav-key="home" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">Home</a>
+        <button id="mobile-courses-btn" type="button" data-nav-key="courses" aria-expanded="false" aria-controls="mobile-courses-list" class="nav-pill-item w-full flex items-center justify-between px-3.5 py-2 text-sm font-bold text-on-surface text-left">
+          <span>Courses</span>
+          <span aria-hidden="true" class="material-symbols-outlined text-[18px] transition-transform duration-150">expand_more</span>
+        </button>
+        <div id="mobile-courses-list" class="hidden pl-4 space-y-0.5">
+          <a href="course-cad.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">01. Fabric Designing &amp; CAD</a>
+          <a href="course-weaving.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">02. Weaving Technology</a>
+          <a href="course-fibres.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">03. Textile Fibres &amp; Yarn</a>
+          <a href="course-costing.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">04. Fabric Analysis &amp; Costing</a>
+          <a href="course-planning.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">05. Production Planning</a>
+          <a href="course-quality.html" class="block px-3 py-2 text-sm rounded-[4px] text-on-surface hover:bg-surface-subtle hover:text-primary">06. Processing &amp; Quality</a>
+        </div>
+        <a href="tools.html" data-nav-key="tools" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">Tools</a>
+        <a href="about.html" data-nav-key="about" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">About Us</a>
+        <a href="contact.html" data-nav-key="contact" class="nav-pill-item px-3.5 py-2 text-sm font-bold text-on-surface">Contact</a>
       </nav>
-      <div class="flex sm:hidden items-center gap-2 pt-2 border-t border-[#D1D7DC]">
-        <button type="button" data-open-auth="login"
-          class="flex-1 h-10 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px]">Log in</button>
-        <button type="button" data-open-auth="signup"
-          class="flex-1 h-10 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px]">Sign up</button>
+      <div class="flex sm:hidden items-center gap-2 pt-2 border-t border-border">
+        <button type="button" data-open-auth="portal"
+          class="flex-1 h-10 border border-primary text-primary font-bold text-sm rounded-[4px]">Student Portal</button>
+        <a href="contact.html?topic=Course%20Enrollment"
+          class="flex-1 inline-flex items-center justify-center h-10 bg-primary text-white font-bold text-sm rounded-[4px]">Enroll Now</a>
       </div>
     </div>
   </header>
 
-  <main class="flex-1">
+  <main id="main-content" tabindex="-1" class="flex-1">
     <!-- 3. HERO BANNER CAROUSEL -->
-    <section class="relative w-full bg-[#F7F9FA] overflow-hidden border-b border-[#D1D7DC]">
+    <section class="relative w-full bg-surface-subtle overflow-hidden border-b border-border">
       <div
-        class="absolute inset-y-0 right-0 w-full lg:w-[55%] bg-gradient-to-br from-[#6D28D2]/10 via-[#A435F0]/15 to-[#C2E9EB]/30 pointer-events-none">
+        class="absolute inset-y-0 right-0 w-full lg:w-[55%] bg-gradient-to-br from-primary/10 via-primary/10 to-badge-best-bg/40 pointer-events-none">
       </div>
       <div
-        class="hidden lg:block absolute -right-24 -top-24 w-[480px] h-[480px] rounded-full bg-[#6D28D2]/15 pointer-events-none">
+        class="hidden lg:block absolute -right-24 -top-24 w-[480px] h-[480px] rounded-full bg-primary/15 pointer-events-none">
       </div>
       <div
-        class="hidden lg:block absolute right-32 -bottom-28 w-[340px] h-[340px] rounded-full bg-[#C2E9EB]/50 pointer-events-none">
+        class="hidden lg:block absolute right-32 -bottom-28 w-[340px] h-[340px] rounded-full bg-badge-best-bg/70 pointer-events-none">
       </div>
 
       <div class="max-w-[1340px] mx-auto relative min-h-[400px] flex items-center px-6 md:px-14 py-10">
         <button id="hero-prev" type="button" aria-label="Previous hero slide"
-          class="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#1C1D1F] border border-[#D1D7DC] shadow-sm hover:bg-[#F7F9FA] absolute left-4 top-1/2 -translate-y-1/2 z-20 transition-colors">
-          <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+          class="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-white text-on-surface border border-border shadow-sm hover:bg-surface-subtle absolute left-4 top-1/2 -translate-y-1/2 z-20 transition-colors">
+          <span aria-hidden="true" class="material-symbols-outlined text-[20px]">chevron_left</span>
         </button>
         <button id="hero-next" type="button" aria-label="Next hero slide"
-          class="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-white text-[#1C1D1F] border border-[#D1D7DC] shadow-sm hover:bg-[#F7F9FA] absolute right-4 top-1/2 -translate-y-1/2 z-20 transition-colors">
-          <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+          class="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-white text-on-surface border border-border shadow-sm hover:bg-surface-subtle absolute right-4 top-1/2 -translate-y-1/2 z-20 transition-colors">
+          <span aria-hidden="true" class="material-symbols-outlined text-[20px]">chevron_right</span>
         </button>
 
         <!-- Slide 1 -->
         <div class="hero-slide grid grid-cols-1 lg:grid-cols-12 gap-8 items-center w-full" data-hero-index="0">
           <div class="lg:col-span-6 z-10">
             <div
-              class="bg-white p-7 md:p-9 max-w-[490px] rounded-[4px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-[#D1D7DC]/60">
-              <h1 class="text-[30px] md:text-[36px] leading-[1.15] font-bold text-[#1C1D1F] tracking-tight mb-3">
+              class="bg-white p-7 md:p-9 max-w-[490px] rounded-[4px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-border/60">
+              <h1 class="text-[30px] md:text-[36px] leading-[1.15] font-bold text-on-surface tracking-tight mb-3">
                 Textile Education for Textile Professionals
               </h1>
-              <p class="text-[15px] leading-[1.5] text-[#2D2F31] mb-5">
+              <p class="text-[15px] leading-[1.5] text-on-surface-variant mb-5">
                 Practical, industry-oriented technical courses built for textile students, mill professionals, and
                 entrepreneurs.
               </p>
-              <a href="#catalog"
-                class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px] transition-colors">
+              <a href="#learning-areas"
+                class="inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">
                 <span>Browse Courses</span>
-                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span>
               </a>
             </div>
           </div>
           <div class="lg:col-span-6 hidden lg:flex items-center justify-center relative h-[320px] z-10">
             <div
-              class="relative w-full max-w-[480px] h-[290px] rounded-[12px] overflow-hidden shadow-xl border-4 border-white bg-white">
-              <img alt="Industrial textile weaving studio" class="w-full h-full object-cover"
-                src="images/weaving-studio.jpg">
-            </div>
-            <div
-              class="absolute -bottom-3 -left-4 w-36 h-24 rounded-[8px] overflow-hidden shadow-lg border-2 border-white bg-white">
-              <img alt="CAD fabric design" class="w-full h-full object-cover"
-                src="images/cad-design.jpg">
+              class="img-frame relative w-full max-w-[480px] h-[290px] rounded-[12px] overflow-hidden shadow-xl border-4 border-white">
+              <img fetchpriority="high" decoding="async" width="1280" height="720" alt="Active modern Indian textile weaving hall with air-jet looms" class="img-smooth w-full h-full object-cover"
+                src="images/hero-mill-floor.jpg">
             </div>
           </div>
         </div>
@@ -232,28 +284,28 @@
         <div class="hero-slide hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center w-full" data-hero-index="1">
           <div class="lg:col-span-6 z-10">
             <div
-              class="bg-white p-7 md:p-9 max-w-[490px] rounded-[4px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-[#D1D7DC]/60">
-              <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#6D28D2] mb-2">Featured
+              class="bg-white p-7 md:p-9 max-w-[490px] rounded-[4px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-border/60">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-primary mb-2">Featured
                 Program</span>
-              <h2 class="text-[30px] md:text-[36px] leading-[1.15] font-bold text-[#1C1D1F] tracking-tight mb-3">
+              <h2 class="text-[30px] md:text-[36px] leading-[1.15] font-bold text-on-surface tracking-tight mb-3">
                 Master Dobby &amp; Jacquard CAD Workflows
               </h2>
-              <p class="text-[15px] leading-[1.5] text-[#2D2F31] mb-5">
+              <p class="text-[15px] leading-[1.5] text-on-surface-variant mb-5">
                 Go from weave draft &amp; peg plan theory to real production-ready loom cards used in high-speed weaving
                 units.
               </p>
               <a href="course-cad.html"
-                class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px] transition-colors">
+                class="inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">
                 <span>View CAD Course</span>
-                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span>
               </a>
             </div>
           </div>
           <div class="lg:col-span-6 hidden lg:flex items-center justify-center relative h-[320px] z-10">
             <div
-              class="relative w-full max-w-[480px] h-[290px] rounded-[12px] overflow-hidden shadow-xl border-4 border-white bg-white">
-              <img alt="CAD fabric designing workstation" class="w-full h-full object-cover"
-                src="images/cad-design.jpg">
+              class="img-frame relative w-full max-w-[480px] h-[290px] rounded-[12px] overflow-hidden shadow-xl border-4 border-white">
+              <img loading="lazy" decoding="async" width="1280" height="720" alt="Textile designer checking dobby weave grid and peg plan on CAD monitor" class="img-smooth w-full h-full object-cover"
+                src="images/hero-dobby-cad.jpg">
             </div>
           </div>
         </div>
@@ -262,41 +314,47 @@
         <div class="hero-slide hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center w-full" data-hero-index="2">
           <div class="lg:col-span-6 z-10">
             <div
-              class="bg-white p-7 md:p-9 max-w-[490px] rounded-[4px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-[#D1D7DC]/60">
-              <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#6D28D2] mb-2">Mill Costing
+              class="bg-white p-7 md:p-9 max-w-[490px] rounded-[4px] shadow-[0_4px_16px_rgba(0,0,0,0.08)] border border-border/60">
+              <span class="inline-block text-xs font-bold uppercase tracking-wider text-primary mb-2">Mill Costing
                 &amp; QA</span>
-              <h2 class="text-[30px] md:text-[36px] leading-[1.15] font-bold text-[#1C1D1F] tracking-tight mb-3">
+              <h2 class="text-[30px] md:text-[36px] leading-[1.15] font-bold text-on-surface tracking-tight mb-3">
                 Confident GSM Analysis &amp; Export Costing
               </h2>
-              <p class="text-[15px] leading-[1.5] text-[#2D2F31] mb-5">
+              <p class="text-[15px] leading-[1.5] text-on-surface-variant mb-5">
                 Calculate warp/weft consumption, shrinkage, loom efficiency, and accurate fabric quotations with real
                 mill sheets.
               </p>
-              <a href="contact.html"
-                class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px] transition-colors">
-                <span>Talk to Admissions</span>
-                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+              <a href="course-costing.html"
+                class="inline-flex items-center gap-2 px-5 py-2.5 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">
+                <span>View Costing Course</span>
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span>
               </a>
             </div>
           </div>
           <div class="lg:col-span-6 hidden lg:flex items-center justify-center relative h-[320px] z-10">
             <div
-              class="relative w-full max-w-[480px] h-[290px] rounded-[12px] overflow-hidden shadow-xl border-4 border-white bg-white">
-              <img alt="Fabric analysis and costing sheets" class="w-full h-full object-cover"
-                src="images/fabric-costing.jpg">
+              class="img-frame relative w-full max-w-[480px] h-[290px] rounded-[12px] overflow-hidden shadow-xl border-4 border-white">
+              <img loading="lazy" decoding="async" width="1280" height="720" alt="Textile technician using circular GSM cutter, scale, and pick glass" class="img-smooth w-full h-full object-cover"
+                src="images/hero-gsm-analysis.jpg">
             </div>
           </div>
         </div>
       </div>
 
       <!-- Hero Dots -->
-      <div class="flex items-center justify-center gap-2 pb-5">
-        <button type="button" aria-label="Hero slide 1"
-          class="hero-dot w-2.5 h-2.5 rounded-full bg-[#6D28D2] transition-colors" data-hero-target="0"></button>
+      <div class="flex items-center justify-center gap-1 pb-4">
+        <button type="button" aria-label="Hero slide 1" aria-current="true"
+          class="hero-dot p-2 min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-full" data-hero-target="0">
+          <span class="block w-2.5 h-2.5 rounded-full bg-primary transition-colors"></span>
+        </button>
         <button type="button" aria-label="Hero slide 2"
-          class="hero-dot w-2.5 h-2.5 rounded-full bg-[#D1D7DC] transition-colors" data-hero-target="1"></button>
+          class="hero-dot p-2 min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-full" data-hero-target="1">
+          <span class="block w-2.5 h-2.5 rounded-full bg-border transition-colors"></span>
+        </button>
         <button type="button" aria-label="Hero slide 3"
-          class="hero-dot w-2.5 h-2.5 rounded-full bg-[#D1D7DC] transition-colors" data-hero-target="2"></button>
+          class="hero-dot p-2 min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-full" data-hero-target="2">
+          <span class="block w-2.5 h-2.5 rounded-full bg-border transition-colors"></span>
+        </button>
       </div>
     </section>
 
@@ -305,117 +363,121 @@
       <div class="max-w-[1340px] mx-auto px-6">
         <div class="flex flex-col lg:flex-row gap-8 items-start">
           <div class="w-full lg:w-[30%] shrink-0 pt-2">
-            <h2 class="text-[28px] md:text-[32px] leading-[1.2] font-bold text-[#1C1D1F] tracking-tight mb-3">
+            <h2 class="text-[28px] md:text-[32px] leading-[1.2] font-bold text-on-surface tracking-tight mb-3">
               Learn <span class="italic font-semibold">essential</span> textile &amp; industrial skills
             </h2>
-            <p class="text-[15px] leading-[1.5] text-[#6A6F73]">
+            <p class="text-[15px] leading-[1.5] text-muted">
               IndEx helps you build practical technical skills and advance your career in the textile industry.
             </p>
           </div>
 
           <div class="w-full lg:w-[70%]">
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" id="areas-carousel">
-              <a class="area-card group relative h-[320px] rounded-[12px] overflow-hidden block shadow-sm"
-                data-slide="0" href="#catalog" data-nav-category="cad">
-                <img alt="Fabric Designing &amp; CAD"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  src="images/cad-design.jpg">
+              <a class="area-card img-frame group relative h-[320px] rounded-[12px] overflow-hidden block shadow-sm"
+                data-slide="0" href="course-cad.html">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Fabric Designing &amp; CAD"
+                  class="img-smooth w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  src="images/cad-design.webp">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div
                   class="absolute bottom-3 left-3 right-3 bg-white rounded-[8px] p-3.5 flex items-center justify-between shadow-md">
-                  <span class="font-bold text-[15px] text-[#1C1D1F]">01. Fabric Designing &amp; CAD</span>
-                  <span
-                    class="material-symbols-outlined text-[#1C1D1F] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                  <span class="font-bold text-[15px] text-on-surface">01. Fabric Designing &amp; CAD</span>
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-on-surface text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                 </div>
               </a>
 
-              <a class="area-card group relative h-[320px] rounded-[12px] overflow-hidden block shadow-sm"
-                data-slide="0" href="#catalog" data-nav-category="weaving">
-                <img alt="Weaving Technology"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  src="images/weaving-studio.jpg">
+              <a class="area-card img-frame group relative h-[320px] rounded-[12px] overflow-hidden block shadow-sm"
+                data-slide="0" href="course-weaving.html">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Weaving Technology"
+                  class="img-smooth w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  src="images/weaving-studio.webp">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div
                   class="absolute bottom-3 left-3 right-3 bg-white rounded-[8px] p-3.5 flex items-center justify-between shadow-md">
-                  <span class="font-bold text-[15px] text-[#1C1D1F]">02. Weaving Technology</span>
-                  <span
-                    class="material-symbols-outlined text-[#1C1D1F] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                  <span class="font-bold text-[15px] text-on-surface">02. Weaving Technology</span>
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-on-surface text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                 </div>
               </a>
 
-              <a class="area-card group relative h-[320px] rounded-[12px] overflow-hidden block shadow-sm"
-                data-slide="0" href="#catalog" data-nav-category="fibres">
-                <img alt="Textile Fibres &amp; Yarn"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  src="images/fibres-yarn.jpg">
+              <a class="area-card img-frame group relative h-[320px] rounded-[12px] overflow-hidden block shadow-sm"
+                data-slide="0" href="course-fibres.html">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Textile Fibres &amp; Yarn"
+                  class="img-smooth w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  src="images/fibres-yarn.webp">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div
                   class="absolute bottom-3 left-3 right-3 bg-white rounded-[8px] p-3.5 flex items-center justify-between shadow-md">
-                  <span class="font-bold text-[15px] text-[#1C1D1F]">03. Textile Fibres &amp; Yarn</span>
-                  <span
-                    class="material-symbols-outlined text-[#1C1D1F] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                  <span class="font-bold text-[15px] text-on-surface">03. Textile Fibres &amp; Yarn</span>
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-on-surface text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                 </div>
               </a>
 
-              <a class="area-card hidden group relative h-[320px] rounded-[12px] overflow-hidden shadow-sm"
-                data-slide="1" href="#catalog" data-nav-category="costing">
-                <img alt="Fabric Analysis &amp; Costing"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  src="images/fabric-costing.jpg">
+              <a class="area-card img-frame hidden group relative h-[320px] rounded-[12px] overflow-hidden shadow-sm"
+                data-slide="1" href="course-costing.html">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Fabric Analysis &amp; Costing"
+                  class="img-smooth w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  src="images/fabric-costing.webp">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div
                   class="absolute bottom-3 left-3 right-3 bg-white rounded-[8px] p-3.5 flex items-center justify-between shadow-md">
-                  <span class="font-bold text-[15px] text-[#1C1D1F]">04. Fabric Analysis &amp; Costing</span>
-                  <span
-                    class="material-symbols-outlined text-[#1C1D1F] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                  <span class="font-bold text-[15px] text-on-surface">04. Fabric Analysis &amp; Costing</span>
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-on-surface text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                 </div>
               </a>
 
-              <a class="area-card hidden group relative h-[320px] rounded-[12px] overflow-hidden shadow-sm"
-                data-slide="1" href="#catalog" data-nav-category="planning">
-                <img alt="Production Planning"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  src="images/production-planning.jpg">
+              <a class="area-card img-frame hidden group relative h-[320px] rounded-[12px] overflow-hidden shadow-sm"
+                data-slide="1" href="course-planning.html">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Production Planning"
+                  class="img-smooth w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  src="images/production-planning.webp">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div
                   class="absolute bottom-3 left-3 right-3 bg-white rounded-[8px] p-3.5 flex items-center justify-between shadow-md">
-                  <span class="font-bold text-[15px] text-[#1C1D1F]">05. Production Planning</span>
-                  <span
-                    class="material-symbols-outlined text-[#1C1D1F] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                  <span class="font-bold text-[15px] text-on-surface">05. Production Planning</span>
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-on-surface text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                 </div>
               </a>
 
-              <a class="area-card hidden group relative h-[320px] rounded-[12px] overflow-hidden shadow-sm"
-                data-slide="1" href="#catalog" data-nav-category="quality">
-                <img alt="Processing &amp; Quality"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  src="images/processing-quality.jpg">
+              <a class="area-card img-frame hidden group relative h-[320px] rounded-[12px] overflow-hidden shadow-sm"
+                data-slide="1" href="course-quality.html">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Processing &amp; Quality"
+                  class="img-smooth w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  src="images/processing-quality.webp">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
                 <div
                   class="absolute bottom-3 left-3 right-3 bg-white rounded-[8px] p-3.5 flex items-center justify-between shadow-md">
-                  <span class="font-bold text-[15px] text-[#1C1D1F]">06. Processing &amp; Quality</span>
-                  <span
-                    class="material-symbols-outlined text-[#1C1D1F] text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+                  <span class="font-bold text-[15px] text-on-surface">06. Processing &amp; Quality</span>
+                  <span aria-hidden="true"
+                    class="material-symbols-outlined text-on-surface text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
                 </div>
               </a>
             </div>
 
             <div class="flex items-center justify-center gap-4 mt-5">
               <button id="areas-prev" type="button" aria-label="Previous learning areas"
-                class="w-9 h-9 rounded-full border border-[#D1D7DC] flex items-center justify-center text-[#1C1D1F] hover:bg-[#F7F9FA] transition-colors">
-                <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+                class="w-9 h-9 rounded-full border border-border flex items-center justify-center text-on-surface hover:bg-surface-subtle transition-colors">
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px]">chevron_left</span>
               </button>
-              <div class="flex items-center gap-2">
-                <button type="button" aria-label="Slide 1"
-                  class="area-dot w-2.5 h-2.5 rounded-full bg-[#6D28D2] transition-colors"
-                  data-slide-target="0"></button>
+              <div class="flex items-center gap-1">
+                <button type="button" aria-label="Slide 1" aria-current="true"
+                  class="area-dot p-2 min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-full"
+                  data-slide-target="0">
+                  <span class="block w-2.5 h-2.5 rounded-full bg-primary transition-colors"></span>
+                </button>
                 <button type="button" aria-label="Slide 2"
-                  class="area-dot w-2.5 h-2.5 rounded-full bg-[#D1D7DC] transition-colors"
-                  data-slide-target="1"></button>
+                  class="area-dot p-2 min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-full"
+                  data-slide-target="1">
+                  <span class="block w-2.5 h-2.5 rounded-full bg-border transition-colors"></span>
+                </button>
               </div>
               <button id="areas-next" type="button" aria-label="Next learning areas"
-                class="w-9 h-9 rounded-full border border-[#D1D7DC] flex items-center justify-center text-[#1C1D1F] hover:bg-[#F7F9FA] transition-colors">
-                <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+                class="w-9 h-9 rounded-full border border-border flex items-center justify-center text-on-surface hover:bg-surface-subtle transition-colors">
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px]">chevron_right</span>
               </button>
             </div>
           </div>
@@ -426,43 +488,43 @@
     <!-- 5. TRENDING COURSES -->
     <section class="w-full bg-white py-10">
       <div class="max-w-[1340px] mx-auto px-6">
-        <h2 class="text-[24px] md:text-[28px] font-bold text-[#1C1D1F] tracking-tight mb-5">Trending courses</h2>
+        <h2 class="text-[24px] md:text-[28px] font-bold text-on-surface tracking-tight mb-5">Trending courses</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
           <!-- Trending Card 1 -->
           <article
-            class="bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-150">
+            class="bg-white border border-border rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-150">
             <a href="course-cad.html"
-              class="block aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA]">
-              <img alt="Complete Fabric Designing &amp; CAD"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/cad-design.jpg">
+              class="img-frame block aspect-video w-full overflow-hidden border-b border-border">
+              <img loading="lazy" decoding="async" width="1280" height="720" alt="Jacquard woven fabric swatch draped over draft-and-peg weave graph sheets"
+                class="img-smooth w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                src="images/trending-cad.jpg">
             </a>
             <div class="p-4 flex flex-col flex-1 justify-between">
               <div>
-                <a href="course-cad.html" class="block hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[16px] leading-snug text-[#1C1D1F] mb-1">Complete Fabric Designing &amp;
+                <a href="course-cad.html" class="block hover:text-primary transition-colors">
+                  <h3 class="font-bold text-[16px] leading-snug text-on-surface mb-1">Complete Fabric Designing &amp;
                     CAD: Dobby &amp; Jacquard</h3>
                 </a>
-                <p class="text-xs text-[#6A6F73] mb-2.5">IndEx Faculty</p>
+                <p class="text-xs text-muted mb-2.5">IndEx Faculty</p>
                 <div class="flex flex-wrap items-center gap-1.5 mb-3">
                   <span
-                    class="px-2 py-0.5 bg-[#C2E9EB] text-[#1C1D1F] font-bold text-[11px] rounded-[4px]">Bestseller</span>
+                    class="px-2 py-0.5 bg-badge-best-bg text-badge-best-text font-bold text-[11px] rounded-[4px]">Bestseller</span>
                   <span
-                    class="px-1.5 py-0.5 border border-[#D1D7DC] text-[#1C1D1F] font-bold text-[11px] rounded-[4px] flex items-center gap-0.5"><span
-                      class="text-[#E59819]">★</span> 4.8</span>
-                  <span class="px-1.5 py-0.5 border border-[#D1D7DC] text-[#6A6F73] text-[11px] rounded-[4px]">1,240
+                    class="px-1.5 py-0.5 border border-border text-on-surface font-bold text-[11px] rounded-[4px] flex items-center gap-0.5"><span
+                      class="text-accent-warm">★</span> 4.8</span>
+                  <span class="px-1.5 py-0.5 border border-border text-muted text-[11px] rounded-[4px]">1,240
                     ratings</span>
                 </div>
               </div>
-              <div class="flex items-center justify-between gap-2 pt-2 border-t border-[#F7F9FA]">
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-subtle">
                 <div class="flex items-center gap-2">
-                  <span class="font-bold text-[16px] text-[#1C1D1F]">₹2,499</span>
-                  <span class="text-sm text-[#6A6F73] line-through">₹4,999</span>
+                  <span class="font-bold text-[16px] text-on-surface">₹2,499</span>
+                  <span class="text-sm text-muted line-through">₹4,999</span>
                 </div>
                 <button type="button" data-add-cart data-course-id="cad-dobby"
                   data-course-title="Complete Fabric Designing &amp; CAD: Dobby &amp; Jacquard" data-course-price="2499"
                   data-course-instructor="IndEx Faculty"
-                  class="px-3 py-1.5 text-xs font-bold text-[#6D28D2] border border-[#6D28D2] rounded-[4px] hover:bg-[#6D28D2] hover:text-white transition-colors">
+                  class="px-3 py-1.5 text-xs font-bold text-primary border border-primary rounded-[4px] hover:bg-primary hover:text-white transition-colors">
                   Add to Cart
                 </button>
               </div>
@@ -471,40 +533,40 @@
 
           <!-- Trending Card 2 -->
           <article
-            class="bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-150">
-            <button type="button" data-preview-course="weaving-modern"
-              class="block aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] text-left">
-              <img alt="Modern Weaving Technology"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/weaving-studio.jpg">
-            </button>
+            class="bg-white border border-border rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-150">
+            <a href="course-weaving.html"
+              class="img-frame block aspect-video w-full overflow-hidden border-b border-border">
+              <img loading="lazy" decoding="async" width="1280" height="720" alt="High-speed rapier loom reed, warp yarns, and weft insertion zone"
+                class="img-smooth w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                src="images/trending-weaving.jpg">
+            </a>
             <div class="p-4 flex flex-col flex-1 justify-between">
               <div>
-                <button type="button" data-preview-course="weaving-modern"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[16px] leading-snug text-[#1C1D1F] mb-1">Modern Weaving Technology: Airjet,
+                <a href="course-weaving.html"
+                  class="block hover:text-primary transition-colors">
+                  <h3 class="font-bold text-[16px] leading-snug text-on-surface mb-1">Modern Weaving Technology: Airjet,
                     Rapier &amp; Shuttle Looms</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-2.5">IndEx Faculty</p>
+                </a>
+                <p class="text-xs text-muted mb-2.5">IndEx Faculty</p>
                 <div class="flex flex-wrap items-center gap-1.5 mb-3">
-                  <span class="px-2 py-0.5 bg-[#FFDDB8] text-[#653E00] font-bold text-[11px] rounded-[4px]">Hot &amp;
+                  <span class="px-2 py-0.5 bg-badge-hot-bg text-badge-hot-text font-bold text-[11px] rounded-[4px]">Hot &amp;
                     New</span>
                   <span
-                    class="px-1.5 py-0.5 border border-[#D1D7DC] text-[#1C1D1F] font-bold text-[11px] rounded-[4px] flex items-center gap-0.5"><span
-                      class="text-[#E59819]">★</span> 4.7</span>
-                  <span class="px-1.5 py-0.5 border border-[#D1D7DC] text-[#6A6F73] text-[11px] rounded-[4px]">890
+                    class="px-1.5 py-0.5 border border-border text-on-surface font-bold text-[11px] rounded-[4px] flex items-center gap-0.5"><span
+                      class="text-accent-warm">★</span> 4.7</span>
+                  <span class="px-1.5 py-0.5 border border-border text-muted text-[11px] rounded-[4px]">890
                     ratings</span>
                 </div>
               </div>
-              <div class="flex items-center justify-between gap-2 pt-2 border-t border-[#F7F9FA]">
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-subtle">
                 <div class="flex items-center gap-2">
-                  <span class="font-bold text-[16px] text-[#1C1D1F]">₹2,999</span>
-                  <span class="text-sm text-[#6A6F73] line-through">₹5,499</span>
+                  <span class="font-bold text-[16px] text-on-surface">₹2,999</span>
+                  <span class="text-sm text-muted line-through">₹5,499</span>
                 </div>
                 <button type="button" data-add-cart data-course-id="weaving-modern"
                   data-course-title="Modern Weaving Technology: Airjet, Rapier &amp; Shuttle Looms"
                   data-course-price="2999" data-course-instructor="IndEx Faculty"
-                  class="px-3 py-1.5 text-xs font-bold text-[#6D28D2] border border-[#6D28D2] rounded-[4px] hover:bg-[#6D28D2] hover:text-white transition-colors">
+                  class="px-3 py-1.5 text-xs font-bold text-primary border border-primary rounded-[4px] hover:bg-primary hover:text-white transition-colors">
                   Add to Cart
                 </button>
               </div>
@@ -513,40 +575,40 @@
 
           <!-- Trending Card 3 -->
           <article
-            class="bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-150">
-            <button type="button" data-preview-course="costing-gsm"
-              class="block aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] text-left">
-              <img alt="Fabric Analysis, GSM &amp; Costing Mastery"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/fabric-costing.jpg">
-            </button>
+            class="bg-white border border-border rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow duration-150">
+            <a href="course-costing.html"
+              class="img-frame block aspect-video w-full overflow-hidden border-b border-border">
+              <img loading="lazy" decoding="async" width="1280" height="720" alt="Woven fabric shade cards, yarn cones, calculator, and costing sheet"
+                class="img-smooth w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                src="images/trending-costing.jpg">
+            </a>
             <div class="p-4 flex flex-col flex-1 justify-between">
               <div>
-                <button type="button" data-preview-course="costing-gsm"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[16px] leading-snug text-[#1C1D1F] mb-1">Fabric Analysis, GSM &amp; Costing
+                <a href="course-costing.html"
+                  class="block hover:text-primary transition-colors">
+                  <h3 class="font-bold text-[16px] leading-snug text-on-surface mb-1">Fabric Analysis, GSM &amp; Costing
                     Mastery</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-2.5">IndEx Faculty</p>
+                </a>
+                <p class="text-xs text-muted mb-2.5">IndEx Faculty</p>
                 <div class="flex flex-wrap items-center gap-1.5 mb-3">
                   <span
-                    class="px-2 py-0.5 bg-[#C2E9EB] text-[#1C1D1F] font-bold text-[11px] rounded-[4px]">Bestseller</span>
+                    class="px-2 py-0.5 bg-badge-best-bg text-badge-best-text font-bold text-[11px] rounded-[4px]">Bestseller</span>
                   <span
-                    class="px-1.5 py-0.5 border border-[#D1D7DC] text-[#1C1D1F] font-bold text-[11px] rounded-[4px] flex items-center gap-0.5"><span
-                      class="text-[#E59819]">★</span> 4.9</span>
-                  <span class="px-1.5 py-0.5 border border-[#D1D7DC] text-[#6A6F73] text-[11px] rounded-[4px]">1,520
+                    class="px-1.5 py-0.5 border border-border text-on-surface font-bold text-[11px] rounded-[4px] flex items-center gap-0.5"><span
+                      class="text-accent-warm">★</span> 4.9</span>
+                  <span class="px-1.5 py-0.5 border border-border text-muted text-[11px] rounded-[4px]">1,520
                     ratings</span>
                 </div>
               </div>
-              <div class="flex items-center justify-between gap-2 pt-2 border-t border-[#F7F9FA]">
+              <div class="flex items-center justify-between gap-2 pt-2 border-t border-surface-subtle">
                 <div class="flex items-center gap-2">
-                  <span class="font-bold text-[16px] text-[#1C1D1F]">₹1,999</span>
-                  <span class="text-sm text-[#6A6F73] line-through">₹3,999</span>
+                  <span class="font-bold text-[16px] text-on-surface">₹1,999</span>
+                  <span class="text-sm text-muted line-through">₹3,999</span>
                 </div>
                 <button type="button" data-add-cart data-course-id="costing-gsm"
                   data-course-title="Fabric Analysis, GSM &amp; Costing Mastery" data-course-price="1999"
                   data-course-instructor="IndEx Faculty"
-                  class="px-3 py-1.5 text-xs font-bold text-[#6D28D2] border border-[#6D28D2] rounded-[4px] hover:bg-[#6D28D2] hover:text-white transition-colors">
+                  class="px-3 py-1.5 text-xs font-bold text-primary border border-primary rounded-[4px] hover:bg-primary hover:text-white transition-colors">
                   Add to Cart
                 </button>
               </div>
@@ -559,7 +621,7 @@
     <!-- 6. DARK FEATURE BANNER ("What Makes IndEx Different?") -->
     <section class="w-full py-10" id="different">
       <div class="max-w-[1340px] mx-auto px-6">
-        <div class="bg-[#1C1D1F] text-white rounded-[16px] p-8 md:p-12 overflow-hidden relative">
+        <div class="bg-inverse-surface text-white rounded-[16px] p-8 md:p-12 overflow-hidden relative">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div class="lg:col-span-7 z-10">
               <h2 class="text-[28px] md:text-[32px] font-bold tracking-tight mb-2">What makes IndEx different?</h2>
@@ -569,8 +631,8 @@
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
                 <div class="flex items-start gap-3.5">
                   <div
-                    class="w-10 h-10 rounded-full bg-[#6D28D2]/30 text-[#E2B6FF] flex items-center justify-center shrink-0">
-                    <span class="material-symbols-outlined text-[20px]">factory</span>
+                    class="w-10 h-10 rounded-full bg-primary/30 text-inverse-primary flex items-center justify-center shrink-0">
+                    <span aria-hidden="true" class="material-symbols-outlined text-[20px]">factory</span>
                   </div>
                   <div>
                     <h3 class="font-bold text-[15px] text-white">Industrial Exposure</h3>
@@ -579,8 +641,8 @@
                 </div>
                 <div class="flex items-start gap-3.5">
                   <div
-                    class="w-10 h-10 rounded-full bg-[#C2E9EB]/20 text-[#C2E9EB] flex items-center justify-center shrink-0">
-                    <span class="material-symbols-outlined text-[20px]">engineering</span>
+                    class="w-10 h-10 rounded-full bg-badge-best-bg/20 text-badge-best-bg flex items-center justify-center shrink-0">
+                    <span aria-hidden="true" class="material-symbols-outlined text-[20px]">engineering</span>
                   </div>
                   <div>
                     <h3 class="font-bold text-[15px] text-white">Expert Guidance</h3>
@@ -589,8 +651,8 @@
                 </div>
                 <div class="flex items-start gap-3.5">
                   <div
-                    class="w-10 h-10 rounded-full bg-[#C2E9EB]/20 text-[#C2E9EB] flex items-center justify-center shrink-0">
-                    <span class="material-symbols-outlined text-[20px]">settings_suggest</span>
+                    class="w-10 h-10 rounded-full bg-badge-best-bg/20 text-badge-best-bg flex items-center justify-center shrink-0">
+                    <span aria-hidden="true" class="material-symbols-outlined text-[20px]">settings_suggest</span>
                   </div>
                   <div>
                     <h3 class="font-bold text-[15px] text-white">Practical Learning</h3>
@@ -599,8 +661,8 @@
                 </div>
                 <div class="flex items-start gap-3.5">
                   <div
-                    class="w-10 h-10 rounded-full bg-[#6D28D2]/30 text-[#E2B6FF] flex items-center justify-center shrink-0">
-                    <span class="material-symbols-outlined text-[20px]">psychology</span>
+                    class="w-10 h-10 rounded-full bg-primary/30 text-inverse-primary flex items-center justify-center shrink-0">
+                    <span aria-hidden="true" class="material-symbols-outlined text-[20px]">psychology</span>
                   </div>
                   <div>
                     <h3 class="font-bold text-[15px] text-white">Problem Solving</h3>
@@ -609,23 +671,23 @@
                 </div>
               </div>
               <div class="flex flex-wrap items-center gap-5">
-                <a class="px-5 py-3 bg-white text-[#1C1D1F] font-bold text-sm rounded-[4px] hover:bg-white/90 transition-colors"
-                  href="#catalog">Explore Courses</a>
-                <a class="text-sm font-bold text-white underline underline-offset-4 hover:text-[#E2B6FF] transition-colors"
+                <a class="px-5 py-3 bg-white text-on-surface font-bold text-sm rounded-[4px] hover:bg-white/90 transition-colors"
+                  href="#learning-areas">Explore Courses</a>
+                <a class="text-sm font-bold text-white underline underline-offset-4 hover:text-inverse-primary transition-colors"
                   href="about.html">About IndEx</a>
               </div>
             </div>
 
             <div class="lg:col-span-5 relative flex items-center justify-center">
-              <div class="absolute -top-6 -right-6 w-48 h-48 rounded-full bg-[#6D28D2]/40 blur-sm pointer-events-none">
+              <div class="absolute -top-6 -right-6 w-48 h-48 rounded-full bg-primary/40 blur-sm pointer-events-none">
               </div>
               <div
-                class="absolute -bottom-6 -left-4 w-36 h-36 rounded-[16px] bg-[#A435F0]/30 rotate-12 pointer-events-none">
+                class="absolute -bottom-6 -left-4 w-36 h-36 rounded-[16px] bg-inverse-primary/25 rotate-12 pointer-events-none">
               </div>
               <div
-                class="relative z-10 w-full max-w-[400px] aspect-[4/3] rounded-[12px] overflow-hidden border-2 border-[#A435F0]/60 shadow-2xl">
-                <img alt="Industrial weaving and CAD" class="w-full h-full object-cover"
-                  src="images/weaving-studio.jpg">
+                class="img-frame relative z-10 w-full max-w-[400px] aspect-[4/3] rounded-[12px] overflow-hidden border-2 border-inverse-primary/50 shadow-2xl">
+                <img loading="lazy" decoding="async" width="1280" height="720" alt="Senior Indian textile engineer demonstrating loom beam settings to young mill technicians" class="img-smooth w-full h-full object-cover"
+                  src="images/different-loom-demo.jpg">
               </div>
             </div>
           </div>
@@ -633,351 +695,42 @@
       </div>
     </section>
 
-    <!-- 7. RESTORED TABBED COURSE CATALOG -->
-    <section class="w-full bg-[#F7F9FA] py-14 border-t border-[#D1D7DC]" id="catalog">
+    <!-- 7b. FREE MILL CALCULATORS UTILITY STRIP -->
+    <section class="w-full bg-surface border-t border-border py-10">
       <div class="max-w-[1340px] mx-auto px-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
-          <div>
-            <h2 class="text-[26px] md:text-[32px] font-bold text-[#1C1D1F] tracking-tight">Skills to transform your
-              textile career</h2>
-            <p class="text-[15px] text-[#6A6F73] mt-1">Filter by learning domain or search for specific loom, CAD, yarn,
-              or costing topics.</p>
+        <div class="bg-surface-subtle bg-weave-grid-light border border-border rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex items-start gap-4 max-w-2xl">
+            <div class="w-12 h-12 rounded-lg bg-primary-fixed text-primary flex items-center justify-center shrink-0">
+              <span aria-hidden="true" class="material-symbols-outlined text-[26px]">calculate</span>
+            </div>
+            <div>
+              <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-primary mb-1">Free Engineering Utilities</span>
+              <h2 class="text-[20px] md:text-[24px] font-bold text-on-surface leading-snug">
+                Free Textile Calculators: GSM, Yarn Costing &amp; Count Converter
+              </h2>
+              <p class="text-sm text-on-surface-variant mt-1">
+                Compute woven fabric GSM, linear weight, grey cost per meter, and convert Ne, Nm, Tex &amp; Denier counts directly in your browser.
+              </p>
+            </div>
           </div>
-          <div id="catalog-filter-status"
-            class="hidden items-center gap-2 text-sm text-[#1C1D1F] bg-white border border-[#D1D7DC] px-3 py-1.5 rounded-[4px]">
-            <span id="catalog-status-text"></span>
-            <button id="clear-catalog-filter" type="button"
-              class="text-[#6D28D2] font-bold hover:underline">Reset</button>
-          </div>
-        </div>
-
-        <!-- Category Tabs -->
-        <div class="flex items-center gap-6 overflow-x-auto border-b border-[#D1D7DC] mb-8" role="tablist"
-          aria-label="Course categories">
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#1C1D1F] border-[#1C1D1F] transition-colors"
-            data-category="all">All Courses</button>
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#6A6F73] border-transparent hover:text-[#1C1D1F] transition-colors"
-            data-category="cad">Fabric Designing &amp; CAD</button>
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#6A6F73] border-transparent hover:text-[#1C1D1F] transition-colors"
-            data-category="weaving">Weaving Technology</button>
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#6A6F73] border-transparent hover:text-[#1C1D1F] transition-colors"
-            data-category="fibres">Fibres &amp; Yarn</button>
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#6A6F73] border-transparent hover:text-[#1C1D1F] transition-colors"
-            data-category="costing">Analysis &amp; Costing</button>
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#6A6F73] border-transparent hover:text-[#1C1D1F] transition-colors"
-            data-category="planning">Production Planning</button>
-          <button type="button"
-            class="course-tab pb-3 text-sm font-bold whitespace-nowrap border-b-2 text-[#6A6F73] border-transparent hover:text-[#1C1D1F] transition-colors"
-            data-category="quality">Processing &amp; Quality</button>
-        </div>
-
-        <!-- Course Grid -->
-        <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Course 1 -->
-          <article
-            class="course-card bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow"
-            data-category="cad" data-search="fabric designing cad dobby jacquard draft peg plan loom">
-            <a href="course-cad.html"
-              class="aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] block">
-              <img alt="Complete Fabric Designing &amp; CAD"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/cad-design.jpg">
-            </a>
-            <div class="p-5 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="px-2 py-0.5 bg-[#F3DAFF] text-[#2F004D] font-bold text-[11px] rounded-[4px]">CAD &amp;
-                    Design</span>
-                  <span class="text-xs text-[#6A6F73]">18 hrs • Intermediate</span>
-                </div>
-                <a href="course-cad.html" class="block hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[17px] leading-snug text-[#1C1D1F] mb-1 line-clamp-2">Complete Fabric
-                    Designing &amp; CAD: Dobby &amp; Jacquard</h3>
-                </a>
-                <p class="text-xs text-[#6A6F73] mb-3">IndEx Industrial Faculty</p>
-                <div class="flex items-center gap-2 mb-4">
-                  <span
-                    class="px-2 py-0.5 bg-[#C2E9EB] text-[#1C1D1F] font-bold text-[11px] rounded-[4px]">Bestseller</span>
-                  <span class="text-xs font-bold text-[#1C1D1F]"><span class="text-[#E59819]">★</span> 4.8</span>
-                  <span class="text-xs text-[#6A6F73]">(1,240)</span>
-                </div>
-              </div>
-              <div class="flex items-center justify-between pt-3 border-t border-[#D1D7DC]/60">
-                <div class="flex items-baseline gap-2">
-                  <span class="font-bold text-[18px] text-[#1C1D1F]">₹2,499</span>
-                  <span class="text-xs text-[#6A6F73] line-through">₹4,999</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <a href="course-cad.html"
-                    class="px-3 py-1.5 text-xs font-bold text-[#1C1D1F] border border-[#1C1D1F] rounded-[4px] hover:bg-[#F7F9FA]">Details</a>
-                  <button type="button" data-add-cart data-course-id="cad-dobby"
-                    data-course-title="Complete Fabric Designing &amp; CAD: Dobby &amp; Jacquard"
-                    data-course-price="2499" data-course-instructor="IndEx Industrial Faculty"
-                    class="px-3 py-1.5 text-xs font-bold text-white bg-[#6D28D2] rounded-[4px] hover:bg-[#5B21B6]">Add</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Course 2 -->
-          <article
-            class="course-card bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow"
-            data-category="weaving"
-            data-search="modern weaving technology airjet rapier shuttle looms weft stops efficiency">
-            <button type="button" data-preview-course="weaving-modern"
-              class="aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] block text-left">
-              <img alt="Modern Weaving Technology"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/weaving-studio.jpg">
-            </button>
-            <div class="p-5 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span
-                    class="px-2 py-0.5 bg-[#F3DAFF] text-[#2F004D] font-bold text-[11px] rounded-[4px]">Weaving</span>
-                  <span class="text-xs text-[#6A6F73]">22 hrs • All Levels</span>
-                </div>
-                <button type="button" data-preview-course="weaving-modern"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[17px] leading-snug text-[#1C1D1F] mb-1 line-clamp-2">Modern Weaving
-                    Technology: Airjet, Rapier &amp; Shuttle Looms</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-3">IndEx Industrial Faculty</p>
-                <div class="flex items-center gap-2 mb-4">
-                  <span class="px-2 py-0.5 bg-[#FFDDB8] text-[#653E00] font-bold text-[11px] rounded-[4px]">Hot &amp;
-                    New</span>
-                  <span class="text-xs font-bold text-[#1C1D1F]"><span class="text-[#E59819]">★</span> 4.7</span>
-                  <span class="text-xs text-[#6A6F73]">(890)</span>
-                </div>
-              </div>
-              <div class="flex items-center justify-between pt-3 border-t border-[#D1D7DC]/60">
-                <div class="flex items-baseline gap-2">
-                  <span class="font-bold text-[18px] text-[#1C1D1F]">₹2,999</span>
-                  <span class="text-xs text-[#6A6F73] line-through">₹5,499</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <button type="button" data-preview-course="weaving-modern"
-                    class="px-3 py-1.5 text-xs font-bold text-[#1C1D1F] border border-[#1C1D1F] rounded-[4px] hover:bg-[#F7F9FA]">Details</button>
-                  <button type="button" data-add-cart data-course-id="weaving-modern"
-                    data-course-title="Modern Weaving Technology: Airjet, Rapier &amp; Shuttle Looms"
-                    data-course-price="2999" data-course-instructor="IndEx Industrial Faculty"
-                    class="px-3 py-1.5 text-xs font-bold text-white bg-[#6D28D2] rounded-[4px] hover:bg-[#5B21B6]">Add</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Course 3 -->
-          <article
-            class="course-card bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow"
-            data-category="costing" data-search="fabric analysis gsm yarn costing calculation export sheets">
-            <button type="button" data-preview-course="costing-gsm"
-              class="aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] block text-left">
-              <img alt="Fabric Analysis, GSM &amp; Costing Mastery"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/fabric-costing.jpg">
-            </button>
-            <div class="p-5 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span
-                    class="px-2 py-0.5 bg-[#F3DAFF] text-[#2F004D] font-bold text-[11px] rounded-[4px]">Costing</span>
-                  <span class="text-xs text-[#6A6F73]">14 hrs • Practical</span>
-                </div>
-                <button type="button" data-preview-course="costing-gsm"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[17px] leading-snug text-[#1C1D1F] mb-1 line-clamp-2">Fabric Analysis, GSM
-                    &amp; Costing Mastery</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-3">IndEx Industrial Faculty</p>
-                <div class="flex items-center gap-2 mb-4">
-                  <span
-                    class="px-2 py-0.5 bg-[#C2E9EB] text-[#1C1D1F] font-bold text-[11px] rounded-[4px]">Bestseller</span>
-                  <span class="text-xs font-bold text-[#1C1D1F]"><span class="text-[#E59819]">★</span> 4.9</span>
-                  <span class="text-xs text-[#6A6F73]">(1,520)</span>
-                </div>
-              </div>
-              <div class="flex items-center justify-between pt-3 border-t border-[#D1D7DC]/60">
-                <div class="flex items-baseline gap-2">
-                  <span class="font-bold text-[18px] text-[#1C1D1F]">₹1,999</span>
-                  <span class="text-xs text-[#6A6F73] line-through">₹3,999</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <button type="button" data-preview-course="costing-gsm"
-                    class="px-3 py-1.5 text-xs font-bold text-[#1C1D1F] border border-[#1C1D1F] rounded-[4px] hover:bg-[#F7F9FA]">Details</button>
-                  <button type="button" data-add-cart data-course-id="costing-gsm"
-                    data-course-title="Fabric Analysis, GSM &amp; Costing Mastery" data-course-price="1999"
-                    data-course-instructor="IndEx Industrial Faculty"
-                    class="px-3 py-1.5 text-xs font-bold text-white bg-[#6D28D2] rounded-[4px] hover:bg-[#5B21B6]">Add</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Course 4 -->
-          <article
-            class="course-card bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow"
-            data-category="fibres" data-search="textile fibres yarn spinning count denier twist testing">
-            <button type="button" data-preview-course="fibres-yarn"
-              class="aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] block text-left">
-              <img alt="Textile Fibres &amp; Yarn Engineering"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/fibres-yarn.jpg">
-            </button>
-            <div class="p-5 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="px-2 py-0.5 bg-[#F3DAFF] text-[#2F004D] font-bold text-[11px] rounded-[4px]">Fibres &amp;
-                    Yarn</span>
-                  <span class="text-xs text-[#6A6F73]">12 hrs • Beginner</span>
-                </div>
-                <button type="button" data-preview-course="fibres-yarn"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[17px] leading-snug text-[#1C1D1F] mb-1 line-clamp-2">Textile Fibres, Yarn
-                    Count &amp; Spinning Fundamentals</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-3">IndEx Industrial Faculty</p>
-                <div class="flex items-center gap-2 mb-4">
-                  <span class="text-xs font-bold text-[#1C1D1F]"><span class="text-[#E59819]">★</span> 4.7</span>
-                  <span class="text-xs text-[#6A6F73]">(640)</span>
-                </div>
-              </div>
-              <div class="flex items-center justify-between pt-3 border-t border-[#D1D7DC]/60">
-                <div class="flex items-baseline gap-2">
-                  <span class="font-bold text-[18px] text-[#1C1D1F]">₹1,499</span>
-                  <span class="text-xs text-[#6A6F73] line-through">₹2,999</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <button type="button" data-preview-course="fibres-yarn"
-                    class="px-3 py-1.5 text-xs font-bold text-[#1C1D1F] border border-[#1C1D1F] rounded-[4px] hover:bg-[#F7F9FA]">Details</button>
-                  <button type="button" data-add-cart data-course-id="fibres-yarn"
-                    data-course-title="Textile Fibres, Yarn Count &amp; Spinning Fundamentals" data-course-price="1499"
-                    data-course-instructor="IndEx Industrial Faculty"
-                    class="px-3 py-1.5 text-xs font-bold text-white bg-[#6D28D2] rounded-[4px] hover:bg-[#5B21B6]">Add</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Course 5 -->
-          <article
-            class="course-card bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow"
-            data-category="planning" data-search="production planning warping sizing beam allocation mill scheduling">
-            <button type="button" data-preview-course="prod-planning"
-              class="aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] block text-left">
-              <img alt="Mill Production Planning &amp; Scheduling"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/production-planning.jpg">
-            </button>
-            <div class="p-5 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span
-                    class="px-2 py-0.5 bg-[#F3DAFF] text-[#2F004D] font-bold text-[11px] rounded-[4px]">Planning</span>
-                  <span class="text-xs text-[#6A6F73]">16 hrs • Intermediate</span>
-                </div>
-                <button type="button" data-preview-course="prod-planning"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[17px] leading-snug text-[#1C1D1F] mb-1 line-clamp-2">Weaving Mill
-                    Production Planning, Warping &amp; Sizing</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-3">IndEx Industrial Faculty</p>
-                <div class="flex items-center gap-2 mb-4">
-                  <span class="text-xs font-bold text-[#1C1D1F]"><span class="text-[#E59819]">★</span> 4.8</span>
-                  <span class="text-xs text-[#6A6F73]">(510)</span>
-                </div>
-              </div>
-              <div class="flex items-center justify-between pt-3 border-t border-[#D1D7DC]/60">
-                <div class="flex items-baseline gap-2">
-                  <span class="font-bold text-[18px] text-[#1C1D1F]">₹2,299</span>
-                  <span class="text-xs text-[#6A6F73] line-through">₹4,499</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <button type="button" data-preview-course="prod-planning"
-                    class="px-3 py-1.5 text-xs font-bold text-[#1C1D1F] border border-[#1C1D1F] rounded-[4px] hover:bg-[#F7F9FA]">Details</button>
-                  <button type="button" data-add-cart data-course-id="prod-planning"
-                    data-course-title="Weaving Mill Production Planning, Warping &amp; Sizing" data-course-price="2299"
-                    data-course-instructor="IndEx Industrial Faculty"
-                    class="px-3 py-1.5 text-xs font-bold text-white bg-[#6D28D2] rounded-[4px] hover:bg-[#5B21B6]">Add</button>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Course 6 -->
-          <article
-            class="course-card bg-white border border-[#D1D7DC] rounded-[8px] overflow-hidden flex flex-col hover:shadow-md transition-shadow"
-            data-category="quality" data-search="processing quality assurance fabric defects 4-point inspection iso">
-            <button type="button" data-preview-course="processing-qa"
-              class="aspect-video w-full overflow-hidden border-b border-[#D1D7DC] bg-[#F7F9FA] block text-left">
-              <img alt="Textile Processing &amp; Quality Inspection"
-                class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
-                src="images/processing-quality.jpg">
-            </button>
-            <div class="p-5 flex flex-col flex-1 justify-between">
-              <div>
-                <div class="flex items-center justify-between gap-2 mb-2">
-                  <span class="px-2 py-0.5 bg-[#F3DAFF] text-[#2F004D] font-bold text-[11px] rounded-[4px]">Quality
-                    &amp; QA</span>
-                  <span class="text-xs text-[#6A6F73]">15 hrs • Industry QA</span>
-                </div>
-                <button type="button" data-preview-course="processing-qa"
-                  class="text-left hover:text-[#6D28D2] transition-colors">
-                  <h3 class="font-bold text-[17px] leading-snug text-[#1C1D1F] mb-1 line-clamp-2">Wet Processing, Fabric
-                    Defects &amp; 4-Point Quality Control</h3>
-                </button>
-                <p class="text-xs text-[#6A6F73] mb-3">IndEx Industrial Faculty</p>
-                <div class="flex items-center gap-2 mb-4">
-                  <span class="text-xs font-bold text-[#1C1D1F]"><span class="text-[#E59819]">★</span> 4.8</span>
-                  <span class="text-xs text-[#6A6F73]">(720)</span>
-                </div>
-              </div>
-              <div class="flex items-center justify-between pt-3 border-t border-[#D1D7DC]/60">
-                <div class="flex items-baseline gap-2">
-                  <span class="font-bold text-[18px] text-[#1C1D1F]">₹1,799</span>
-                  <span class="text-xs text-[#6A6F73] line-through">₹3,499</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <button type="button" data-preview-course="processing-qa"
-                    class="px-3 py-1.5 text-xs font-bold text-[#1C1D1F] border border-[#1C1D1F] rounded-[4px] hover:bg-[#F7F9FA]">Details</button>
-                  <button type="button" data-add-cart data-course-id="processing-qa"
-                    data-course-title="Wet Processing, Fabric Defects &amp; 4-Point Quality Control"
-                    data-course-price="1799" data-course-instructor="IndEx Industrial Faculty"
-                    class="px-3 py-1.5 text-xs font-bold text-white bg-[#6D28D2] rounded-[4px] hover:bg-[#5B21B6]">Add</button>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <!-- Empty Search State -->
-        <div id="catalog-empty" class="hidden text-center py-12 bg-white border border-[#D1D7DC] rounded-[8px]">
-          <span class="material-symbols-outlined text-[40px] text-[#6A6F73] mb-2">search_off</span>
-          <p class="font-bold text-[#1C1D1F] text-base">No courses matched your search</p>
-          <p class="text-sm text-[#6A6F73] mt-1 mb-4">Try keywords like CAD, weaving, yarn, GSM, or quality.</p>
-          <button id="empty-reset-btn" type="button"
-            class="px-4 py-2 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px] hover:bg-[#5B21B6]">Show All
-            Courses</button>
+          <a href="tools.html" class="shrink-0 inline-flex items-center gap-2 px-5 py-3 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">
+            <span>Open Calculators</span>
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          </a>
         </div>
       </div>
     </section>
 
     <!-- 8. LEARNER TESTIMONIALS -->
-    <section class="w-full bg-white py-12 border-t border-[#D1D7DC]">
+    <section class="w-full bg-white py-12 border-t border-border">
       <div class="max-w-[1340px] mx-auto px-6">
-        <h2 class="text-[24px] md:text-[28px] font-bold text-[#1C1D1F] tracking-tight mb-6">Join others transforming
+        <h2 class="text-[24px] md:text-[28px] font-bold text-on-surface tracking-tight mb-6">Join others transforming
           their careers through learning</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div class="bg-[#F7F9FA] rounded-[12px] p-6 flex flex-col justify-between">
+          <div class="bg-surface-subtle rounded-[12px] p-6 flex flex-col justify-between">
             <div>
-              <div class="text-[40px] leading-none font-serif text-[#D1D7DC] mb-2">“</div>
-              <p class="text-[14px] leading-[1.6] text-[#1C1D1F] mb-6">
+              <div class="text-[40px] leading-none font-serif text-border mb-2">“</div>
+              <p class="text-[14px] leading-[1.6] text-on-surface mb-6">
                 The <span class="font-bold">Fabric Designing &amp; CAD</span> modules bridged the gap between my college
                 syllabus and actual dobby loom setups. I landed my first mill role within weeks.
               </p>
@@ -985,22 +738,22 @@
             <div>
               <div class="flex items-center gap-3 mb-4">
                 <div
-                  class="w-10 h-10 rounded-full bg-[#6D28D2] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                  class="w-10 h-10 rounded-full bg-primary text-white font-bold text-sm flex items-center justify-center shrink-0">
                   AK</div>
                 <div>
-                  <p class="font-bold text-sm text-[#1C1D1F]">Aarav Kulkarni</p>
-                  <p class="text-xs text-[#6A6F73]">Textile Engineering Student</p>
+                  <p class="font-bold text-sm text-on-surface">Aarav Kulkarni</p>
+                  <p class="text-xs text-muted">Textile Engineering Student</p>
                 </div>
               </div>
-              <a class="text-xs font-bold text-[#6D28D2] hover:underline" href="#catalog" data-nav-category="cad">View
+              <a class="text-xs font-bold text-primary hover:underline" href="course-cad.html">View
                 CAD courses →</a>
             </div>
           </div>
 
-          <div class="bg-[#F7F9FA] rounded-[12px] p-6 flex flex-col justify-between">
+          <div class="bg-surface-subtle rounded-[12px] p-6 flex flex-col justify-between">
             <div>
-              <div class="text-[40px] leading-none font-serif text-[#D1D7DC] mb-2">“</div>
-              <p class="text-[14px] leading-[1.6] text-[#1C1D1F] mb-6">
+              <div class="text-[40px] leading-none font-serif text-border mb-2">“</div>
+              <p class="text-[14px] leading-[1.6] text-on-surface mb-6">
                 IndEx's <span class="font-bold">Airjet &amp; Rapier Weaving</span> breakdown helped our floor team
                 reduce weft stops by 18% and improve daily loom efficiency.
               </p>
@@ -1008,22 +761,21 @@
             <div>
               <div class="flex items-center gap-3 mb-4">
                 <div
-                  class="w-10 h-10 rounded-full bg-[#1C1D1F] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                  class="w-10 h-10 rounded-full bg-inverse-surface text-white font-bold text-sm flex items-center justify-center shrink-0">
                   SP</div>
                 <div>
-                  <p class="font-bold text-sm text-[#1C1D1F]">Sneha Patel</p>
-                  <p class="text-xs text-[#6A6F73]">Production Supervisor</p>
+                  <p class="font-bold text-sm text-on-surface">Sneha Patel</p>
+                  <p class="text-xs text-muted">Production Supervisor</p>
                 </div>
               </div>
-              <a class="text-xs font-bold text-[#6D28D2] hover:underline" href="#catalog"
-                data-nav-category="weaving">View Weaving courses →</a>
+              <a class="text-xs font-bold text-primary hover:underline" href="course-weaving.html">View Weaving courses →</a>
             </div>
           </div>
 
-          <div class="bg-[#F7F9FA] rounded-[12px] p-6 flex flex-col justify-between">
+          <div class="bg-surface-subtle rounded-[12px] p-6 flex flex-col justify-between">
             <div>
-              <div class="text-[40px] leading-none font-serif text-[#D1D7DC] mb-2">“</div>
-              <p class="text-[14px] leading-[1.6] text-[#1C1D1F] mb-6">
+              <div class="text-[40px] leading-none font-serif text-border mb-2">“</div>
+              <p class="text-[14px] leading-[1.6] text-on-surface mb-6">
                 Learning <span class="font-bold">GSM &amp; Yarn Costing</span> with real mill calculation sheets gave me
                 total confidence when quoting export orders.
               </p>
@@ -1031,15 +783,14 @@
             <div>
               <div class="flex items-center gap-3 mb-4">
                 <div
-                  class="w-10 h-10 rounded-full bg-[#6D28D2] text-white font-bold text-sm flex items-center justify-center shrink-0">
+                  class="w-10 h-10 rounded-full bg-primary text-white font-bold text-sm flex items-center justify-center shrink-0">
                   RM</div>
                 <div>
-                  <p class="font-bold text-sm text-[#1C1D1F]">Rohan Mehta</p>
-                  <p class="text-xs text-[#6A6F73]">Weaving Mill Owner</p>
+                  <p class="font-bold text-sm text-on-surface">Rohan Mehta</p>
+                  <p class="text-xs text-muted">Weaving Mill Owner</p>
                 </div>
               </div>
-              <a class="text-xs font-bold text-[#6D28D2] hover:underline" href="#catalog"
-                data-nav-category="costing">View Costing courses →</a>
+              <a class="text-xs font-bold text-primary hover:underline" href="course-costing.html">View Costing courses →</a>
             </div>
           </div>
         </div>
@@ -1048,26 +799,27 @@
   </main>
 
   <!-- UNIFIED FOOTER -->
-  <footer class="bg-[#1C1D1F] text-white w-full border-t border-[#3E4143]" id="footer">
+  <footer class="bg-inverse-surface text-white w-full border-t border-inverse-border" id="footer">
     <div class="w-full max-w-[1340px] mx-auto px-6 py-10">
-      <div class="flex flex-col md:flex-row justify-between items-start gap-8 pb-10 border-b border-[#3E4143]">
+      <div class="flex flex-col md:flex-row justify-between items-start gap-8 pb-10 border-b border-inverse-border">
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-10 flex-1">
           <div class="space-y-2">
             <h4 class="font-bold text-sm text-white mb-3">IndEx</h4>
             <ul class="space-y-2 text-sm">
               <li><a class="text-white/90 hover:underline" href="about.html">About Us</a></li>
-              <li><a class="text-white/90 hover:underline" href="#catalog">Courses</a></li>
+              <li><a class="text-white/90 hover:underline" href="#learning-areas">Courses</a></li>
+              <li><a class="text-white/90 hover:underline" href="tools.html">Free Mill Calculators</a></li>
               <li><a class="text-white/90 hover:underline" href="contact.html">Contact</a></li>
             </ul>
           </div>
           <div class="space-y-2">
             <h4 class="font-bold text-sm text-white mb-3">Learning Domains</h4>
             <ul class="space-y-2 text-sm">
-              <li><a class="text-white/90 hover:underline" href="#catalog" data-nav-category="cad">Fabric Designing
+              <li><a class="text-white/90 hover:underline" href="course-cad.html">Fabric Designing
                   &amp; CAD</a></li>
-              <li><a class="text-white/90 hover:underline" href="#catalog" data-nav-category="weaving">Weaving
+              <li><a class="text-white/90 hover:underline" href="course-weaving.html">Weaving
                   Technology</a></li>
-              <li><a class="text-white/90 hover:underline" href="#catalog" data-nav-category="costing">Analysis &amp;
+              <li><a class="text-white/90 hover:underline" href="course-costing.html">Analysis &amp;
                   Costing</a></li>
             </ul>
           </div>
@@ -1081,122 +833,93 @@
           </div>
         </div>
 
-        <div class="relative shrink-0">
-          <button id="footer-lang-btn" type="button" aria-expanded="false"
-            class="flex items-center gap-2 px-4 py-2 border border-white rounded-[4px] text-sm font-bold text-white hover:bg-white/10 transition-colors">
-            <span class="material-symbols-outlined text-[18px]">language</span>
-            <span id="footer-lang-label">English</span>
-          </button>
-          <div id="footer-lang-menu"
-            class="hidden absolute right-0 bottom-12 w-36 bg-[#1C1D1F] border border-[#3E4143] rounded-[4px] shadow-lg py-1 z-50">
-            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10"
-              data-lang="English">English</button>
-            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10"
-              data-lang="Español">Español</button>
-            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10"
-              data-lang="Français">Français</button>
-            <button type="button" class="lang-option w-full text-left px-3 py-2 text-sm text-white hover:bg-white/10"
-              data-lang="Deutsch">Deutsch</button>
+        <div class="shrink-0">
+          <div class="inline-flex items-center gap-2 px-4 py-2 border border-white/30 rounded-[4px] text-sm font-medium text-white/90">
+            <span aria-hidden="true" class="material-symbols-outlined text-[18px]">language</span>
+            <span>India • English (₹ INR)</span>
           </div>
         </div>
       </div>
 
       <div class="flex flex-col sm:flex-row items-center justify-between pt-8 gap-4">
-        <a class="text-[22px] font-extrabold text-white tracking-tight flex items-center gap-0.5" href="index.html">
-          <span class="text-[#A435F0] text-[24px] leading-none font-black">^</span>
-          <span>IndEx</span>
+        <a class="flex items-center gap-2 text-[20px] font-extrabold text-white tracking-tight" href="index.html">
+          <svg class="w-6 h-6 shrink-0" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#6D28D2"/>
+            <g fill="#FFFFFF">
+              <rect x="4.5" y="7.75" width="11" height="3.5" rx="1"/>
+              <rect x="21.5" y="7.75" width="2" height="3.5" rx="0.75"/>
+              <rect x="12.5" y="16.75" width="11" height="3.5" rx="1"/>
+              <rect x="4.5" y="16.75" width="2" height="3.5" rx="0.75"/>
+              <rect x="16.75" y="4.5" width="3.5" height="11" rx="1"/>
+              <rect x="16.75" y="21.5" width="3.5" height="2" rx="0.75"/>
+              <rect x="7.75" y="12.5" width="3.5" height="11" rx="1"/>
+              <rect x="7.75" y="4.5" width="3.5" height="2" rx="0.75"/>
+            </g>
+          </svg>
+          <span>Ind<span class="text-inverse-primary">Ex</span></span>
         </a>
         <p class="text-xs text-white/80">© 2026 IndEx. All rights reserved.</p>
       </div>
     </div>
   </footer>
 
-  <!-- Course Preview Modal (for non-dedicated course pages) -->
-  <div id="course-preview-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"
-    role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
-    <div class="bg-white rounded-xl max-w-lg w-full p-6 border border-[#D1D7DC] shadow-xl relative">
-      <button id="preview-close-btn" type="button" aria-label="Close course preview"
-        class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]">
-        <span class="material-symbols-outlined">close</span>
-      </button>
-      <span id="preview-modal-tag"
-        class="inline-block px-2.5 py-1 bg-[#F3DAFF] text-[#2F004D] font-bold text-xs rounded-[4px] mb-3"></span>
-      <h3 id="preview-modal-title" class="text-xl font-bold text-[#1C1D1F] mb-2"></h3>
-      <p id="preview-modal-desc" class="text-sm text-[#4E4354] mb-4"></p>
-      <ul id="preview-modal-highlights" class="space-y-2 text-sm text-[#1C1D1F] mb-6"></ul>
-      <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-[#D1D7DC]">
-        <span id="preview-modal-price" class="text-xl font-bold text-[#1C1D1F]"></span>
-        <div class="flex items-center gap-2">
-          <a id="preview-enquire-link" href="contact.html"
-            class="px-4 py-2 border border-[#6D28D2] text-[#6D28D2] font-bold text-sm rounded-[4px] hover:bg-[#6D28D2]/5">Enquire</a>
-          <button id="preview-add-cart-btn" type="button" data-add-cart
-            class="px-4 py-2 bg-[#6D28D2] text-white font-bold text-sm rounded-[4px] hover:bg-[#5B21B6]">Add to
-            Cart</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Shopping Cart Drawer -->
   <div id="cart-drawer" class="hidden fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true"
     aria-label="Shopping Cart">
     <div id="cart-backdrop" class="fixed inset-0 bg-black/50"></div>
     <div class="relative bg-white w-full max-w-md h-full flex flex-col shadow-2xl z-10">
-      <div class="p-5 border-b border-[#D1D7DC] flex items-center justify-between">
-        <h3 class="text-lg font-bold text-[#1C1D1F]">Your Learning Cart</h3>
-        <button id="cart-close-btn" type="button" aria-label="Close cart" class="text-[#6A6F73] hover:text-[#1C1D1F]">
-          <span class="material-symbols-outlined">close</span>
+      <div class="p-5 border-b border-border flex items-center justify-between">
+        <h3 class="text-lg font-bold text-on-surface">Your Learning Cart</h3>
+        <button id="cart-close-btn" type="button" aria-label="Close cart" class="text-muted hover:text-on-surface">
+          <span aria-hidden="true" class="material-symbols-outlined">close</span>
         </button>
       </div>
       <div class="flex-1 overflow-y-auto p-5">
         <div id="cart-empty" class="text-center py-12">
-          <span class="material-symbols-outlined text-[42px] text-[#D1D7DC] mb-2">shopping_cart</span>
-          <p class="text-sm font-bold text-[#1C1D1F]">Your cart is empty</p>
-          <p class="text-xs text-[#6A6F73] mt-1">Explore courses to add textile programs here.</p>
+          <span aria-hidden="true" class="material-symbols-outlined text-[42px] text-border mb-2">shopping_cart</span>
+          <p class="text-sm font-bold text-on-surface">Your cart is empty</p>
+          <p class="text-xs text-muted mt-1">Explore courses to add textile programs here.</p>
         </div>
         <div id="cart-items" class="space-y-3"></div>
       </div>
-      <div id="cart-drawer-footer" class="hidden p-5 border-t border-[#D1D7DC] bg-[#F7F9FA] space-y-3">
+      <div id="cart-drawer-footer" class="hidden p-5 border-t border-border bg-surface-subtle space-y-3">
         <div class="flex items-center justify-between">
-          <span class="text-sm font-medium text-[#6A6F73]">Estimated Total</span>
-          <span id="cart-subtotal" class="text-lg font-bold text-[#1C1D1F]">₹0</span>
+          <span class="text-sm font-medium text-muted">Estimated Total</span>
+          <span id="cart-subtotal" class="text-lg font-bold text-on-surface">₹0</span>
         </div>
-        <a href="contact.html?topic=Course%20Enrollment"
-          class="block w-full text-center py-3 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px] transition-colors">
+        <a href="contact.html?topic=Course%20Enrollment&amp;from=cart"
+          class="block w-full text-center py-3 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">
           Proceed to Enrollment Inquiry →
         </a>
       </div>
     </div>
   </div>
 
-  <!-- Auth Modal -->
-  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog"
-    aria-modal="true" aria-labelledby="auth-modal-title">
-    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-[#D1D7DC] shadow-xl relative">
-      <button id="auth-close-btn" type="button" aria-label="Close authentication modal"
-        class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]">
-        <span class="material-symbols-outlined">close</span>
+  <!-- Student Portal Modal (Honest Early-Access Waitlist — No Password Collection) -->
+  <div id="auth-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-border shadow-xl relative">
+      <button id="auth-close-btn" type="button" aria-label="Close student portal modal" class="absolute top-4 right-4 text-muted hover:text-on-surface">
+        <span aria-hidden="true" class="material-symbols-outlined">close</span>
       </button>
-      <h3 id="auth-modal-title" class="text-xl font-bold text-[#1C1D1F] mb-4">Log in to IndEx</h3>
-      <form id="auth-form" class="space-y-4">
-        <div id="auth-name-group" class="hidden">
-          <label for="auth-name" class="block text-xs font-bold text-[#1C1D1F] mb-1">Full Name</label>
-          <input id="auth-name" type="text" placeholder="e.g., Arjun Mehta"
-            class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
-        </div>
+      <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] bg-primary-fixed text-on-primary-fixed text-[11px] font-bold tracking-wider uppercase mb-3">
+        <span aria-hidden="true" class="material-symbols-outlined text-[14px]">school</span>
+        <span>Cohort LMS</span>
+      </span>
+      <h3 id="auth-modal-title" class="text-xl font-bold text-on-surface mb-2">IndEx Student Portal</h3>
+      <p class="text-sm text-on-surface-variant leading-relaxed mb-5">
+        Live cohort LMS login is launching soon for enrolled batches. Leave your email to get notified when portal access opens, or speak with admissions directly to join the next batch.
+      </p>
+      <form id="auth-form" class="space-y-3">
         <div>
-          <label for="auth-email" class="block text-xs font-bold text-[#1C1D1F] mb-1">Email</label>
-          <input id="auth-email" type="email" required placeholder="name@company.com"
-            class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+          <label for="portal-notify-email" class="block text-xs font-bold text-on-surface mb-1">Cohort Access / Notify Me Email</label>
+          <input id="portal-notify-email" type="email" required placeholder="name@company.com" class="w-full h-10 px-3 rounded-[4px] border border-border text-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
         </div>
-        <div>
-          <label for="auth-password" class="block text-xs font-bold text-[#1C1D1F] mb-1">Password</label>
-          <input id="auth-password" type="password" required minlength="6" placeholder="Minimum 6 characters"
-            class="w-full h-10 px-3 rounded-[4px] border border-[#D1D7DC] text-sm">
+        <p id="auth-feedback" class="hidden text-xs text-primary bg-primary-soft border border-primary/20 p-2.5 rounded-[4px]" role="status" aria-live="polite"></p>
+        <div class="flex flex-col gap-2 pt-1">
+          <button id="auth-submit-btn" type="submit" class="w-full h-10 bg-primary hover:bg-primary-hover text-white font-bold text-sm rounded-[4px] transition-colors">Notify Me When Live</button>
+          <a id="portal-mailto-link" href="mailto:support@indextextile.com" class="hidden w-full h-10 inline-flex items-center justify-center border border-primary text-primary hover:bg-primary/5 font-bold text-sm rounded-[4px] transition-colors">Send Access Request via Email →</a>
+          <a href="contact.html?topic=Course%20Enrollment" class="w-full h-10 inline-flex items-center justify-center border border-border text-on-surface hover:bg-surface-subtle font-bold text-sm rounded-[4px] transition-colors">Talk to Admissions →</a>
         </div>
-        <p id="auth-feedback" class="hidden text-xs text-[#6D28D2] bg-[#F3DAFF]/40 p-2.5 rounded-[4px]"></p>
-        <button id="auth-submit-btn" type="submit"
-          class="w-full h-10 bg-[#6D28D2] hover:bg-[#5B21B6] text-white font-bold text-sm rounded-[4px]">Log in</button>
       </form>
     </div>
   </div>
@@ -1204,16 +927,17 @@
   <!-- Legal / Help Modal -->
   <div id="info-modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" role="dialog"
     aria-modal="true" aria-labelledby="info-modal-title">
-    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-[#D1D7DC] shadow-xl relative">
+    <div class="bg-white rounded-xl max-w-md w-full p-6 border border-border shadow-xl relative">
       <button id="info-close-btn" type="button" aria-label="Close modal"
-        class="absolute top-4 right-4 text-[#6A6F73] hover:text-[#1C1D1F]">
-        <span class="material-symbols-outlined">close</span>
+        class="absolute top-4 right-4 text-muted hover:text-on-surface">
+        <span aria-hidden="true" class="material-symbols-outlined">close</span>
       </button>
-      <h3 id="info-modal-title" class="text-lg font-bold text-[#1C1D1F] mb-2"></h3>
-      <p id="info-modal-body" class="text-sm text-[#4E4354] leading-relaxed"></p>
+      <h3 id="info-modal-title" class="text-lg font-bold text-on-surface mb-2"></h3>
+      <p id="info-modal-body" class="text-sm text-on-surface-variant leading-relaxed"></p>
     </div>
   </div>
 
+  <script src="js/site-config.js"></script>
   <script src="js/app.js"></script>
   <script>
     (function () {
@@ -1224,14 +948,26 @@
       const heroNext = document.getElementById("hero-next");
       let currentHero = 0;
 
+      function triggerSlideFade(el) {
+        el.classList.remove("slide-fade-in");
+        void el.offsetWidth;
+        el.classList.add("slide-fade-in");
+      }
+
       function showHeroSlide(index) {
         currentHero = (index + heroSlides.length) % heroSlides.length;
         heroSlides.forEach((slide, i) => {
-          slide.classList.toggle("hidden", i !== currentHero);
+          const active = i === currentHero;
+          slide.classList.toggle("hidden", !active);
+          if (active) triggerSlideFade(slide);
         });
         heroDots.forEach((dot, i) => {
-          dot.classList.toggle("bg-[#6D28D2]", i === currentHero);
-          dot.classList.toggle("bg-[#D1D7DC]", i !== currentHero);
+          const isCurrent = i === currentHero;
+          if (isCurrent) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+          const inner = dot.querySelector("span") || dot;
+          inner.classList.toggle("bg-primary", isCurrent);
+          inner.classList.toggle("bg-border", !isCurrent);
         });
       }
 
@@ -1240,6 +976,26 @@
       heroDots.forEach((dot) => {
         dot.addEventListener("click", () => showHeroSlide(parseInt(dot.dataset.heroTarget, 10)));
       });
+
+      // Touch swipe support for Hero Banner carousel
+      const heroSection = document.querySelector(".hero-slide")?.closest("section");
+      if (heroSection) {
+        let touchStartX = 0;
+        let touchStartY = 0;
+        heroSection.addEventListener("touchstart", (e) => {
+          if (!e.touches || !e.touches[0]) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        }, { passive: true });
+        heroSection.addEventListener("touchend", (e) => {
+          if (!e.changedTouches || !e.changedTouches[0]) return;
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          const dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) >= 45 && Math.abs(dx) > Math.abs(dy)) {
+            showHeroSlide(dx < 0 ? currentHero + 1 : currentHero - 1);
+          }
+        }, { passive: true });
+      }
 
       // 2. Core Learning Areas Carousel
       let currentAreaSlide = 0;
@@ -1254,11 +1010,15 @@
           const match = parseInt(card.dataset.slide, 10) === slideIndex;
           card.classList.toggle("hidden", !match);
           card.classList.toggle("block", match);
+          if (match) triggerSlideFade(card);
         });
         areaDots.forEach((dot) => {
           const match = parseInt(dot.dataset.slideTarget, 10) === slideIndex;
-          dot.classList.toggle("bg-[#6D28D2]", match);
-          dot.classList.toggle("bg-[#D1D7DC]", !match);
+          if (match) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+          const inner = dot.querySelector("span") || dot;
+          inner.classList.toggle("bg-primary", match);
+          inner.classList.toggle("bg-border", !match);
         });
       }
 
@@ -1270,188 +1030,14 @@
         });
       }
 
-      // 3. Tabbed Course Catalog + Search Filtering
-      const tabs = document.querySelectorAll(".course-tab");
-      const cards = document.querySelectorAll(".course-card");
-      const catalogEmpty = document.getElementById("catalog-empty");
-      const filterStatus = document.getElementById("catalog-filter-status");
-      const statusText = document.getElementById("catalog-status-text");
-      const clearFilterBtn = document.getElementById("clear-catalog-filter");
-      const emptyResetBtn = document.getElementById("empty-reset-btn");
-      const desktopSearchInput = document.getElementById("desktop-search-input");
-
-      let activeCategory = "all";
-      let activeQuery = "";
-
-      window.applyCatalogFilter = function (category, query) {
-        if (typeof category === "string") activeCategory = category;
-        if (typeof query === "string") activeQuery = query.trim().toLowerCase();
-
-        tabs.forEach((t) => {
-          const isMatch = t.dataset.category === activeCategory;
-          t.classList.toggle("text-[#1C1D1F]", isMatch);
-          t.classList.toggle("border-[#1C1D1F]", isMatch);
-          t.classList.toggle("text-[#6A6F73]", !isMatch);
-          t.classList.toggle("border-transparent", !isMatch);
-        });
-
-        let visibleCount = 0;
-        cards.forEach((card) => {
-          const catMatch = activeCategory === "all" || card.dataset.category === activeCategory;
-          const haystack = (card.dataset.search + " " + card.textContent).toLowerCase();
-          const queryMatch = !activeQuery || haystack.includes(activeQuery);
-          const show = catMatch && queryMatch;
-          card.classList.toggle("hidden", !show);
-          if (show) visibleCount++;
-        });
-
-        if (catalogEmpty) catalogEmpty.classList.toggle("hidden", visibleCount > 0);
-
-        if (filterStatus && statusText) {
-          if (activeQuery) {
-            filterStatus.classList.remove("hidden");
-            filterStatus.classList.add("flex");
-            statusText.textContent = `Showing ${visibleCount} result${visibleCount === 1 ? "" : "s"} for "${activeQuery}"`;
-          } else {
-            filterStatus.classList.add("hidden");
-            filterStatus.classList.remove("flex");
-          }
-        }
-      };
-
-      tabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          window.applyCatalogFilter(tab.dataset.category, activeQuery);
+      // Preload off-screen hero slides right after window load for instant switching
+      window.addEventListener("load", () => {
+        ["images/hero-dobby-cad.jpg", "images/hero-gsm-analysis.jpg"].forEach((src) => {
+          const pre = new Image();
+          pre.src = src;
         });
       });
 
-      document.querySelectorAll("[data-nav-category]").forEach((link) => {
-        link.addEventListener("click", () => {
-          window.applyCatalogFilter(link.dataset.navCategory, "");
-          if (desktopSearchInput) desktopSearchInput.value = "";
-        });
-      });
-
-      function resetAllFilters() {
-        if (desktopSearchInput) desktopSearchInput.value = "";
-        window.applyCatalogFilter("all", "");
-      }
-
-      if (clearFilterBtn) clearFilterBtn.addEventListener("click", resetAllFilters);
-      if (emptyResetBtn) emptyResetBtn.addEventListener("click", resetAllFilters);
-
-      // Apply URL params (?category=...&q=...) on load
-      const params = new URLSearchParams(window.location.search);
-      const paramCat = params.get("category") || "all";
-      const paramQ = params.get("q") || "";
-      if (paramQ && desktopSearchInput) desktopSearchInput.value = paramQ;
-      if (paramCat !== "all" || paramQ) {
-        window.applyCatalogFilter(paramCat, paramQ);
-      }
-
-      // 4. Course Quick-Preview Modal
-      const COURSE_DETAILS = {
-        "weaving-modern": {
-          id: "weaving-modern",
-          tag: "02. WEAVING TECHNOLOGY",
-          title: "Modern Weaving Technology: Airjet, Rapier & Shuttle Looms",
-          desc: "Understand weft insertion mechanics, shedding, beat-up timing, and floor troubleshooting to cut loom stops.",
-          price: 2999,
-          highlights: [
-            "Airjet main & relay nozzle pressure tuning",
-            "Rapier transfer timing & selvedge formation",
-            "Reducing warp & weft stops on the weaving floor"
-          ]
-        },
-        "costing-gsm": {
-          id: "costing-gsm",
-          tag: "04. ANALYSIS & COSTING",
-          title: "Fabric Analysis, GSM & Costing Mastery",
-          desc: "Master physical fabric teardown, EPI/PPI reed calculations, crimp %, GSM formulas, and buyer-ready export costing.",
-          price: 1999,
-          highlights: [
-            "Step-by-step woven fabric analysis & reed/denting plan",
-            "Warp & weft weight calculation with real mill sheets",
-            "Commercial yarn pricing, wastage & margin estimation"
-          ]
-        },
-        "fibres-yarn": {
-          id: "fibres-yarn",
-          tag: "03. FIBRES & YARN",
-          title: "Textile Fibres, Yarn Count & Spinning Fundamentals",
-          desc: "Build core clarity on natural & synthetic fibres, Ne/Tex/Denier conversions, twist, and yarn quality parameters.",
-          price: 1499,
-          highlights: [
-            "Cotton, polyester, viscose & blended fibre properties",
-            "Direct & indirect yarn count systems & conversions",
-            "Interpreting Uster evenness, hairiness & CSP reports"
-          ]
-        },
-        "prod-planning": {
-          id: "prod-planning",
-          tag: "05. PRODUCTION PLANNING",
-          title: "Weaving Mill Production Planning, Warping & Sizing",
-          desc: "Learn beam scheduling, sectional vs. direct warping, sizing pick-up %, and daily loom allocation workflows.",
-          price: 2299,
-          highlights: [
-            "Order-to-beam planning & yarn inventory buffers",
-            "Sizing recipe fundamentals & moisture control",
-            "Tracking loom efficiency & shift output targets"
-          ]
-        },
-        "processing-qa": {
-          id: "processing-qa",
-          tag: "06. PROCESSING & QUALITY",
-          title: "Wet Processing, Fabric Defects & 4-Point Quality Control",
-          desc: "Identify dyeing/finishing defects at the root and run ISO-aligned 4-point fabric inspection before dispatch.",
-          price: 1799,
-          highlights: [
-            "Desizing, scouring, bleaching & dyeing process checkpoints",
-            "Visual guide to 25+ common weaving & dyeing defects",
-            "4-Point inspection scoring & buyer AQL standards"
-          ]
-        }
-      };
-
-      const previewModal = document.getElementById("course-preview-modal");
-      const previewCloseBtn = document.getElementById("preview-close-btn");
-      const previewTag = document.getElementById("preview-modal-tag");
-      const previewTitle = document.getElementById("preview-modal-title");
-      const previewDesc = document.getElementById("preview-modal-desc");
-      const previewHighlights = document.getElementById("preview-modal-highlights");
-      const previewPrice = document.getElementById("preview-modal-price");
-      const previewAddBtn = document.getElementById("preview-add-cart-btn");
-      const previewEnquireLink = document.getElementById("preview-enquire-link");
-
-      document.querySelectorAll("[data-preview-course]").forEach((trigger) => {
-        trigger.addEventListener("click", () => {
-          const data = COURSE_DETAILS[trigger.dataset.previewCourse];
-          if (!data || !previewModal) return;
-          previewTag.textContent = data.tag;
-          previewTitle.textContent = data.title;
-          previewDesc.textContent = data.desc;
-          previewPrice.textContent = "₹" + data.price.toLocaleString("en-IN");
-          previewHighlights.innerHTML = data.highlights
-            .map((h) => `<li class="flex items-start gap-2"><span class="material-symbols-outlined text-[#6D28D2] text-[18px]">check_circle</span><span>${h}</span></li>`)
-            .join("");
-          previewAddBtn.dataset.courseId = data.id;
-          previewAddBtn.dataset.courseTitle = data.title;
-          previewAddBtn.dataset.coursePrice = String(data.price);
-          previewAddBtn.dataset.courseInstructor = "IndEx Industrial Faculty";
-          previewEnquireLink.href = `contact.html?course=${encodeURIComponent(data.title)}`;
-          previewModal.classList.remove("hidden");
-        });
-      });
-
-      if (previewCloseBtn) previewCloseBtn.addEventListener("click", () => previewModal.classList.add("hidden"));
-      if (previewModal) {
-        previewModal.addEventListener("click", (e) => {
-          if (e.target === previewModal) previewModal.classList.add("hidden");
-        });
-      }
-      document.addEventListener("keydown", (e) => {
-        if (e.key === "Escape" && previewModal) previewModal.classList.add("hidden");
-      });
     })();
   </script>
 </body>
